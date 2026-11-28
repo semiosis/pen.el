@@ -1,6 +1,6 @@
 #+TITLE: Thoughts on Faith and Judgement
 #+AUTHOR: Shane Mulligan
-#+DATE: <2026-11-28 Sat>
+#+DATE: <2026-11-29 Sun>
 
 #+KEYWORDS: faith christianity
 
@@ -1667,6 +1667,86 @@ After coming to faith in Jesus, we must continue in faith in Jesus, continuing t
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=1%20John%203%3A3-11&version=ESV][I John 3:3-11]]* - And everyone who thus hopes in him purifies himself as he is pure. Everyone who makes a practice of sinning also practices lawlessness; sin is lawlessness. You know that he appeared to take away sins, and in him there is no sin. *No one who abides in him keeps on sinning;* no one who keeps on sinning has either seen him or known him. Little children, let no one deceive you. Whoever practices righteousness is righteous, as he is righteous. Whoever makes a practice of sinning is of the devil, for the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the works of the devil. *No one born of God makes a practice of sinning, for God's seed abides in him, and he cannot keep on sinning because he has been born of God.* By this it is evident who are the children of God, and who are the children of the devil: whoever does not practice righteousness is not of God, nor is the one who does not love his brother. For this is the message that you have heard from the beginning, that we should love one another. (ESV)
+#+END_QUOTE
+
+It's important to continue to abide in Jesus Christ's teachings. We should withdraw ourselves from those who do not receive the teaching of Jesus Christ which is to do with godliness which is behaviour fitting for knowledge of the truth (*[[https://www.biblegateway.com/passage/?search=Titus%201%3A1-3&version=ESV][Titus 1:1-3]]*, *[[https://www.biblegateway.com/passage/?search=Isaiah%2032%3A6&version=ESV][Isaiah 32:6]]*, *[[https://www.biblegateway.com/passage/?search=Romans%201%3A18-22&version=ESV][Romans 1:18-22]]*) such as the fear of God and love for God and for one's neighbour. This passage in [[https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV][I Timothy 6:3-5]] shows that to truly abide in Jesus Christ's teachings is to be agreeable to His teachings on godliness. And whose who are not agreeable to Jesus' teachings on godliness are "destitute of the truth" and we are instructed to withdraw ourselves from them. Those who call themselves Christians but who are unrepentant idolators, thieves, adulterers, greedy etc. we are instructed to not associate with, but also those who reject Jesus Christ's teachings on godliness we are instructed to withdraw ourselves from. To abide in Jesus Christ's teachings involves agreeing with His teachings and heeding His teachings producing godly behaviour:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV][I Timothy 6:3-5]]* - [[bible:I Timothy 6:3 (KJV)][3]] If any man teach otherwise, and consent not to wholesome words [[strongs:G3056][(G3056 logos)]], even the words of our Lord Jesus [[strongs:G2424][(G2424 Iesous)]] Christ [[strongs:G5547][(G5547 Christos)]], and to the doctrine which is according to godliness [[strongs:G2150][(G2150 eusebeia)]]; [[bible:I Timothy 6:4 (KJV)][4]] He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil [[strongs:G4190][(G4190 poneros)]] surmisings, [[bible:I Timothy 6:5 (KJV)][5]] Perverse disputings of men of corrupt minds, and destitute of the truth, supposing that gain is godliness: *from such withdraw thyself.* (KJV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Timothy%206%3A3-5&version=ESV][I Timothy 6:3-5]]* - [[bible:I Timothy 6:3 (ESV)][3]] If anyone teaches a different doctrine and does not agree with the sound words of our Lord Jesus Christ and the teaching that accords with godliness, [[bible:I Timothy 6:4 (ESV)][4]] he is puffed up with conceit and understands nothing. He has an unhealthy craving for controversy and for quarrels about words, which produce envy, dissension, slander, evil suspicions, [[bible:I Timothy 6:5 (ESV)][5]] and constant friction among people who are depraved in mind and deprived of the truth, *imagining that godliness is a means of gain.* (ESV)
+#+END_QUOTE
+
++ [[https://biblehub.com/interlinear/1_timothy/6-3.htm][I Timothy 6:3]] (Interlinear) :: 
+    | Strongs Code | Transliteration  | Greek             | Translation              | Grammar    |
+    |--------------+------------------+-------------------+--------------------------+------------|
+    | [[strongs:G1487][G1487]]        | ei               | εἴ                | If                       | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G5100][G5100]]        | tis              | τις               | anyone                   | [[https://biblehub.com/grammar/ipro-nms.htm][IPro-NMS]]   |
+    | [[strongs:G2085][G2085]]        | heterodidaskalei | ἑτεροδιδασκαλεῖ , | teaches another doctrine | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]   |
+    | [[strongs:G2532][G2532]]        | kai              | καὶ               | and                      | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G3361][G3361]]        | mē               | μὴ                | not                      | [[https://biblehub.com/grammar/adv.htm][Adv]]        |
+    | [[strongs:G4334][G4334]]        | proserchetai     | προσέρχεται       | draw near                | [[https://biblehub.com/grammar/v-pim%2Fp-3s.htm][V-PIM/P-3S]] |
+    | [[strongs:G5198][G5198]]        | hygiainousin     | ὑγιαίνουσιν       | being sound              | [[https://biblehub.com/grammar/v-ppa-dmp.htm][V-PPA-DMP]]  |
+    | [[strongs:G3056][G3056]]        | logois           | λόγοις ,          | in [the] words           | [[https://biblehub.com/grammar/n-dmp.htm][N-DMP]]      |
+    | [[strongs:G3588][G3588]]        | tois             | τοῖς              | -                        | [[https://biblehub.com/grammar/art-dmp.htm][Art-DMP]]    |
+    | [[strongs:G3588][G3588]]        | tou              | τοῦ               | of the                   | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]    |
+    | [[strongs:G2962][G2962]]        | Kyriou           | Κυρίου            | Lord                     | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]      |
+    | [[strongs:G1473][G1473]]        | hēmōn            | ἡμῶν ,            | of us                    | [[https://biblehub.com/grammar/ppro-g1p.htm][PPro-G1P]]   |
+    | [[strongs:G2424][G2424]]        | Iēsou            | Ἰησοῦ             | Jesus                    | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]      |
+    | [[strongs:G5547][G5547]]        | Christou         | Χριστοῦ ,         | Christ                   | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]      |
+    | [[strongs:G2532][G2532]]        | kai              | καὶ               | and                      | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G3588][G3588]]        | tē               | τῇ                | the                      | [[https://biblehub.com/grammar/art-dfs.htm][Art-DFS]]    |
+    | [[strongs:G2596][G2596]]        | kat’             | κατ’              | according to             | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G2150][G2150]]        | eusebeian        | εὐσέβειαν         | godliness                | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]      |
+    | [[strongs:G1319][G1319]]        | didaskalia       | διδασκαλίᾳ ,      | teaching                 | [[https://biblehub.com/grammar/n-dfs.htm][N-DFS]]      |
+
++ [[https://biblehub.com/interlinear/1_timothy/6-4.htm][I Timothy 6:4]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek         | Translation          | Grammar     |
+    |--------------+-----------------+---------------+----------------------+-------------|
+    | [[strongs:G5187][G5187]]        | tetyphōtai      | τετύφωται ,   | he is puffed up      | [[https://biblehub.com/grammar/v-rim%2Fp-3s.htm][V-RIM/P-3S]]  |
+    | [[strongs:G3367][G3367]]        | mēden           | μηδὲν         | nothing              | [[https://biblehub.com/grammar/adj-ans.htm][Adj-ANS]]     |
+    | [[strongs:G1987][G1987]]        | epistamenos     | ἐπιστάμενος , | knowing              | [[https://biblehub.com/grammar/v-ppm%2Fp-nms.htm][V-PPM/P-NMS]] |
+    | [[strongs:G235][G235]]         | alla            | ἀλλὰ          | but                  | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+    | [[strongs:G3552][G3552]]        | nosōn           | νοσῶν         | unhealthy            | [[https://biblehub.com/grammar/v-ppa-nms.htm][V-PPA-NMS]]   |
+    | [[strongs:G4012][G4012]]        | peri            | περὶ          | about                | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+    | [[strongs:G2214][G2214]]        | zētēseis        | ζητήσεις      | controversies        | [[https://biblehub.com/grammar/n-afp.htm][N-AFP]]       |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ           | and                  | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+    | [[strongs:G3055][G3055]]        | logomachias     | λογομαχίας ,  | disputes about words | [[https://biblehub.com/grammar/n-afp.htm][N-AFP]]       |
+    | [[strongs:G1537][G1537]]        | ex              | ἐξ            | out of               | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+    | [[strongs:G3739][G3739]]        | hōn             | ὧν            | which                | [[https://biblehub.com/grammar/relpro-gfp.htm][RelPro-GFP]]  |
+    | [[strongs:G1096][G1096]]        | ginetai         | γίνεται       | come                 | [[https://biblehub.com/grammar/v-pim%2Fp-3s.htm][V-PIM/P-3S]]  |
+    | [[strongs:G5355][G5355]]        | phthonos        | φθόνος ,      | envy                 | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]       |
+    | [[strongs:G2054][G2054]]        | eris            | ἔρις ,        | strife               | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]       |
+    | [[strongs:G988][G988]]         | blasphēmiai     | βλασφημίαι ,  | slander              | [[https://biblehub.com/grammar/n-nfp.htm][N-NFP]]       |
+    | [[strongs:G5283][G5283]]        | hyponoiai       | ὑπόνοιαι      | suspicions           | [[https://biblehub.com/grammar/n-nfp.htm][N-NFP]]       |
+    | [[strongs:G4190][G4190]]        | ponērai         | πονηραί ,     | evil                 | [[https://biblehub.com/grammar/adj-nfp.htm][Adj-NFP]]     |
+
++ [[https://biblehub.com/interlinear/1_timothy/6-5.htm][I Timothy 6:5]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek         | Translation              | Grammar     |
+    |--------------+-----------------+---------------+--------------------------+-------------|
+    | [[strongs:G3859][G3859]]        | diaparatribai   | διαπαρατριβαὶ | [and] constant frictions | [[https://biblehub.com/grammar/n-nfp.htm][N-NFP]]       |
+    | [[strongs:G1311][G1311]]        | diephtharmenōn  | διεφθαρμένων  | corrupted                | [[https://biblehub.com/grammar/v-rpm%2Fp-gmp.htm][V-RPM/P-GMP]] |
+    | [[strongs:G444][G444]]         | anthrōpōn       | ἀνθρώπων      | among men                | [[https://biblehub.com/grammar/n-gmp.htm][N-GMP]]       |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν           | -                        | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]     |
+    | [[strongs:G3563][G3563]]        | noun            | νοῦν ,        | in mind                  | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]       |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ           | and                      | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+    | [[strongs:G650][G650]]         | apesterēmenōn   | ἀπεστερημένων | destitute                | [[https://biblehub.com/grammar/v-rpm%2Fp-gmp.htm][V-RPM/P-GMP]] |
+    | [[strongs:G3588][G3588]]        | tēs             | τῆς           | of the                   | [[https://biblehub.com/grammar/art-gfs.htm][Art-GFS]]     |
+    | [[strongs:G225][G225]]         | alētheias       | ἀληθείας ,    | truth                    | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]       |
+    | [[strongs:G3543][G3543]]        | nomizontōn      | νομιζόντων    | holding                  | [[https://biblehub.com/grammar/v-ppa-gmp.htm][V-PPA-GMP]]   |
+    | [[strongs:G4200][G4200]]        | porismon        | πορισμὸν      | a means of gain          | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]       |
+    | [[strongs:G1510][G1510]]        | einai           | εἶναι         | to be                    | [[https://biblehub.com/grammar/v-pna.htm][V-PNA]]       |
+    | [[strongs:G3588][G3588]]        | tēn             | τὴν           | -                        | [[https://biblehub.com/grammar/art-afs.htm][Art-AFS]]     |
+    | [[strongs:G2150][G2150]]        | eusebeian       | εὐσέβειαν .   | godliness                | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]       |
+    | [[strongs:G868][G868]]         | Aphistaso       | ⧼Ἀφίστασο     | Withdraw                 | [[https://biblehub.com/grammar/v-pmm-2s.htm][V-PMM-2S]]    |
+    | [[strongs:G575][G575]]         | apo             | ἀπὸ           | from                     | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+    | [[strongs:G3588][G3588]]        | tōn             | τῶν           | from                     | [[https://biblehub.com/grammar/art-gmp.htm][Art-GMP]]     |
+    | [[strongs:G5108][G5108]]        | toioutōn        | τοιούτων⧽     | such                     | [[https://biblehub.com/grammar/dpro-gnp.htm][DPro-GNP]]    |
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%205%3A7-13&version=ESV][I Corinthians 5:7-13]]* - Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and evil, but with the unleavened bread of sincerity and truth. I wrote to you in my letter not to associate with sexually immoral people— not at all meaning the sexually immoral of this world, or the greedy and swindlers, or idolaters, since then you would need to go out of the world. But now I am writing to you not to associate with anyone who bears the name of brother if he is guilty of sexual immorality or greed, or is an idolater, reviler, drunkard, or swindler—not even to eat with such a one. For what have I to do with judging outsiders? Is it not those inside the church whom you are to judge? God judges those outside. Purge the evil person from among you. (ESV)
 #+END_QUOTE
 
 The Apostle Peter had denied Jesus but Jesus later reinstated him:
@@ -5519,7 +5599,7 @@ When someone begins and continues on by faith in Jesus Christ calling on God as 
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-  *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A28-35&version=ESV][I Corinthians 7:28-35]]* - But if you do marry, you have not sinned, and if a betrothed woman marries, she has not sinned. Yet those who marry will have worldly troubles, and I would spare you that. This is what I mean, brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had none, and those who mourn as though they were not mourning, and those who rejoice as though they were not rejoicing, and those who buy as though they had no goods, and those who deal with the world as though they had no dealings with it. For the present form of this world is passing away. I want you to be free from anxieties. The unmarried man is anxious about the things of the Lord, how to please the Lord. But the married man is anxious about worldly things, how to please his wife, and his interests are divided. And the unmarried or betrothed woman is anxious about the things of the Lord, how to be holy in body and spirit. But the married woman is anxious about worldly things, how to please her husband. I say this for your own benefit, not to lay any restraint upon you, but to promote good order and to secure your undivided devotion to the Lord. (ESV)
+  *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%207%3A28-35&version=ESV][I Corinthians 7:28-35]]* - But if you do marry, you have not sinned, and if a betrothed woman marries, she has not sinned. *Yet those who marry will have worldly troubles, and I would spare you that. This is what I mean, brothers: the appointed time has grown very short. From now on, let those who have wives live as though they had none, and those who mourn as though they were not mourning, and those who rejoice as though they were not rejoicing, and those who buy as though they had no goods, and those who deal with the world as though they had no dealings with it. For the present form of this world is passing away. I want you to be free from anxieties. The unmarried man is anxious about the things of the Lord, how to please the Lord. But the married man is anxious about worldly things, how to please his wife, and his interests are divided.* And the unmarried or betrothed woman is anxious about the things of the Lord, how to be holy in body and spirit. But the married woman is anxious about worldly things, how to please her husband. I say this for your own benefit, not to lay any restraint upon you, but to promote good order and to secure your undivided devotion to the Lord. (ESV)
 #+END_QUOTE
 
 To abide in Jesus means not only to be in Jesus but also it means to have not departed (See: [[https://github.com/semiosis/thoughts-on-theology/blob/master/abiding.org][abiding.org]]).
@@ -17099,6 +17179,10 @@ How people respond to the revelation of Jesus Christ though is the test of wheth
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=1%20John%205%3A1&version=ESV][I John 5:1]]* - Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father loves whoever has been born of him. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%209%3A1-41&version=ESV][John 9:1-41]]* - As he passed by, he saw a man blind from birth. And his disciples asked him, Rabbi, who sinned, this man or his parents, that he was born blind? Jesus answered, It was not that this man sinned, or his parents, but that the works of God might be displayed in him. We must work the works of him who sent me while it is day; night is coming, when no one can work. As long as I am in the world, I am the light of the world. Having said these things, he spat on the ground and made mud with the saliva. Then he anointed the man's eyes with the mud and said to him, Go, wash in the pool of Siloam (which means Sent). So he went and washed and came back seeing. The neighbors and those who had seen him before as a beggar were saying, Is this not the man who used to sit and beg? Some said, It is he. Others said, No, but he is like him. He kept saying, I am the man. So they said to him, Then how were your eyes opened? He answered, The man called Jesus made mud and anointed my eyes and said to me, Go to Siloam and wash. So I went and washed and received my sight. They said to him, Where is he? He said, I do not know. They brought to the Pharisees the man who had formerly been blind. Now it was a Sabbath day when Jesus made the mud and opened his eyes. So the Pharisees again asked him how he had received his sight. And he said to them, He put mud on my eyes, and I washed, and I see. Some of the Pharisees said, This man is not from God, for he does not keep the Sabbath. But others said, How can a man who is a sinner do such signs? And there was a division among them. So they said again to the blind man, What do you say about him, since he has opened your eyes? He said, He is a prophet. The Jews did not believe that he had been blind and had received his sight, until they called the parents of the man who had received his sight and asked them, Is this your son, who you say was born blind? How then does he now see? His parents answered, We know that this is our son and that he was born blind. But how he now sees we do not know, nor do we know who opened his eyes. Ask him; he is of age. He will speak for himself. (His parents said these things because they feared the Jews, for the Jews had already agreed that if anyone should confess Jesus to be Christ, he was to be put out of the synagogue.) Therefore his parents said, He is of age; ask him. So for the second time they called the man who had been blind and said to him, Give glory to God. We know that this man is a sinner. He answered, Whether he is a sinner I do not know. One thing I do know, that though I was blind, now I see. They said to him, What did he do to you? How did he open your eyes? He answered them, I have told you already, and you would not listen. Why do you want to hear it again? Do you also want to become his disciples? And they reviled him, saying, You are his disciple, but we are disciples of Moses. We know that God has spoken to Moses, but as for this man, we do not know where he comes from. The man answered, Why, this is an amazing thing! You do not know where he comes from, and yet he opened my eyes. We know that God does not listen to sinners, but if anyone is a worshiper of God and does his will, God listens to him. Never since the world began has it been heard that anyone opened the eyes of a man born blind. If this man were not from God, he could do nothing. They answered him, You were born in utter sin, and would you teach us? And they cast him out. Jesus heard that they had cast him out, and having found him he said, Do you believe in the Son of Man? He answered, And who is he, sir, that I may believe in him? Jesus said to him, You have seen him, and it is he who is speaking to you. He said, Lord, I believe, and he worshiped him. Jesus said, For judgment I came into this world, that those who do not see may see, and those who see may become blind. Some of the Pharisees near him heard these things, and said to him, Are we also blind? Jesus said to them, If you were blind, you would have no guilt; but now that you say, We see, your guilt remains. (ESV)
 #+END_QUOTE
 
 Gal 6:2-6 is saying that in bearing one-another's burdens a person fulfills the law/commandments of Christ. So the type of law-fulfilling love of God that those who are in Christ have involves abiding in Jesus' commandments and bearing one-another's burdens:
