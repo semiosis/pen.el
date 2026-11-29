@@ -219,4 +219,11 @@
 
    (error (concat "Can't find " p " in loaded packages"))))
 
+;; (defun pel-debugger (&rest debugger-args)
+;;   (tv
+;;    (backtrace-to-string (backtrace-get-frames 'backtrace))))
+
+;; (let ((debugger #'pel-debugger))
+;;   (apply 'kasdljfkasdf '()))
+
 (provide 'pen-debug)

@@ -23,14 +23,17 @@
 
 (memoize 'bible-verse-url)
 
+;; ev:org-link-parameters
+
 (org-link-set-parameters
  "bible"
  :export (lambda (path desc backend)
-           (let ((title (or desc
-                            (s-replace-regexp "^[^:]*:" "" path)))
-                 (url (bible-verse-url path))
-                 ;; (urlsegment (urlencode path))
-                 )
+           (let* ((title (or desc
+                             (s-replace-regexp "^[^:]*:" "" path)))
+                  (path (s-replace-regexp "\\(.*\\) (.*)" "\\1" path))
+                  (url (bible-verse-url path))
+                  ;; (urlsegment (urlencode path))
+                  )
              (cond
               ((eq 'html backend)
                (format "<a href=\"%s\">%s</a>" url title))

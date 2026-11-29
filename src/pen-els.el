@@ -9,6 +9,65 @@
 
 (defalias 're-match-p 'string-match)
 
+(defun pen-q (&rest strings)
+  (let ((print-escape-newlines t))
+    (mapconcat 'identity (mapcar 'prin1-to-string-safe strings) " ")))
+
+(defun e/pen-list2cmd-f (l)
+  (mapconcat 'pen-q l " "))
+
+(defalias 'pen-list2cmd-f 'e/pen-list2cmd-f)
+
+(defun pen-cmd-f (&rest args)
+  "This uses e:cmd-nice-posix"
+  ;; default-directory specified here to avoid a bug with tramp
+  (let ((default-directory "/"))
+    ;; (pen-list2cmd-f (-filter 'identity args))
+    (pen-list2cmd-f (-filter 'identity args))))
+
+(defalias 'cmd-f 'pen-cmd-f)
+(defalias 'cmd 'pen-cmd-f)
+
+(defun scrape-biblegateway-urls (input)
+  ;; (pen-sn-basic "scrape '\\*[[[^]]*biblegateway.com/passage" input)
+  ;; (pen-sn-basic "scrape '\\*\\[\\[[[[^]]]]*biblegateway.com/passage'" input)
+  (pen-sn-basic "scrape '\\*.*biblegateway.com/passage'" input)
+  ;; (pen-sn-basic "cat" input)
+  )
+
+(defun sh-scrape (input pattern)
+  ;; (pen-sn-basic "scrape '\\*[[[^]]*biblegateway.com/passage" input)
+  ;; (pen-sn-basic "scrape '\\*\\[\\[[[[^]]]]*biblegateway.com/passage'" input)
+  (pen-sn-basic (cmd "scrape" pattern) input)
+  ;; (pen-sn-basic (cmd "myeval" "-tv" "cat") input)
+  ;; (pen-sn-basic "cat" input)
+  )
+
+(defun scrape-list (re s &optional delim)
+  "Return a list of matches of re within s.
+delim is used to guarantee the function returns multiple matches per line
+(pen-etv (scrape \"\\b\\w+\\b\" (buffer-string) \" +\"))"
+  (if delim
+      (setq s (pen-list2str (s-split delim s))))
+  (-flatten
+   (cl-loop
+    for
+    line
+    in
+    (s-split "\n" (str s))
+    collect
+    (if (string-match-p re line)
+        (s-replace-regexp (concat "^.*\\(" re "\\).*") "\\1" line)))))
+
+(defun scrape (re s &optional delim)
+  "Return a list of matches of re within s.
+delim is used to guarantee the function returns multiple matches per line
+(pen-etv (scrape \"\\b\\w+\\b\" (buffer-string) \" +\"))"
+  (pen-list2str (scrape-list re s delim)))
+
+(defun e-scrape (input pattern)
+  (scrape pattern input))
+
 ;; Yes, that works now cmd-2d-to-1d yo
 
 (comment

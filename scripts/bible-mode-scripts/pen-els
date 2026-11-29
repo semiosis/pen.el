@@ -3,6 +3,8 @@ export TTY
 
 # This script runs a standalone vanilla emacs to run code
 
+# e:/root/.emacs.d/host/pen.el/src/pen-els.el
+
 # . $SCRIPTS/lib/hs
 
 sn="$(basename -- "$0")"
@@ -45,7 +47,7 @@ case "$sn" in
         fun_name=get-haystacks-and-findstrs-from-rosie-grep-sexp
     };;
 
-    pen-els) {
+    pen-els|pel) {
         fun_name="$1"
         shift
     }
@@ -80,15 +82,25 @@ output_fp="$(0</dev/null tf -X output txt)"
 # OK, therefore, the arguments go:
 # - fun_name input_fp output_fp [&rest]
 
+rm -f /tmp/pel-debug-output.txt
+
 if test "$use_tcp" = "y"; then
     # - Maybe I should implement this inside the pen-e command
     # - This needs to use q-cip
     pen-e -E-tcp-echo "(sqrt 5)"
 else
-    pen.els "$fun_name" "$input_fp" "$output_fp" "$@" 2>/dev/null
+    # If stdout is allowed then backtrace output will appear.
+    # But if I want to see a backtrace, use debug.
+    # e.g. cat $MYGIT_HOST/semiosis/thoughts-on-theology/README.org | head -n 10000 | debug pel dsfdlkjddsdcat | v
+    emacs_output="$(unbuffer pen.els "$fun_name" "$input_fp" "$output_fp" "$@")"
 fi
 
 ret="$?"
+
+if test "$DEBUG" = "y"; then
+    test -f /tmp/pel-debug-output.txt && cat /tmp/pel-debug-output.txt | tv &>/dev/null
+    printf -- "%s\n" "$emacs_output" | tv &>/dev/null
+fi
 
 # Do I remove the temp files?
 # I think I should.

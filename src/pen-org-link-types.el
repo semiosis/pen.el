@@ -4,8 +4,8 @@
 
 (setq org-confirm-elisp-link-function nil)
 
-
 ;; ev:org-link-parameters
+
 ;; [[edit-var-elisp:-org-link-parameters]]
 
 ;; [[el:(etv (org-link-types))]]

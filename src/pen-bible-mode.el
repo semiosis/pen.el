@@ -846,11 +846,14 @@
 
 ;; (bible-mode-lookup "Ps.33.6")
 ;; (bible-mode-lookup "Ps 33:6")
+(comment
+ (sor (s-replace-regexp ".*(\\(.*\\))" "\\1" "John 9:1 (ESV)")))
 (defun bible-mode-lookup (&optional text module buf)
   "Follows the hovered verse in a `bible-search-mode' buffer,
 creating a new `bible-mode' buffer positioned at the specified verse."
   (interactive (list (bible-get-text-here)))
 
+  ;; (setq text (s-replace "_" " " text))
   (setq text (or text (bible-get-text-here)))
   (setq text (pen-snc "canonicalise-bible-ref" text))
 
@@ -859,7 +862,9 @@ creating a new `bible-mode' buffer positioned at the specified verse."
   ;; (mapcar 'car bible-mode-book-chapters)
 
   (let* ((module
-          (or module default-bible-mode-book-module))
+          (or module
+              (sor (s-replace-regexp ".*(\\(.*\\))" "\\1" text))
+              default-bible-mode-book-module))
          (ot text)
 
          (maybebook

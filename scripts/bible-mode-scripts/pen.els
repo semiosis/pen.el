@@ -7,6 +7,9 @@
 ;; input_fp="$(cat | tf txt)"
 ;; canonicalise-bible-book-title-els =(echo 'I Thessalonians') 2>/dev/null
 
+;; (setq large-file-warning-threshold 10000000)
+(setq large-file-warning-threshold nil)
+
 (defmacro comment (&rest body) nil)
 
 (defmacro defset (symbol value &optional documentation)
@@ -214,6 +217,11 @@
                  (f-delete tf_exit_code)))
         output))))
 
+(defalias 'sn 'pen-sn-basic)
+
+(defun sni (stdin cmd &optional dir)
+  (sn cmd stdin dir))
+
 ;; (message "%s" (bible-canonicalise-ref (car argv) (cadr argv)))
 
 (defun cat-to-file (stdin file_path)
@@ -309,6 +317,54 @@
 ;; Shared functions for pen.els and pen
 (maybe-load "$EMACSD/pen.el/src/pen-els.el")
 
+(defun getcpuprofileout ()
+  (if (string-equal (getenv "DEBUG") "y")
+      (with-current-buffer (profiler-report-setup-buffer (profiler-cpu-profile))
+        (end-of-buffer)
+        (while (> (line-number-at-pos (point)) 1)
+          (previous-line)
+          (profiler-report-expand-entry 4))
+        (buffer-string))))
+
+(defun getmemoryprofileout ()
+  (if (string-equal (getenv "DEBUG") "y")
+      (with-current-buffer (profiler-report-setup-buffer (profiler-memory-profile))
+        (end-of-buffer)
+        (while (> (line-number-at-pos (point)) 1)
+          (previous-line)
+          (profiler-report-expand-entry 4))
+        (buffer-string))))
+
+(load "backtrace")
+
+(if (string-equal (getenv "DEBUG") "y")
+    (setq debug-on-error t))
+
+;; (call-interactively 'toggle-debug-on-error)
+
+(defun pel-debugger (&rest debugger-args)
+  ;; The j:tv function isn't available here
+  (write-to-file
+   (backtrace-to-string (backtrace-get-frames 'backtrace))
+   ;; (with-temp-buffer
+   ;;   (let ((standard-output (current-buffer)))
+   ;;     (backtrace)
+   ;;     (buffer-string)))
+   "/tmp/pel-debug-output.txt"
+   ;; (backtrace-to-string (backtrace-get-frames 'backtrace))
+   ))
+
+;; (let ((debugger #'pel-debugger))
+;;   (apply 'dlksjfadkl '()))
+
+;; (comment
+;;  (let ((debugger #'pel-debugger))
+;;    (apply 'dlksjfadkl)))
+
+(defun messages-buffer-string ()
+  (with-current-buffer "*Messages*"
+    (buffer-string)))
+
 ;; Take the function name as the first argument
 (let* ((fun_name (car argv))
        ;; output_fp functions as stdin and stdout
@@ -316,15 +372,38 @@
        (input_fp (cadr argv))
        (output_fp (caddr argv))
        (input (chomp (e/cat input_fp)))
+       (debugger #'pel-debugger)
        ;; (matches-fp (cadr argv))
        ;; (bytepos-fp (caddr argv))
        ;; (transformed-fp (cadddr argv))
        )
+  ;; (apply (intern "dlksjfadkl") '())
 
-  (write-to-file
-   ;; ditch the first 3 arguments
-   (apply (intern fun_name)
-          (if (sor input)
-              (cons input (cdddr argv))
-            (cdddr argv)))
-   output_fp))
+  (if (string-equal (getenv "DEBUG") "y")
+      (profiler-start 'cpu+mem))
+
+  (let* ((funout
+          (apply
+           (intern fun_name)
+           ;; ditch the first 3 arguments
+           (if (sor input)
+               (cons input (cdddr argv))
+             (cdddr argv))))
+         (discard (if (string-equal (getenv "DEBUG") "y")
+                      (profiler-stop)))
+         (cpuprofileout (getcpuprofileout))
+         (memprofileout (getmemoryprofileout)))
+
+    (if (sor cpuprofileout)
+        (tv cpuprofileout))
+    (if (sor memprofileout)
+        (tv memprofileout))
+    (write-to-file
+     funout
+     output_fp)
+
+    ;; This is being taken care of in e:pel
+    ;; (if (string-equal (getenv "DEBUG") "y")
+    ;;     (tv (messages-buffer-string)))
+
+    ))

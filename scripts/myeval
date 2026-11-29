@@ -91,7 +91,12 @@ else
     fi
 
     if test "$DO_TV" = "y"; then
-        echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
+        if stdin_exists; then
+            exec < <(tv)
+            echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
+        else
+            echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
+        fi
     fi
 
     if test "$do_echo_pwd" = "y" && test "$do_echo" = "y"; then

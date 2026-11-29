@@ -118,6 +118,11 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
             }
             ;;
 
+            numbered|nrd) {
+                export NUMBERED=y
+            }
+            ;;
+
             with-anno|wan|ano) {
                 export ANNOTATED=y
 
