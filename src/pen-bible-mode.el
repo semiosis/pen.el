@@ -863,7 +863,9 @@ creating a new `bible-mode' buffer positioned at the specified verse."
 
   (let* ((module
           (or module
-              (sor (s-replace-regexp ".*(\\(.*\\))" "\\1" text))
+              (sor
+               (if (string-match-p ".*(.*)" text)
+                   (s-replace-regexp ".*(\\(.*\\))" "\\1" text)))
               default-bible-mode-book-module))
          (ot text)
 
@@ -924,6 +926,12 @@ creating a new `bible-mode' buffer positioned at the specified verse."
 
       (if (not (major-mode-p 'bible-mode))
           (setq bible-mode-book-module module))
+
+      ;; (tv (cmd (+ (bible-mode--get-book-global-chapter book) (string-to-number chapter))
+      ;;          (string-to-number verse)
+      ;;          module
+      ;;          nil
+      ;;          buf))
 
       (bible-open (+ (bible-mode--get-book-global-chapter book) (string-to-number chapter))
                   (string-to-number verse)

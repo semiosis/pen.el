@@ -28,10 +28,11 @@
 (defalias 'cmd-f 'pen-cmd-f)
 (defalias 'cmd 'pen-cmd-f)
 
+;; cat $MYGIT_HOST/semiosis/thoughts-on-theology/README.org | pel scrape-biblegateway-urls | v
 (defun scrape-biblegateway-urls (input)
   ;; (pen-sn-basic "scrape '\\*[[[^]]*biblegateway.com/passage" input)
   ;; (pen-sn-basic "scrape '\\*\\[\\[[[[^]]]]*biblegateway.com/passage'" input)
-  (pen-sn-basic "scrape '\\*.*biblegateway.com/passage'" input)
+  (pen-sn-basic (cmd "scrape" "\\*\\[\\[[^]].*biblegateway.com/passage[^]]*\\]\\[[^]]*\\]\\]\\*") input)
   ;; (pen-sn-basic "cat" input)
   )
 
