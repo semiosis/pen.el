@@ -162,19 +162,19 @@
 
 (defun org-export-to-file-around-advice (proc &rest args)
   (let* ((obuftext (buffer-string))
-         (_ (replace-string " ^{" " \\nbsp{}^{" nil
-                            (point-min)
-                            (point-max)))
-         (_ (replace-string "[^{" "[\\nbsp{}^{" nil
-                            (point-min)
-                            (point-max)))
-         (res (apply proc args))
-         (_ (replace-string " \\nbsp{}^{" " ^{" nil
-                            (point-min)
-                            (point-max)))
-         (_ (replace-string "\\nbsp{}^{" "^{" nil
+         (_ (shut-up (replace-string " ^{" " \\zwsp{}^{" nil
                             (point-min)
                             (point-max))))
+         (_ (shut-up (replace-string "[^{" "[\\zwsp{}^{" nil
+                            (point-min)
+                            (point-max))))
+         (res (apply proc args))
+         (_ (shut-up (replace-string " \\zwsp{}^{" " ^{" nil
+                            (point-min)
+                            (point-max))))
+         (_ (shut-up (replace-string "\\zwsp{}^{" "^{" nil
+                            (point-min)
+                            (point-max)))))
 
     ;; This just fixes a display artifact with the org links
     (remove-overlays (point-min) (point-max))
