@@ -27,6 +27,19 @@
 ;; TODO Fix it
 ;; (require 'helm-org-ql)
 
+(setq org-use-sub-superscripts '{})
+(setq org-export-with-sub-superscripts '{})
+
+;; https://emacs.stackexchange.com/questions/49038/how-can-i-get-superscripts-at-the-beginning-of-a-line-in-org-mode
+(add-to-list 'org-entities-user
+      '("zwsp"
+      "\\hspace{0pt}"       ; latex
+      nil             ; not in math-mode
+      "&#8203;"           ; html
+      ""              ; ascii
+      nil                 ; latin1 not sure what to put here
+      "​"             ; utf-8
+      ))
 
 (defun org-link-minor-mode-maybe (arg)
   (interactive)
