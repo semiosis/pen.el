@@ -37,4 +37,5 @@ maybe_spin() {
     fi
 }
 
-maybe_spin pen-tm -s -tout nw -d -t pen: -coe -E "$CMD" | pavs
+# maybe_spin pen-tm -s -tout nw -d -t pen: -coe -E "$CMD" | pavs
+maybe_spin pen-tm -s -tout nw -d -coe -E "$CMD" | pavs

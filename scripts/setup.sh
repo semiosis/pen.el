@@ -2944,3 +2944,9 @@ e ia dired-lsi
 e ia vimish-fold
 
 agi bbe
+
+e ia coterm
+
+e ia -r sweeprolog
+
+e ia mines poker ascii-table

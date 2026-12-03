@@ -1,5 +1,6 @@
 #!/usr/bin/env swipl
 
+%% sp +/"^initialization(:Goal, +When)" "/tmp/ZNVxrT."
 :- initialization(main, main).
 
 main(Argv) :-

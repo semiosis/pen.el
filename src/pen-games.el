@@ -2,7 +2,8 @@
 (require 'wordel)
 (require 'maces-game)
 (require 'snake)
-
+(require 'mines)
+(require 'poker)
 
 ;; This is just so the highlighted current line doesn't interfere with the game border
 (defun move-cursor-to-end-of-buffer--around-advice (proc &rest args)

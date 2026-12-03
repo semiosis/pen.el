@@ -1632,105 +1632,117 @@ xdg-open is a desktop utility that calls your preferred web browser."
     (pen-sn (cmd "download-file" url) nil nil nil tl))))
 
 (defun pen-advice-handle-url (proc &rest args)
-  (let ((url (car args)))
-    (setq url (pen-redirect url))
+  ;; So that the advice does not double-up for j:eww and j:eww-browse-url
+  (cl-letf (((symbol-function 'pen-advice-handle-url)
+             (lambda (proc &rest args)
+               (apply proc args))))
 
-    (cond ((string-match-p "google.com/url\\?q=" url)
-           (setq url (urldecode (pen-sed "/.*google.com\\/url?q=/{s/^.*google.com\\/url?q=\\([^&]*\\)&.*/\\1/}" url)))))
+    (let ((url (car args)))
+      (setq url (pen-redirect url))
 
-    (cond
-     ;; Pass through `pen-handle-url` first.
-     ;; If it is handled by `pen-handle-url`
-     ;; then snq will return true. Otherwise, continue matching.
-     ((pen-snq (pen-cmd-safe "pen-handle-url" url))
-      t)
-     ((string-match-p "https?://github.com/.*/issues" url)
-      (let ((res (apply proc args))) res))
-     ((string-match "^https?://asciinema.org/a/[a-zA-Z0-9]+/?$" url)
-      (pen-tm-asciinema-play url))
-     ((string-match-p "https?://gist.github.com/" url)
-      (pen-sps (concat "o " (pen-q url))))
-     ((and eww-ff-dom-matchers
-           (-reduce (lambda (a b) (or a b))
-                    (mapcar (lambda (e) (string-match-p e url))
-                            (or (-filter-not-empty-string eww-ff-dom-matchers)
-                                '(nil)))))
-      (pen-snc (pen-cmd-safe "sps" "ff" url)))
-     ;; This could be a raw code link such as https://raw.githubusercontent.com/kiwanami/emacs-ctable/master/readme.md
-     ;; ((string-match-p "https?://raw.githubusercontent.com/" url)
-     ;;  (pen-sps (concat "o " (pen-q url))))
-     ((string-match-p "https?://arxiv.org/\\(abs\\|pdf\\)/" url)
-      (pen-sps (concat "o " (pen-q url))))
-     ((string-match-p "https?://www.youtube.com/" url)
-      (pen-sps (concat "ff " (pen-q url))))
-     ((string-match-p "https?://.*/.*\\.\\(lhs\\)" url)
-      (dump-url-file-and-edit url))
-     ((or (string-match-p "stackoverflow.com/[aq]" url)
-          (string-match-p "serverfault.com/[aq]" url)
-          (string-match-p "askubuntu.com/[aq]" url)
-          (string-match-p "superuser.com/[aq]" url)
-          (string-match-p ".stackexchange.com/[aq]" url))
-      (sx-from-url url))
-     ((or (string-match-p "search\\.google\\.com/search-console" url)
-          (string-match-p "mullikine\\.matomo\\.cloud" url))
-      (pen-chrome url))
-     ((or (string-match-p "asciinema\\.org/a/" url))
-      (nw (concat "o " (pen-q url))))
-     ((or (string-match-p "www\\.google\\.com/search\\?" url))
-      ;; http://www.google.com/search?ie=utf-8&oe=utf-8&q=farming%20technology
-      (pen-sps (concat "ff " (pen-q url))))
-     ((string-match-p "magnet:\\?xt" url)
-      (pen-sps (concat "rt " (pen-q url))))
-     ((string-match-p "https?://\\(github\\\).com/[^/]+/?$" url)
-      (let* ((author (s-replace-regexp "https?://github.com/" "" url))
-             (author (s-replace-regexp "/$" "" author)))
-        (gc (fz-gh-list-user-repos author))))
-     ((and (string-match-p "https?://\\(github\\|gitlab\\).com/[^/]+/[^/]+" url)
-           (not (string-match-p "https?://\\(github\\|gitlab\\).com/[^/]+/[^/]+/\\(archive\\|releases\\)" url)))
-      (gc url))
-     ((string-match-p "https?://.*\\.rss" url)
-      (elfeed-add-feed url :save t)
-      (elfeed))
-     ((string-match-p "https://libraries.io/.*/github.com%2F.*%2F" url)
-      (let ((url (concat "http://" (s-replace-regexp "^http.*//libraries.io/[^/]+/" "" url))))
-        (gc (urldecode url))))
-     ((and
-       eww-racket-doc-only-www
-       (string-match-p "http://racket/" (urldecode url)))
-      (setcar args (pen-cl-sn "fix-racket-doc-url -w" :stdin url :chomp t))
-      (let ((res (apply proc args)))
-        res))
-     ((or (string-match-p "^http.*\.deb$" url))
-      (wget url)
-      (message url))
-     (
-      ;; Capture groups appear to not work
-      (or (string-match-p "^http.*\.tar.gz$" url)
-          (string-match-p "^http.*\.zip$" url)
-          (string-match-p "https?://\\(github\\|gitlab\\).com/[^/]+/[^/]+/\\(archive/.\\)" url))
-      (wget url (mu "$DUMP$NOTES/ws/download/"))
-      (message url))
-     (
-      ;; Capture groups appear to not work
-      (or (string-match-p "^http.*\\.pdf$" url)
-          (string-match-p "^http.*\\.epub$" url)
-          (string-match-p "^http.*/openreview.net/pdf" url)
-          (string-match-p "^http.*\\.azw3$" url)
-          (string-match-p "/get.php\\?md5=" url)
-          (string-match-p "^http.*\\.djvu$" url))
-      (wget url (mu "$DUMP$NOTES/ws/pdf/incoming/"))
-      (message url))
-     (t (let ((res (apply proc (cons url (cdr args)))))
-          res)))))
+      (cond ((string-match-p "google.com/url\\?q=" url)
+             (setq url (urldecode (pen-sed "/.*google.com\\/url?q=/{s/^.*google.com\\/url?q=\\([^&]*\\)&.*/\\1/}" url)))))
+
+      (cond
+       ;; Pass through `pen-handle-url` first.
+       ;; If it is handled by `pen-handle-url`
+       ;; then snq will return true. Otherwise, continue matching.
+       ((pen-snq (pen-cmd-safe "pen-handle-url" url))
+        t)
+       ((string-match-p "https?://github.com/.*/issues" url)
+        (let ((res (apply proc args))) res))
+       ((string-match "^https?://asciinema.org/a/[a-zA-Z0-9]+/?$" url)
+        (pen-tm-asciinema-play url))
+       ((string-match-p "https?://gist.github.com/" url)
+        (pen-sps (concat "o " (pen-q url))))
+       ((and eww-ff-dom-matchers
+             (-reduce (lambda (a b) (or a b))
+                      (mapcar (lambda (e) (string-match-p e url))
+                              (or (-filter-not-empty-string eww-ff-dom-matchers)
+                                  '(nil)))))
+        (pen-snc (pen-cmd-safe "sps" "ff" url)))
+       ;; This could be a raw code link such as https://raw.githubusercontent.com/kiwanami/emacs-ctable/master/readme.md
+       ;; ((string-match-p "https?://raw.githubusercontent.com/" url)
+       ;;  (pen-sps (concat "o " (pen-q url))))
+       ((string-match-p "https?://arxiv.org/\\(abs\\|pdf\\)/" url)
+        (pen-sps (concat "o " (pen-q url))))
+       ((and (or (s-match "youtube.com/watch" url)
+                 (s-match "https://youtu.be/" url))
+             (yn "eww doesn't render youtube well. use ff?"))
+        (pen-sps (concat "ff " (pen-q url))))
+       ((string-match-p "https?://.*/.*\\.\\(lhs\\)" url)
+        (dump-url-file-and-edit url))
+       ((or (string-match-p "stackoverflow.com/[aq]" url)
+            (string-match-p "serverfault.com/[aq]" url)
+            (string-match-p "askubuntu.com/[aq]" url)
+            (string-match-p "superuser.com/[aq]" url)
+            (string-match-p ".stackexchange.com/[aq]" url))
+        (sx-from-url url))
+       ((or (string-match-p "search\\.google\\.com/search-console" url)
+            (string-match-p "mullikine\\.matomo\\.cloud" url))
+        (pen-chrome url))
+       ((or (string-match-p "asciinema\\.org/a/" url))
+        (nw (concat "o " (pen-q url))))
+       ((or (string-match-p "www\\.google\\.com/search\\?" url))
+        ;; http://www.google.com/search?ie=utf-8&oe=utf-8&q=farming%20technology
+        (pen-sps (concat "ff " (pen-q url))))
+       ((string-match-p "magnet:\\?xt" url)
+        (pen-sps (concat "rt " (pen-q url))))
+       ((string-match-p "https?://\\(github\\\).com/[^/]+/?$" url)
+        (let* ((author (s-replace-regexp "https?://github.com/" "" url))
+               (author (s-replace-regexp "/$" "" author)))
+          (gc (fz-gh-list-user-repos author))))
+       ((and (string-match-p "https?://\\(github\\|gitlab\\).com/[^/]+/[^/]+" url)
+             (not (string-match-p "https?://\\(github\\|gitlab\\).com/[^/]+/[^/]+/\\(archive\\|releases\\)" url)))
+        (gc url))
+       ((string-match-p "https?://.*\\.rss" url)
+        (elfeed-add-feed url :save t)
+        (elfeed))
+       ((string-match-p "https://libraries.io/.*/github.com%2F.*%2F" url)
+        (let ((url (concat "http://" (s-replace-regexp "^http.*//libraries.io/[^/]+/" "" url))))
+          (gc (urldecode url))))
+       ((and
+         eww-racket-doc-only-www
+         (string-match-p "http://racket/" (urldecode url)))
+        (setcar args (pen-cl-sn "fix-racket-doc-url -w" :stdin url :chomp t))
+        (let ((res (apply proc args)))
+          res))
+       ((or (string-match-p "^http.*\.deb$" url))
+        (wget url)
+        (message url))
+       (
+        ;; Capture groups appear to not work
+        (or (string-match-p "^http.*\.tar.gz$" url)
+            (string-match-p "^http.*\.zip$" url)
+            (string-match-p "https?://\\(github\\|gitlab\\).com/[^/]+/[^/]+/\\(archive/.\\)" url))
+        (wget url (mu "$DUMP$NOTES/ws/download/"))
+        (message url))
+       (
+        ;; Capture groups appear to not work
+        (or (string-match-p "^http.*\\.pdf$" url)
+            (string-match-p "^http.*\\.epub$" url)
+            (string-match-p "^http.*/openreview.net/pdf" url)
+            (string-match-p "^http.*\\.azw3$" url)
+            (string-match-p "/get.php\\?md5=" url)
+            (string-match-p "^http.*\\.djvu$" url))
+        (wget url (mu "$DUMP$NOTES/ws/pdf/incoming/"))
+        (message url))
+       (t (let ((res (apply proc (cons url (cdr args)))))
+            res))))))
 
 ;; This is needed because so many functions are missing in Pen.el
 (advice-add 'pen-advice-handle-url :around #'ignore-errors-around-advice)
 ;; (advice-remove 'pen-advice-handle-url #'ignore-errors-around-advice)
 
+
+(comment
+ (eww "https://youtu.be/La7TpqSmuJk?t=598")
+ (eww-browse-url "https://youtu.be/La7TpqSmuJk?t=598"))
+
 (advice-remove 'eww-browse-url #'pen-advice-handle-url)
 (advice-add 'eww-browse-url :around #'pen-advice-handle-url)
 
-;; Don't do this until I'm sure it works
+;; This doubles it up when eww-browse-url is used
 (advice-remove 'eww #'pen-advice-handle-url)
 (advice-add 'eww :around #'pen-advice-handle-url)
 

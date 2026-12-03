@@ -563,6 +563,10 @@ Any extra args go to that function"
   )
 (defalias 'eshell/eshell 'eshell-sps)
 
+(defun eshell/ecalc ()
+  (interactive)
+  (call-interactively 'calc-edit-scratch))
+
 (defun eshell-sph ()
   (interactive)
   (if (>= (prefix-numeric-value current-prefix-arg) 4)

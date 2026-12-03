@@ -2426,3 +2426,7 @@ nhexl-mode
 vimish-fold
 vimgolf
 vim-empty-lines-mode
+coterm
+sweeprolog
+poker
+ascii-table

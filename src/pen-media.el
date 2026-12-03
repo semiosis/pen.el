@@ -159,7 +159,7 @@
 
   (let ((transcript (pen-cl-sn (concat "pen-readsubs " (pen-q url) " | cat") :chomp t)))
     (if do-etv
-        (tvs transcript)
+        (etv transcript)
       transcript)))
 
 (defun pen-readsubs-youtube (url)

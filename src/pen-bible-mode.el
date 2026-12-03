@@ -411,7 +411,7 @@
           (search-forward-regexp search-on-search nil t)))
     (pop-to-buffer buf nil t)))
 
-(defun bible-mode--exec-diatheke(query &optional filter format searchtype module range)
+(defun bible-mode--exec-diatheke (query &optional filter format searchtype module range)
   "Executes `diatheke' with specified query options, returning the output."
   (with-temp-buffer
     (let (
@@ -426,9 +426,7 @@
       (if searchtype (setq args (append args (list
                                               "-s" (pcase searchtype
                                                      ("lucene" "lucene")
-                                                     ("phrase" "phrase")
-                                                     )
-                                              ))))
+                                                     ("phrase" "phrase"))))))
       (setq args (append args
                          (if range
                              (list
@@ -1332,7 +1330,9 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
              )))
       (progn
         ;; This does more than just the starting space
-        (if (and (not (eq (dom-tag subnode) 'p)) (not (eq (dom-tag subnode) 'q)) (not (eq "" (dom-text subnode))))
+        (if (and (not (eq (dom-tag subnode) 'p))
+                 (not (eq (dom-tag subnode) 'q))
+                 (not (eq "" (dom-text subnode))))
             (insert " "))
 
         (bible-mode--insert-domnode-recursive subnode dom iproperties notitle)

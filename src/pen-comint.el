@@ -4,6 +4,9 @@
 (require 'comint-histories)
 (require 'helm-comint)
 (require 'comint-mime)
+(require 'coterm)
+
+(advice-add 'shell :around 'coterm-apply)
 
 ;; I don't think I really want this. I like to keep my emacs system pure
 ;; (require 'comint-intercept)
@@ -172,5 +175,23 @@
 ;; (advice-remove 'pen-comint-del #'shut-up-around-advice)
 
 (define-key comint-mode-map (kbd "M-r") nil)
+
+;; This is an attempt at getting comint buffers such as [[eshell:(comint-quick "calc")]] to quit with C-d
+;; But it doesn't work.
+(comment
+ (add-hook 'comint-exec-hook 'setup-comint-cd-quit)
+ (remove-hook 'comint-exec-hook 'setup-comint-cd-quit)
+
+ (defun setup-comint-cd-quit ()
+   (let* ((buffer (current-buffer))
+          (process (get-buffer-process buffer))
+          (sentinel (process-sentinel process)))
+     (set-process-sentinel
+      process
+      `(lambda (proc event)
+         (when ,sentinel
+           (funcall ,sentinel proc event))
+         (unless (buffer-live-p proc)
+           (kill-buffer ,buffer)))))))
 
 (provide 'pen-comint)

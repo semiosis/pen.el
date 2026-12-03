@@ -1,6 +1,9 @@
 (require 'prolog-ls)
 (require 'ob-prolog)
 
+;; query SWI Prolog directly from Elisp
+(require 'sweeprolog)
+
 (ignore-errors
   (use-package ediprolog)
   (require 'ediprolog))

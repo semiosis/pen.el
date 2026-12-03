@@ -5,34 +5,50 @@
 (defun pen-emacs-web-browse (url &optional _new-window)
   (interactive (list (pen-web-history)))
 
-  (let ((br
-         (pen--qa
-          (list2str
-           `("*Select browser* for j:pen-emacs-web-browse."
-             ;; (pen-org-template-gen "org")
-             ,(format "+ url :: [[%s]]" url)))
-          (list
-           :f "ff"
-           :e (cond
-               ((string-match-p "www.reddit.com/r/" url) "eww (_not working_)")
-               (t "eww"))
-           :r "rdrview"
-           :w "w3m"
-           :b "browsh"
-           :y (cond
-               ((string-match-p "www.reddit.com/r/" url) "carbonyl (/recommended/)")
-               (t "carbonyl"))
-           :l "elinks"
-           :d "elinks-dump"
-           :D "elinks-dump-chrome"
-           :B "ebrowsh"
-           :I "w3m"
-           :u "default"
-           :. "edit"))))
+  (let* ((options '())
+         (_
+          (if (or (s-match "youtube.com/watch" url)
+                  (s-match "https://youtu.be/" url))
+              (setq options (append options (list :r "~readsubs~")))))
+         (_
+          (setq options
+                (append
+                 options
+                 (list
+                  :f "ff"
+                  :e (cond
+                      ((string-match-p "www.reddit.com/r/" url) "eww (_not working_)")
+                      (t "eww"))
+                  :v "rdrview"
+                  :w "w3m"
+                  :b "browsh"
+                  :y (cond
+                      ((string-match-p "www.reddit.com/r/" url) "carbonyl (/recommended/)")
+                      (t "carbonyl"))
+                  :l "elinks"
+                  :d "elinks-dump"
+                  :D "elinks-dump-chrome"
+                  :B "ebrowsh"
+                  :c "chrome"
+                  :I "w3m"
+                  :u "default"
+                  :. "edit"))))
+         ;; (_
+         ;;  (if (or (s-match "youtube.com/watch" url)
+         ;;          (s-match "https://youtu.be/" url))
+         ;;      (setq options (append options (list :r "readsubs")))))
+         (br
+          (pen--qa
+           (list2str
+            `("*Select browser* for j:pen-emacs-web-browse."
+              ;; (pen-org-template-gen "org")
+              ,(format "+ url :: [[%s]]" url)))
+           options)))
 
     (if br
         (progn
           (setq br (s-replace-regexp " .*" "" br))
+          (setq br (s-replace-regexp "~" "" br))
 
           (pcase br
             ("eww" (eww-browse-url url _new-window))
@@ -41,9 +57,11 @@
             ("browsh" (browsh url))
             ("carbonyl" (carbonyl url))
             ("elinks" (elinks url))
+            ("readsubs" (pen-readsubs url t))
             ("elinks-dump-chrome" (elinks-dump-chrome url))
             ("ebrowsh" (eval `(pen-use-vterm (pen-term (cmd "browsh" ,url)))))
             ("rdrview" (rdrview url))
+            ("chrome" (chrome url))
             ("default" (browse-url-generic url _new-window))
             ("elinks-dump" (sps (cmd "elinks-dump" url)))
             ("ff" (sps (cmd "ff" url)))
@@ -87,8 +105,11 @@
             ;;  (pen-sps (concat "o " (pen-q url))))
             ((string-match-p "https?://arxiv.org/\\(abs\\|pdf\\)/" url)
              (pen-sps (concat "o " (pen-q url))))
-            ((string-match-p "https?://www.youtube.com/" url)
-             (pen-sps (concat "ff " (pen-q url))))
+            ;; ((and
+            ;;   (yn "Use ff?")
+            ;;   (or (s-match "youtube.com/watch" url)
+            ;;       (s-match "https://youtu.be/" url)))
+            ;;  (pen-sps (concat "ff " (pen-q url))))
             ((string-match-p "https?://.*/.*\\.\\(lhs\\)" url)
              (dump-url-file-and-edit url))
             ((or (string-match-p "stackoverflow.com/[aq]" url)

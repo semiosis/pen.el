@@ -71,6 +71,7 @@
 ;; Board games
 (sslk "lagbg" #'gomoku)
 (sslk "lagbc" #'chess)
+(sslk "lagbm" #'mines)
 ;; Arcade
 (sslk "lagds" #'snake)
 (sslk "lagdp" #'pong)
@@ -80,6 +81,7 @@
 (sslk "lagos" #'solitaire)
 ;; Cards
 (sslk "lagrr" #'cribbage)
+(sslk "lagrp" #'poker)
 ;; Math
 (sslk "lagmp" #'mpuz)
 ;; Simulation

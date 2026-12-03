@@ -174,6 +174,7 @@
             ("\\*Async Shell.*" :regexp t :ignore t)
             ("*Async Shell Command*" :ignore t :select nil :same nil)
             ("*Process List*" :select t :same t)
+            ("*ASCII*" :select t :same t)
             ("*pydoc*" :select nil :same t)
             ;; ("*Async Shell Command*" :select nil :same t)
             ("*url cookies*" :select nil :same t)
