@@ -50417,6 +50417,22 @@ If we focus our faith on the Lord Jesus Christ then through faith in the truth t
     + [[https://www.sefaria.org/Pirkei_Avot.2.16?lang=bi][Pirkei Avot 2:16]] :: He also used to say, "It is not our duty to complete the work, but neither art thou free to desist from it."
 
 It's good and glorifies God to keep obeying Jesus' commandments to serve Him, serving others, even if the devil puts pressure on you to make you fear for your own self-preservation.
+ 
+Christ is the founder and perfecter (completer) of the faith of His disciples.
+God finishes the good work He does in the lives of His children as we are obediently holding faith in Him:
+God is the one who brings sanctification to completion.
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Philippians%201%3A6&version=ESV][Philippians 1:6]]* - And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Hebrews%2012%3A2-5&version=ESV][Hebrews 12:2-5]]* - looking to Jesus, the founder and perfecter of our faith, who for the joy that was set before him endured the cross, despising the shame, and is seated at the right hand of the throne of God. Consider him who endured from sinners such hostility against himself, *so that you may not grow weary or fainthearted*. In your struggle against sin you have not yet resisted to the point of shedding your blood. And have you forgotten the exhortation that addresses you as sons? My son, do not regard lightly the discipline of the Lord, nor be weary when reproved by him. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A23-24&version=ESV][I Thessalonians 5:23-24]]* - Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
+#+END_QUOTE
 
 That doesn't mean we don't endeavour to meet the commandment of the Apostle Paul but we are baptised into Christ, not into Paul, and Christ is our Master, not Paul, nor the Law of Moses. We are enslaved to Christ who is our righteousness - we are enslaved to Righteousness, obeying Jesus. The requirement of the Law is really fulfilled in our hearts and then that should become apparent on our outside.
 
@@ -55434,21 +55450,33 @@ Hearkening, listening and obeying seems to be what we're called to do:
   *[[https://www.biblegateway.com/passage/?search=Deuteronomy%2028%3A1&version=ESV][Deuteronomy 28:1]]* - “Now it shall be, if you diligently obey the LORD your God, being careful to do all His commandments which I command you today, the LORD your God will set you high above all the nations of the earth. (NASB)
 #+END_QUOTE
 
-[[https://biblehub.com/interlinear/deuteronomy/28.htm][Interlinear]] of the initial part of *[[https://biblehub.com/interlinear/deuteronomy/28.htm][Deuteronomy 28:1]]*:
-
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  1961                        518
-  wə·hā·yāh,                  ’im-
-  וְהָיָ֗ה                        אִם־
-  Now it shall come to pass   if
-  Conj‑w | V‑Qal‑ConjPerf‑3ms Conj
-
-  8085         8085             6963           3068
-  šā·mō·w·a‘   tiš·ma‘          bə·qō·wl       Yah·weh
-  שָׁמ֤וֹעַ         תִּשְׁמַע֙             בְּקוֹל֙           יְהוָ֣ה
-  diligently   you obey         the voice      of Yahweh
-  V‑Qal‑InfAbs V‑Qal‑Imperf‑2ms Prep‑b | N‑msc N‑proper‑ms
-#+END_SRC
++ [[https://biblehub.com/interlinear/deuteronomy/28-1.htm][Deuteronomy 28:1]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Hebrew | Translation               | Grammar                           |
+    |--------------+-----------------+--------+---------------------------+-----------------------------------|
+    | [[strongs:H1961][H1961]]        | wə·hā·yāh,      | והיה   | And it shall come to pass | Conj‑w ¦ V‑Qal‑ConjPerf‑3ms       |
+    | [[strongs:H518][H518]]         | ’im-            | אם־    | if                        | Conj                              |
+    | [[strongs:H8085][H8085]]        | šā·mō·w·a‘      | שמוע   | listening                 | V‑Qal‑InfAbs                      |
+    | [[strongs:H8085][H8085]]        | tiš·ma‘         | תשמע   | you will listen           | V‑Qal‑Imperf‑2ms                  |
+    | [[strongs:H6963][H6963]]        | bə·qō·wl        | בקול   | to the voice              | Prep‑b ¦ N‑msc                    |
+    | [[strongs:H3068][H3068]]        | Yah·weh         | יהוה   | of YHWH                   | N‑proper‑ms                       |
+    | [[strongs:H430][H430]]         | ’ĕ·lō·he·ḵā,    | אלהיך  | your God                  | N‑mpc ¦ 2ms                       |
+    | [[strongs:H8104][H8104]]        | liš·mōr         | לשמר   | to observe carefully      | Prep‑l ¦ V‑Qal‑Inf                |
+    | [[strongs:H6213][H6213]]        | la·‘a·śō·wṯ     | לעשות  | to do                     | Prep‑l ¦ V‑Qal‑Inf                |
+    | [[strongs:H853][H853]]         | ’eṯ-            | את־    | -                         | DirObjM                           |
+    | [[strongs:H3605][H3605]]        | kāl-            | כל־    | all                       | N‑msc                             |
+    | [[strongs:H4687][H4687]]        | miṣ·wō·ṯāw,     | מצותיו | His commandments          | N‑fpc ¦ 3ms                       |
+    | [[strongs:H834][H834]]         | ’a·šer          | אשר    | that                      | Pro‑r                             |
+    | [[strongs:H595][H595]]         | ’ā·nō·ḵî        | אנכי   | I                         | Pro‑1cs                           |
+    | [[strongs:H6680][H6680]]        | mə·ṣaw·wə·ḵā    | מצוך   | command you               | V‑Piel‑Prtcpl‑msc ¦ 2ms           |
+    | [[strongs:H3117][H3117]]        | hay·yō·wm;      | היום   | today                     | Art ¦ N‑ms                        |
+    | [[strongs:H5414][H5414]]        | ū·nə·ṯā·nə·ḵā   | ונתנך  | that will set you         | Conj‑w ¦ V‑Qal‑ConjPerf‑3ms ¦ 2ms |
+    | [[strongs:H3068][H3068]]        | Yah·weh         | יהוה   | YHWH                      | N‑proper‑ms                       |
+    | [[strongs:H430][H430]]         | ’ĕ·lō·he·ḵā     | אלהיך  | your God                  | N‑mpc ¦ 2ms                       |
+    | [[strongs:H5945][H5945]]        | ‘el·yō·wn,      | עליון  | high                      | Adj‑ms                            |
+    | [[strongs:H5921][H5921]]        | ‘al             | על     | above                     | Prep                              |
+    | [[strongs:H3605][H3605]]        | kāl-            | כל־    | all                       | N‑msc                             |
+    | [[strongs:H1471][H1471]]        | gō·w·yê         | גויי   | nations                   | N‑mpc                             |
+    | [[strongs:H776][H776]]         | hā·’ā·reṣ.      | הארץ׃  | of the earth              | Art ¦ N‑fs                        |
 
 + [[https://biblehub.com/hebrew/6963.htm][6963. qol]] :: sound, voice
 + [[https://biblehub.com/hebrew/8085.htm][8085. shama]] :: to hear
@@ -55616,7 +55644,9 @@ Actually, at some stage I think we have to just rest in the knowledge that it's 
     time, a season, and then the whoredom
     came back where they went..
 
-    *[[https://www.biblegateway.com/passage/?search=Nahum%203%3A4&version=ESV][Nahum 3:4]]* - Because of the multitude of the whoredoms of the wellfavoured harlot, the mistress of witchcrafts, that selleth nations through her whoredoms, and families through her witchcrafts. (KJV)
+    #+BEGIN_QUOTE
+      *[[https://www.biblegateway.com/passage/?search=Nahum%203%3A4&version=ESV][Nahum 3:4]]* - Because of the multitude of the whoredoms of the wellfavoured harlot, the mistress of witchcrafts, that selleth nations through her whoredoms, and families through her witchcrafts. (KJV)
+    #+END_QUOTE
 
     How much do we we cling to the Lord in one season,
     but then when something that comes up
@@ -55633,7 +55663,9 @@ Actually, at some stage I think we have to just rest in the knowledge that it's 
     Bible, in fact, [[https://www.biblegateway.com/passage/?search=2%20Peter%203%3A14&version=ESV][II Peter 3:14]], we'll start
     there:
 
-    *[[https://www.biblegateway.com/passage/?search=2%20Peter%203%3A14&version=ESV][II Peter 3:14]]* - Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless. (KJV)
+    #+BEGIN_QUOTE
+      *[[https://www.biblegateway.com/passage/?search=2%20Peter%203%3A14&version=ESV][II Peter 3:14]]* - Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless. (KJV)
+    #+END_QUOTE
 
     We're not supposed to just accept it as a one-time thing,
     but a walking faith. It isn't
@@ -55684,18 +55716,13 @@ Actually, at some stage I think we have to just rest in the knowledge that it's 
   sanctification and faith. This sanctification is the sanctification of the
   heart and of the soul:
 
-    II Thessalonians 2:13 - But we ought always to give thanks to God for you,
-    brothers beloved by the Lord, because God chose you as the firstfruits to
-    be saved, through sanctification by the Spirit and belief in the truth.
-    (ESV)
+  - *[[https://www.biblegateway.com/passage/?search=2%20Thessalonians%202%3A13&version=ESV][II Thessalonians 2:13]]* - But we ought always to give thanks to God for you, brothers beloved by the Lord, because God chose you as the firstfruits to be saved, through sanctification by the Spirit and belief in the truth.  (ESV)
 
   Justified by faith in Jesus. Saved through sanctification while holding
   faith in Jesus. This justification by faith is required for us to continue
   holding on to sanctification:
 
-    I Corinthians 6:11* - And such were some of you. But you were washed, you
-    were sanctified, you were justified in the name of the Lord Jesus Christ
-    and by the Spirit of our God. (ESV)
+  - *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%206%3A11&version=ESV][I Corinthians 6:11]]* - And such were some of you. But you were washed, you were sanctified, you were justified in the name of the Lord Jesus Christ and by the Spirit of our God. (ESV)
 
   Evil things coming from the heart of man defile the man. So with good
   thoughts proceeding from a pure heart, that would purify the man? And  this
@@ -55711,15 +55738,15 @@ Actually, at some stage I think we have to just rest in the knowledge that it's 
   grace, and there is no remission of sin without the shedding of blood, and by
   faith in Jesus' blood we may be delivered from sin, healed to serve God.
 
-  *[[https://www.biblegateway.com/passage/?search=Romans%203%3A25&version=ESV][Romans 3:25]]* - Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God; (KJV)
+  - *[[https://www.biblegateway.com/passage/?search=Romans%203%3A25&version=ESV][Romans 3:25]]* - Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God; (KJV)
 
-  *[[https://www.biblegateway.com/passage/?search=Hebrews%209%3A13-14&version=ESV][Hebrews 9:13-14]]* - For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifieth to the purifying of the flesh: How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God? (KJV)
+  - *[[https://www.biblegateway.com/passage/?search=Hebrews%209%3A13-14&version=ESV][Hebrews 9:13-14]]* - For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifieth to the purifying of the flesh: How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God? (KJV)
 
-  *[[https://www.biblegateway.com/passage/?search=Hebrews%2010%3A7-10&version=ESV][Hebrews 10:7-10]]* - Then I said, Behold, I have come to do your will, O God, as it is written of me in the scroll of the book. When he said above, You have neither desired nor taken pleasure in sacrifices and offerings and burnt offerings and sin offerings (these are offered according to the law), then he added, Behold, I have come to do your will. He abolishes the first in order to establish the second. And by that will we have been sanctified through the offering of the body of Jesus Christ once for all. (ESV)
+  - *[[https://www.biblegateway.com/passage/?search=Hebrews%2010%3A7-10&version=ESV][Hebrews 10:7-10]]* - Then I said, Behold, I have come to do your will, O God, as it is written of me in the scroll of the book. When he said above, You have neither desired nor taken pleasure in sacrifices and offerings and burnt offerings and sin offerings (these are offered according to the law), then he added, Behold, I have come to do your will. He abolishes the first in order to establish the second. And by that will we have been sanctified through the offering of the body of Jesus Christ once for all. (ESV)
 
   We must continue in the faith:
 
-  *[[https://www.biblegateway.com/passage/?search=Colossians%201%3A21-23&version=ESV][Colossians 1:21-23]]* - And you, who once were alienated and hostile in mind, doing evil deeds, _he has now reconciled in his body of flesh by his death, /in order to/ present you holy and blameless and above reproach before him, *if indeed you continue in the faith*, stable and steadfast, not shifting from the hope of the gospel that you heard_, which has been proclaimed in all creation under heaven, and of which I, Paul, became a minister. (ESV)
+  - *[[https://www.biblegateway.com/passage/?search=Colossians%201%3A21-23&version=ESV][Colossians 1:21-23]]* - And you, who once were alienated and hostile in mind, doing evil deeds, _he has now reconciled in his body of flesh by his death, /in order to/ present you holy and blameless and above reproach before him, *if indeed you continue in the faith*, stable and steadfast, not shifting from the hope of the gospel that you heard_, which has been proclaimed in all creation under heaven, and of which I, Paul, became a minister. (ESV)
 
   Perhaps it could be said like this: Our hearts might be considered 'saved'
   when we received the word but then there is Jesus' parable about how the
