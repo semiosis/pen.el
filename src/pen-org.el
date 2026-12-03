@@ -231,7 +231,10 @@ If FILEXT is provided, return files with extension FILEXT instead."
 (add-to-list 'org-latex-compilers "pdflatex-cvify")
 
 (setq org-latex-pdf-process
-      '("%latex -interaction nonstopmode -output-directory %o %f" "%latex -interaction nonstopmode -output-directory %o %f" "%latex -interaction nonstopmode -output-directory %o %f"))
+      '("%latex -interaction nonstopmode -output-directory %o %f"
+        ;; "%latex -interaction nonstopmode -output-directory %o %f"
+        ;; "%latex -interaction nonstopmode -output-directory %o %f"
+        ))
 
 (setq org-latex-default-packages-alist (cons '("mathletters" "ucs" nil) org-latex-default-packages-alist))
 (setq org-latex-inputenc-alist '(("utf8" . "utf8x")))

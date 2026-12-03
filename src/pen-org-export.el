@@ -160,4 +160,27 @@
     (:epub-rights "EPUB_RIGHTS" nil nil newline)
     (:bibliography "BIBLIOGRAPHY")))
 
+(defun org-export-to-file-around-advice (proc &rest args)
+  (let* ((obuftext (buffer-string))
+         (_ (replace-string " ^{" " \\nbsp{}^{" nil
+                            (point-min)
+                            (point-max)))
+         (_ (replace-string "[^{" "[\\nbsp{}^{" nil
+                            (point-min)
+                            (point-max)))
+         (res (apply proc args))
+         (_ (replace-string " \\nbsp{}^{" " ^{" nil
+                            (point-min)
+                            (point-max)))
+         (_ (replace-string "\\nbsp{}^{" "^{" nil
+                            (point-min)
+                            (point-max))))
+
+    ;; This just fixes a display artifact with the org links
+    (remove-overlays (point-min) (point-max))
+    
+    res))
+(advice-add 'org-export-to-file :around #'org-export-to-file-around-advice)
+;; (advice-remove 'org-export-to-file #'org-export-to-file-around-advice)
+
 (provide 'pen-org-export)
