@@ -36836,7 +36836,7 @@ Unbelievers are those who are rebellious.
 #+END_QUOTE
 
 #+BEGIN_QUOTE
-  *[[https://www.biblegateway.com/passage/?search=Isaiah%2028%3A11-12&version=ESV][Isaiah 28:11-12]]* - For by people of strange lips and with a foreign tonguethe Lord will speak to this people, to whom he has said,This is rest; give rest to the weary;and this is repose; yet they would not hear. (ESV)
+  *[[https://www.biblegateway.com/passage/?search=Isaiah%2028%3A11-12&version=ESV][Isaiah 28:11-12]]* - Indeed, with mocking lips and foreign tongues, He will speak to this people to whom He has said: “This is the place of rest, let the weary rest; this is the place of repose.” But they would not listen. (engbsb2020eb)
 #+END_QUOTE
 
 #+BEGIN_QUOTE
@@ -36845,4 +36845,9 @@ Unbelievers are those who are rebellious.
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=Jeremiah%205%3A12-15&version=ESV][Jeremiah 5:12-15]]* - They have spoken falsely of the Lord and have said, He will do nothing;no disaster will come upon us, nor shall we see sword or famine. The prophets will become wind; the word is not in them.Thus shall it be done to them! Therefore thus says the Lord, the God of hosts:Because you have spoken this word,behold, I am making my words in your mouth a fire, and this people wood, and the fire shall consume them. Behold, I am bringing against you a nation from afar, O house of Israel,declares the Lord.It is an enduring nation; it is an ancient nation,a nation whose language you do not know, nor can you understand what they say. (ESV)
+#+END_QUOTE
+
+** Journal <2026-12-04 Fri 08:05>
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Psalms%2046&version=ESV][Psalms 46]]* - ^{[[bible:Psalms 46:1 (ESV)][46:1]]} God is our refuge and strength, a very present help in trouble. ^{[[bible:To the choirmaster. Of the Sons of Korah. According to Alamoth. A Song.Psalms 46:2 (ESV)][2]]} Therefore we will not fear though the earth gives way, though the mountains be moved into the heart of the sea, ^{[[bible:Psalms 46:3 (ESV)][3]]} though its waters roar and foam, though the mountains tremble at its swelling. Selah ^{[[bible:Psalms 46:4 (ESV)][4]]} There is a river whose streams make glad the city of God, the holy habitation of the Most High. ^{[[bible:Psalms 46:5 (ESV)][5]]} God is in the midst of her; she shall not be moved; God will help her when morning dawns. ^{[[bible:Psalms 46:6 (ESV)][6]]} The nations rage, the kingdoms totter; he utters his voice, the earth melts. ^{[[bible:Psalms 46:7 (ESV)][7]]} The Lord of hosts is with us; the God of Jacob is our fortress. Selah ^{[[bible:Psalms 46:8 (ESV)][8]]} Come, behold the works of the Lord, how he has brought desolations on the earth. ^{[[bible:Psalms 46:9 (ESV)][9]]} He makes wars cease to the end of the earth; he breaks the bow and shatters the spear; he burns the chariots with fire. ^{[[bible:Psalms 46:10 (ESV)][10]]} /“Be still, and know that I am God. I will be exalted among the nations, I will be exalted in the earth!”/ ^{[[bible:Psalms 46:11 (ESV)][11]]} The Lord of hosts is with us; the God of Jacob is our fortress. Selah (ESV)
 #+END_QUOTE
