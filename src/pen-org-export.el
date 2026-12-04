@@ -162,23 +162,19 @@
 
 (defun org-export-to-file-around-advice (proc &rest args)
   (let* ((obuftext (buffer-string))
-         (_ (shut-up (replace-string " ^{" " \\zwsp{}^{" nil
-                            (point-min)
-                            (point-max))))
-         (_ (shut-up (replace-string "[^{" "[\\zwsp{}^{" nil
-                            (point-min)
-                            (point-max))))
-         (res (apply proc args))
-         (_ (shut-up (replace-string " \\zwsp{}^{" " ^{" nil
-                            (point-min)
-                            (point-max))))
-         (_ (shut-up (replace-string "\\zwsp{}^{" "^{" nil
-                            (point-min)
-                            (point-max)))))
+         (_ (shut-up (replace-string " _{" " \\zwsp{}_{" nil (point-min) (point-max))))
+         (_ (shut-up (replace-string "[_{" "[\\zwsp{}_{" nil (point-min) (point-max))))
+         (_ (shut-up (replace-string " ^{" " \\zwsp{}^{" nil (point-min) (point-max))))
+         (_ (shut-up (replace-string "[^{" "[\\zwsp{}^{" nil (point-min) (point-max))))
+         (res
+          (unwind-protect (apply proc args)
+            (shut-up (replace-string " \\zwsp{}^{" " ^{" nil (point-min) (point-max)))
+            (shut-up (replace-string "\\zwsp{}^{" "^{" nil (point-min) (point-max)))
+            (shut-up (replace-string " \\zwsp{}_{" " _{" nil (point-min) (point-max)))
+            (shut-up (replace-string "\\zwsp{}_{" "_{" nil (point-min) (point-max)))
+            ;; This just fixes a display artifact with the org links
+            (remove-overlays (point-min) (point-max)))))
 
-    ;; This just fixes a display artifact with the org links
-    (remove-overlays (point-min) (point-max))
-    
     res))
 (advice-add 'org-export-to-file :around #'org-export-to-file-around-advice)
 ;; (advice-remove 'org-export-to-file #'org-export-to-file-around-advice)

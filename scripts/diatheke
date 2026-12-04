@@ -43,7 +43,9 @@ postprocess() {
             cat
         fi
     } | {
-        sed -e 's~<q [^>]*marker="\(.\)"[^>]*/>~\1~g'
+        sed -e 's~<q [^>]*marker=""[^>]*>~~g' |
+          sed -e 's~</q>~~g' |
+          sed -e 's~<q [^>]*marker="\(.\)"[^>]*/>~\1~g'
     }
 }
 

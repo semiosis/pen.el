@@ -336,7 +336,7 @@ IFS= read -r -d '' pipeline <<'HEREDOC'
             sed '$s/\( *\)\(([^)]\+)\)$/\n\n\n\2/' | doublespacemax
         }
     } | {
-        iforcat test "$DECORATED" = "y" -- sed -e 's=“=/“=' -e 's=”=”/='
+        iforcat test "$DECORATED" = "y" -- sed -e 's=“=/“=g' -e 's=”=”/=g'
     } | {
         iforcat test "$BORDER" = "y" -- sed 's/^/| /'
     } | {
