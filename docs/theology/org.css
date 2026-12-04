@@ -331,11 +331,16 @@ textarea
   background-color: #f0f0f0;
   margin-bottom: 0.5em;
   border-radius: 0.5em;
+  font-size: 0.95em;
 }
 
 .org-dl > dt
 {
   padding: 0.3em;
+  /* border-bottom: 1px solid #ccccff; */
+  /* background-color: #f0f0ff; */
+  border-top: 0.2em solid #e9e9e9;
+  border-left: 2em solid #e9e9e9;
 }
 
 .org-dl > dd
@@ -1091,12 +1096,13 @@ a
 {
   color: #527d9a;
   text-decoration: none;
+  border-bottom: 1px dotted;
 }
 
 a:hover
 {
   color: #035;
-  border-bottom: 1px dotted;
+  /* border-bottom: 1px dotted; */
 }
 
 figure
@@ -1174,6 +1180,7 @@ table
   margin: 1em auto;
   border-top: 2px solid;
   border-collapse: collapse;
+  font-size: 0.9em;
 }
 
 table,thead
