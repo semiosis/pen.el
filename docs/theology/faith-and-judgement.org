@@ -31865,21 +31865,41 @@ But notice how the phrase "under law" is written differently for Romans 6:14-15 
   *[[https://www.biblegateway.com/passage/?search=Romans%206%3A14-15&version=ESV][Romans 6:14-15]]* - For sin will have no dominion over you, since you are not under law (G5259 hypo) (G3551 nomon) but under grace. What then? Are we to sin because we are not under law but under grace? By no means! (ESV)
 #+END_QUOTE
 
-+ G5259. hupo :: by, under, beneath, through
++ [[strongs:G5259][G5259. hupo]] :: by, under, beneath, through
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  3756 1510     5259  3551
-  ouk  esmen    hypo  nomon
-  οὐκ  ἐσμὲν    ὑπὸ   νόμον ,
-  not  we are   under law
-  Adv  V-PIA-1P Prep  N-AMS
++ [[https://biblehub.com/interlinear/romans/6-14.htm][Romans 6:14]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek       | Translation    | Grammar  |
+    |--------------+-----------------+-------------+----------------+----------|
+    | [[strongs:G266][G266]]         | hamartia        | ἁμαρτία     | sin            | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]    |
+    | [[strongs:G1063][G1063]]        | gar             | γὰρ         | indeed         | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G4771][G4771]]        | hymōn           | ὑμῶν        | you            | [[https://biblehub.com/grammar/ppro-g2p.htm][PPro-G2P]] |
+    | [[strongs:G3756][G3756]]        | ou              | οὐ          | not            | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G2961][G2961]]        | kyrieusei       | κυριεύσει , | will rule over | [[https://biblehub.com/grammar/v-fia-3s.htm][V-FIA-3S]] |
+    | [[strongs:G3756][G3756]]        | ou              | οὐ          | not            | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1063][G1063]]        | gar             | γάρ         | indeed         | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G1510][G1510]]        | este            | ἐστε        | you are        | [[https://biblehub.com/grammar/v-pia-2p.htm][V-PIA-2P]] |
+    | [[strongs:G5259][G5259]]        | hypo            | ὑπὸ         | under          | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G3551][G3551]]        | nomon           | νόμον ,     | law            | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]    |
+    | [[strongs:G235][G235]]         | alla            | ἀλλὰ        | but            | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G5259][G5259]]        | *hypo*            | ὑπὸ         | *under*          | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G5485][G5485]]        | charin          | χάριν .     | grace          | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]    |
 
-  235  5259  5485
-  alla hypo  charin
-  ἀλλὰ ὑπὸ   χάριν ?
-  but  under grace
-  Conj Prep  N-AFS
-#+END_SRC
++ [[https://biblehub.com/interlinear/romans/6-15.htm][Romans 6:15]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek       | Translation  | Grammar  |
+    |--------------+-----------------+-------------+--------------+----------|
+    | [[strongs:G5101][G5101]]        | Ti              | Τί          | What         | [[https://biblehub.com/grammar/ipro-ans.htm][IPro-ANS]] |
+    | [[strongs:G3767][G3767]]        | oun             | οὖν ?       | then         | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G264][G264]]         | hamartēsōmen    | ἁμαρτήσωμεν | shall we sin | [[https://biblehub.com/grammar/v-asa-1p.htm][V-ASA-1P]] |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι         | because      | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G3756][G3756]]        | ouk             | οὐκ         | not          | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1510][G1510]]        | esmen           | ἐσμὲν       | we are       | [[https://biblehub.com/grammar/v-pia-1p.htm][V-PIA-1P]] |
+    | [[strongs:G5259][G5259]]        | hypo            | ὑπὸ         | under        | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G3551][G3551]]        | nomon           | νόμον ,     | law          | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]    |
+    | [[strongs:G235][G235]]         | alla            | ἀλλὰ        | but          | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G5259][G5259]]        | *hypo*            | ὑπὸ         | *under*        | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G5485][G5485]]        | charin          | χάριν ?     | grace        | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]    |
+    | [[strongs:G3361][G3361]]        | mē              | μὴ          | never        | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1096][G1096]]        | genoito         | γένοιτο !   | may it be    | [[https://biblehub.com/grammar/v-aom-3s.htm][V-AOM-3S]] |
 
 We're not under law because Christ redeemed us from the curse of the law, but only if we are led by the Spirit:
 
@@ -51945,21 +51965,41 @@ But notice how the phrase "under law" is written differently for Romans 6:14-15 
   *[[https://www.biblegateway.com/passage/?search=Romans%206%3A14-15&version=ESV][Romans 6:14-15]]* - For sin will have no dominion over you, since you are not under law (G5259 hypo) (G3551 nomon) but under grace. What then? Are we to sin because we are not under law but under grace? By no means! (ESV)
 #+END_QUOTE
 
-+ G5259. hupo :: by, under, beneath, through
++ [[strongs:G5259][G5259. hupo]] :: by, under, beneath, through
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  3756 1510     5259  3551
-  ouk  esmen    hypo  nomon
-  οὐκ  ἐσμὲν    ὑπὸ   νόμον ,
-  not  we are   under law
-  Adv  V-PIA-1P Prep  N-AMS
++ [[https://biblehub.com/interlinear/romans/6-14.htm][Romans 6:14]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek       | Translation    | Grammar  |
+    |--------------+-----------------+-------------+----------------+----------|
+    | [[strongs:G266][G266]]         | hamartia        | ἁμαρτία     | sin            | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]    |
+    | [[strongs:G1063][G1063]]        | gar             | γὰρ         | indeed         | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G4771][G4771]]        | hymōn           | ὑμῶν        | you            | [[https://biblehub.com/grammar/ppro-g2p.htm][PPro-G2P]] |
+    | [[strongs:G3756][G3756]]        | ou              | οὐ          | not            | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G2961][G2961]]        | kyrieusei       | κυριεύσει , | will rule over | [[https://biblehub.com/grammar/v-fia-3s.htm][V-FIA-3S]] |
+    | [[strongs:G3756][G3756]]        | ou              | οὐ          | not            | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1063][G1063]]        | gar             | γάρ         | indeed         | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G1510][G1510]]        | este            | ἐστε        | you are        | [[https://biblehub.com/grammar/v-pia-2p.htm][V-PIA-2P]] |
+    | [[strongs:G5259][G5259]]        | hypo            | ὑπὸ         | under          | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G3551][G3551]]        | nomon           | νόμον ,     | law            | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]    |
+    | [[strongs:G235][G235]]         | alla            | ἀλλὰ        | but            | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G5259][G5259]]        | *hypo*            | ὑπὸ         | *under*          | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G5485][G5485]]        | charin          | χάριν .     | grace          | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]    |
 
-  235  5259  5485
-  alla hypo  charin
-  ἀλλὰ ὑπὸ   χάριν ?
-  but  under grace
-  Conj Prep  N-AFS
-#+END_SRC
++ [[https://biblehub.com/interlinear/romans/6-15.htm][Romans 6:15]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek       | Translation  | Grammar  |
+    |--------------+-----------------+-------------+--------------+----------|
+    | [[strongs:G5101][G5101]]        | Ti              | Τί          | What         | [[https://biblehub.com/grammar/ipro-ans.htm][IPro-ANS]] |
+    | [[strongs:G3767][G3767]]        | oun             | οὖν ?       | then         | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G264][G264]]         | hamartēsōmen    | ἁμαρτήσωμεν | shall we sin | [[https://biblehub.com/grammar/v-asa-1p.htm][V-ASA-1P]] |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι         | because      | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G3756][G3756]]        | ouk             | οὐκ         | not          | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1510][G1510]]        | esmen           | ἐσμὲν       | we are       | [[https://biblehub.com/grammar/v-pia-1p.htm][V-PIA-1P]] |
+    | [[strongs:G5259][G5259]]        | hypo            | ὑπὸ         | under        | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G3551][G3551]]        | nomon           | νόμον ,     | law          | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]    |
+    | [[strongs:G235][G235]]         | alla            | ἀλλὰ        | but          | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G5259][G5259]]        | *hypo*            | ὑπὸ         | *under*        | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G5485][G5485]]        | charin          | χάριν ?     | grace        | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]    |
+    | [[strongs:G3361][G3361]]        | mē              | μὴ          | never        | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1096][G1096]]        | genoito         | γένοιτο !   | may it be    | [[https://biblehub.com/grammar/v-aom-3s.htm][V-AOM-3S]] |
 
 And we're not under law because Christ redeemed us from the curse of the law.
 But rather, we are under grace (Jesus is helping us but we are abiding in Jesus' commandments).
