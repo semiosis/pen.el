@@ -8,6 +8,7 @@
   (let* ((options '())
          (_
           (if (or (s-match "youtube.com/watch" url)
+                  (s-match "youtube.com/shorts" url)
                   (s-match "https://youtu.be/" url))
               (setq options (append options (list :r "~readsubs~")))))
          (_

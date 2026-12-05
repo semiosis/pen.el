@@ -14,4 +14,5 @@ final-tidy-latex "$last_arg"
 # with pdflatex.
 # latex-bookify "$last_arg"
 
+# --enable-write18 --extra-mem-bot=10000000 --synctex=1
 /usr/bin/pdflatex -interaction nonstopmode "$@"

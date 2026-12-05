@@ -2818,6 +2818,8 @@ May use to generate code from comments."
       (require 'pen-markdown)
       (require 'pen-jump-tree)))
 
+(load "pen-org-export")
+
 (defun pen-lsp-explain-error ()
   (interactive)
   (let ((error (lsp-ui-pen-diagnostics)))
