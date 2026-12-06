@@ -1,6 +1,6 @@
 #+TITLE: Thoughts on Faith and Judgement
 #+AUTHOR: Shane Mulligan
-#+DATE: <2026-12-06 Sun 11:34>
+#+DATE: <2026-12-06 Sun 15:23>
 
 #+KEYWORDS: faith christianity
 
@@ -4607,8 +4607,10 @@ We don't want to be children of wrath by choice (rather than by nature) after ge
     But a person who has been born-again of the spirit is not by nature a sinner anymore, by the grace of God.
     The believer who has not been born-again is still a sinner by nature. 
     
-        *[[https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV][John 8:31-47]]* - [[bible:John 8:31 (ESV)][^{31}]] So Jesus said to the Jews who had believed ([[strongs:G4100][G4100 pepisteukotas: having believed]] [[https://biblehub.com/grammar/v-rpa-amp.htm]['V-RPA-AMP past tense']]) in him, If you abide in my word, you are truly my disciples, [[bible:John 8:32 (ESV)][^{32}]] and you will know the truth, and the truth will set you free. [[bible:John 8:33 (ESV)][^{33}]] They answered him, We are offspring of Abraham and have never been enslaved to anyone. How is it that you say, You will become free? [[bible:John 8:34 (ESV)][^{34}]] Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. [[bible:John 8:35 (ESV)][^{35}]] The slave does not remain in the house forever; the son remains forever. [[bible:John 8:36 (ESV)][^{36}]] So if the Son sets you free, you will be free indeed. [[bible:John 8:37 (ESV)][^{37}]] I know that you are offspring of Abraham; yet you seek to kill me because my word finds no place in you. [[bible:John 8:38 (ESV)][^{38}]] I speak of what I have seen with my Father, and you do what you have heard from your father. [[bible:John 8:39 (ESV)][^{39}]] They answered him, Abraham is our father. Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, [[bible:John 8:40 (ESV)][^{40}]] but now you seek to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. [[bible:John 8:41 (ESV)][^{41}]] You are doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even God. [[bible:John 8:42 (ESV)][^{42}]] Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. [[bible:John 8:43 (ESV)][^{43}]] Why do you not understand what I say? It is because you cannot bear to hear my word. [[bible:John 8:44 (ESV)][^{44}]] You are of your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies. [[bible:John 8:45 (ESV)][^{45}]] But because I tell the truth, you do not believe me. [[bible:John 8:46 (ESV)][^{46}]] Which one of you convicts me of sin? If I tell the truth, why do you not believe me? [[bible:John 8:47 (ESV)][^{47}]] Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
-    
+    #+BEGIN_QUOTE
+      *[[https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV][John 8:31-47]]* - [[bible:John 8:31 (ESV)][^{31}]] So Jesus said to the Jews who had believed ([[strongs:G4100][G4100 pepisteukotas: having believed]] [[https://biblehub.com/grammar/v-rpa-amp.htm]['V-RPA-AMP past tense']]) in him, If you abide in my word, you are truly my disciples, [[bible:John 8:32 (ESV)][^{32}]] and you will know the truth, and the truth will set you free. [[bible:John 8:33 (ESV)][^{33}]] They answered him, We are offspring of Abraham and have never been enslaved to anyone. How is it that you say, You will become free? [[bible:John 8:34 (ESV)][^{34}]] Jesus answered them, Truly, truly, I say to you, everyone who commits sin is a slave to sin. [[bible:John 8:35 (ESV)][^{35}]] The slave does not remain in the house forever; the son remains forever. [[bible:John 8:36 (ESV)][^{36}]] So if the Son sets you free, you will be free indeed. [[bible:John 8:37 (ESV)][^{37}]] I know that you are offspring of Abraham; yet you seek to kill me because my word finds no place in you. [[bible:John 8:38 (ESV)][^{38}]] I speak of what I have seen with my Father, and you do what you have heard from your father. [[bible:John 8:39 (ESV)][^{39}]] They answered him, Abraham is our father. Jesus said to them, If you were Abraham's children, you would be doing what Abraham did, [[bible:John 8:40 (ESV)][^{40}]] but now you seek to kill me, a man who has told you the truth that I heard from God. This is not what Abraham did. [[bible:John 8:41 (ESV)][^{41}]] You are doing what your father did. They said to him, We were not born of sexual immorality. We have one Father—even God. [[bible:John 8:42 (ESV)][^{42}]] Jesus said to them, If God were your Father, you would love me, for I came from God and I am here. I came not of my own accord, but he sent me. [[bible:John 8:43 (ESV)][^{43}]] Why do you not understand what I say? It is because you cannot bear to hear my word. [[bible:John 8:44 (ESV)][^{44}]] You are of your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies. [[bible:John 8:45 (ESV)][^{45}]] But because I tell the truth, you do not believe me. [[bible:John 8:46 (ESV)][^{46}]] Which one of you convicts me of sin? If I tell the truth, why do you not believe me? [[bible:John 8:47 (ESV)][^{47}]] Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
+    #+END_QUOTE
+        
     I pointed [[https://www.biblegateway.com/passage/?search=John%208%3A31-47&version=ESV][John 8:31-47]]  to say that a person who has believed at some point still may not have been "born-again" yet. Because getting born-again, a person is baptised into Christ's death and their old self is crucified and they died to sin.
     
     So I think a believer will at some point die as they are believing. I think this may be what Paul was talking about when he said that when the commandment came, sin came alive and I died. But for the believer, if they die, then they will live, as Jesus has said. And a living (born-again of the spirit) person who continues on in faith in Jesus Christ will never die.
@@ -6870,6 +6872,12 @@ Jesus Christ's mother, brothers and sisters have a new life with a new family (t
     
     That's what I presently believe, anyway.
 
++ [[https://www.earlychristianwritings.com/text/polycarp-lightfoot.html][Polycarp 7:2 (English)]] :: ² Wherefore, forsaking the vanity of many, and their false doctrines, let
+  us return to the word which has been handed down to us from the beginning;
+  “watching unto prayer,” and persevering in fasting; beseeching in our
+  supplications the all-seeing God to “not lead us into temptation.” As the
+  Lord has said: *“The spirit truly is willing, but the flesh is weak.”*
+
 Salvation involves both justification /and/ sanctification, though, justification being God's righteousness given to the person who has a heart attitude of loving faith in Jesus Christ and sanctification which is a process of being cleaned up as we hold our faith in Jesus and love our family in Christ, and we must continue on in the faith (*[[https://www.biblegateway.com/passage/?search=2%20John%201%3A9-10&version=ESV][II John 1:9-10]]*) which means to continue in agreement with Jesus Christ (who He is and what He did and what He taught), rather than disagreeing with Him.
 
 Salvation involves God *working* in us as we obey Jesus Christ. As we (*[[https://www.biblegateway.com/passage/?search=Exodus%2014%3A16&version=ESV][Exodus 14:16]]*) by faith obey Jesus Christ, God works (*[[https://www.biblegateway.com/passage/?search=Exodus%2014%3A13&version=ESV][Exodus 14:13]]*) His salvation in us:
@@ -8905,6 +8913,12 @@ And God justifies even the ungodly if they have faith in Jesus Christ. But I bel
   *[[https://www.biblegateway.com/passage/?search=Romans%207%3A17-23&version=ESV][Romans 7:17-23]]* - So now it is no longer I who do it, but sin that dwells within me. For I know that nothing good dwells in me, that is, in my flesh. For I have the desire to do what is right, but not the ability to carry it out. For I do not do the good I want, but the evil I do not want is what I keep on doing. Now if I do what I do not want, it is no longer I who do it, but sin that dwells within me. So I find it to be a law that when I want to do right, evil lies close at hand. For I delight in the law of God, in my inner being, but I see in my members another law waging war against the law of my mind and making me captive to the law of sin that dwells in my members. (ESV)
     #+END_QUOTE
 
+    + [[https://www.earlychristianwritings.com/text/polycarp-lightfoot.html][Polycarp 7:2 (English)]] :: ² Wherefore, forsaking the vanity of many, and their false doctrines, let
+      us return to the word which has been handed down to us from the beginning;
+      “watching unto prayer,” and persevering in fasting; beseeching in our
+      supplications the all-seeing God to “not lead us into temptation.” As the
+      Lord has said: *“The spirit truly is willing, but the flesh is weak.”*
+
     The Adamic flesh is the "old creature" inclusive of both the literal biological flesh and the mind of the person from before they are born-again of the spirit.
     A person gets born-again of the spirit, but is still inside the Adamic flesh, and retains some memory of the flesh, but they await to receive the redemption of their flesh, (i.e. await to receive the resurrection body).
     
@@ -10499,31 +10513,39 @@ Since Jesus sees all hearts, we can simply come to Jesus by faith (*[[https://ww
 
 + [[https://www.youtube.com/watch?v=2CeBoSQsBR0][youtube.com:  To God be the glory {@ THENBA }]] :: _Lyrics:_
 
-    #+BEGIN_QUOTE
-      /1/ To God be the glory, great things He hath done,
-      so loved He the world that He gave us His Son,
-      who yielded His life an atonement for sin,
-      and opened the life-gate that all may go in.
-      
-      /Refrain:/
-      
-      Praise the Lord, praise the Lord,
-      let the earth hear His voice!
-      Praise the Lord, praise the Lord,
-      let the people rejoice!
-      O come to the Father through Jesus the Son,
-      and give Him the glory, great things He hath done.
-      
-      /2/ O perfect redemption, the purchase of blood,
-      to ev'ry believer the promise of God;
-      the vilest offender who truly believes,
-      that moment from Jesus a pardon receives. /[Refrain]/
-      
-      /3/ Great things He hath taught us, great things He hath done,
-      and great our rejoicing through Jesus the Son;
-      but purer, and higher, and greater will be
-      our wonder, our transport, when Jesus we see. /[Refrain]/
-    #+END_QUOTE
+    1. 
+      #+BEGIN_VERSE
+        To God be the glory, great things He hath done,
+        so loved He the world that He gave us His Son,
+        who yielded His life an atonement for sin,
+        and opened the life-gate that all may go in.
+
+        /Refrain:/
+          Praise the Lord, praise the Lord,
+          let the earth hear His voice!
+          Praise the Lord, praise the Lord,
+          let the people rejoice!
+          O come to the Father through Jesus the Son,
+          and give Him the glory, great things He hath done.
+      #+END_VERSE
+    2. 
+      #+BEGIN_VERSE
+        O perfect redemption, the purchase of blood,
+        to ev'ry believer the promise of God;
+        the vilest offender who truly believes,
+        that moment from Jesus a pardon receives.
+
+        /[Refrain]/
+      #+END_VERSE
+    3. 
+      #+BEGIN_VERSE
+        Great things He hath taught us, great things He hath done,
+        and great our rejoicing through Jesus the Son;
+        but purer, and higher, and greater will be
+        our wonder, our transport, when Jesus we see.
+
+        /[Refrain]/
+      #+END_VERSE
 
 If a person is learning from Father God (even from Jesus' words) and receiving Jesus, they're coming to Jesus:
 
@@ -15589,7 +15611,15 @@ At some point a person is going to have to have their body killed "by sin for tr
   *[[https://www.biblegateway.com/passage/?search=Romans%203%3A19-25&version=ESV][Romans 3:19-25]]* - Now we know that whatever the law says it speaks to those who are under the law, so that every mouth may be stopped, and the whole world may be held accountable to God. For by works of the law no human being will be justified in his sight, since through the law comes knowledge of sin. *But now the righteousness of God has been manifested apart from [[strongs:G5565][^{(G5565 chōris)}]] the law [[strongs:G3551][^{(G3551 nomou)}]], although the Law and the Prophets bear witness to it— the righteousness of God through faith in Jesus Christ for all who believe.* For there is no distinction: for all have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over *former sins*. (ESV)
 #+END_QUOTE
 
-So a person has to have "died" with Christ that they might belong to Christ. When a person is judged by the law (*[[https://www.biblegateway.com/passage/?search=Romans%207%3A9-13&version=ESV][Romans 7:9-13]]*), their "body" is "dead/killed" because of sin in the body because they are unable to keep the requirement of the law (by themself), because the law is holy. The body is dead because of sin (*[[https://www.biblegateway.com/passage/?search=Romans%208%3A9-12&version=ESV][Romans 8:9-12]]*) because God has condemned sin in the flesh ([[https://www.biblegateway.com/passage/?search=Romans%208%3A3&version=ESV][Romans 8:3]]). But for a person who holds their faith in Jesus Christ, the spirit is alive because of righteousness i.e. because of faith in Jesus in the heart of the person and they receive the Spirit of Jesus Christ through faith in Jesus. So although their sinful body of death is "killed by sin" because of sin's "power" from the law (i.e. the law condemns the sin), they are also baptized into Jesus' death if they had faith in Jesus and they're raised with Jesus as they continue holding their faith in Jesus. Imagine being "killed by sin" without faith in Jesus (that would be tragic). But if a person has faith in Jesus when the body is killed because of sin when they are judged by the law then they are also alive spiritually. So how does a person continue on after that? Being authentically forgiven, with an authentic love for Jesus with the spirit of Jesus in them, "belonging to Jesus", rather than "belonging to the law", they hold their faith in Jesus, trusting and obeying Jesus. And from the position of having been forgiven, having faith in Jesus and His death and resurrection, we endeavour then to fulfill the requirement of the law which is to love God and our neighbour with our whole heart. And though the spirit is willing, the flesh is weak. The definition of "fulfulling the requirement of the law" is not "abiding in all things written in the book of the law", but rather it is to love God and one another in reality from a position of having been justified through faith in Jesus. That is only truly possible for someone who has the Spirit of Christ in them. So we're given the means, the grace in order to fulfill the 2 Great Commandments.
+So a person has to have "died" with Christ that they might belong to Christ. When a person is judged by the law (*[[https://www.biblegateway.com/passage/?search=Romans%207%3A9-13&version=ESV][Romans 7:9-13]]*), their "body" is "dead/killed" because of sin in the body because they are unable to keep the requirement of the law (by themself), because the law is holy. The body is dead because of sin (*[[https://www.biblegateway.com/passage/?search=Romans%208%3A9-12&version=ESV][Romans 8:9-12]]*) because God has condemned sin in the flesh ([[https://www.biblegateway.com/passage/?search=Romans%208%3A3&version=ESV][Romans 8:3]]). But for a person who holds their faith in Jesus Christ, the spirit is alive because of righteousness i.e. because of faith in Jesus in the heart of the person and they receive the Spirit of Jesus Christ through faith in Jesus. So although their sinful body of death is "killed by sin" because of sin's "power" from the law (i.e. the law condemns the sin), they are also baptized into Jesus' death if they had faith in Jesus and they're raised with Jesus as they continue holding their faith in Jesus. Imagine being "killed by sin" without faith in Jesus (that would be tragic). But if a person has faith in Jesus when the body is killed because of sin when they are judged by the law then they are also alive spiritually. So how does a person continue on after that? Being authentically forgiven, with an authentic love for Jesus with the spirit of Jesus in them, "belonging to Jesus", rather than "belonging to the law", they hold their faith in Jesus, trusting and obeying Jesus. And from the position of having been forgiven, having faith in Jesus and His death and resurrection, we endeavour then to fulfill the requirement of the law which is to love God and our neighbour with our whole heart. And though the spirit is willing, the flesh
+
++ [[https://www.earlychristianwritings.com/text/polycarp-lightfoot.html][Polycarp 7:2 (English)]] :: ² Wherefore, forsaking the vanity of many, and their false doctrines, let
+  us return to the word which has been handed down to us from the beginning;
+  “watching unto prayer,” and persevering in fasting; beseeching in our
+  supplications the all-seeing God to “not lead us into temptation.” As the
+  Lord has said: *“The spirit truly is willing, but the flesh is weak.”*
+
+is weak. The definition of "fulfulling the requirement of the law" is not "abiding in all things written in the book of the law", but rather it is to love God and one another in reality from a position of having been justified through faith in Jesus. That is only truly possible for someone who has the Spirit of Christ in them. So we're given the means, the grace in order to fulfill the 2 Great Commandments.
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=Romans%206%3A3-8&version=ESV][Romans 6:3-8]]* - Do you not know that all of us who have been baptized into Christ Jesus were baptized into his death? We were buried therefore with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life. For if we have been united with him in a death like his, we shall certainly be united with him in a resurrection like his. We know that our old self was crucified with him in order that the body of sin might be brought to nothing, so that we would no longer be enslaved to sin. For one who has died has been set free from sin. Now if we have died with Christ, we believe that we will also live with him. (ESV)
@@ -27999,53 +28029,53 @@ God 'circumcises' our heart to fulfill the Great commandments, so it by God's gr
 
     1.  
       #+BEGIN_VERSE
-         I asked the Lord that I might grow;
-         In faith and love and every grace;
-         Might more of His salvation know;
-         And seek more earnestly His face;
+         I asked the Lord that I might grow
+         In faith and love and every grace
+         Might more of His salvation know
+         And seek more earnestly His face
       #+END_VERSE
     2.  
       #+BEGIN_VERSE
-        Twas He who taught me thus to pray;
-        And He I trust has answered prayer;
-        But it has been in such a way;
-        As almost drove me to despair;
+        Twas He who taught me thus to pray
+        And He I trust has answered prayer
+        But it has been in such a way
+        As almost drove me to despair
       #+END_VERSE
     3.  
       #+BEGIN_VERSE
-        I hoped that in some favored hour;
-        At once He'd answer my request;
-        And by His love's constraining power;
-        Subdue my sins and give me rest;
+        I hoped that in some favored hour
+        At once He'd answer my request
+        And by His love's constraining power
+        Subdue my sins and give me rest
       #+END_VERSE
     4.  
       #+BEGIN_VERSE
-        Instead of this He made me feel;
-        The hidden evils of my heart;
-        And let the angry powers of Hell;
-        Assault my soul in every part;
+        Instead of this He made me feel
+        The hidden evils of my heart
+        And let the angry powers of Hell
+        Assault my soul in every part
       #+END_VERSE
     5.  
       #+BEGIN_VERSE
-        Yea more with His own hand He seemed;
-        Intent to aggrivate my woe;
-        Crossed all the fair designs I schemed;
+        Yea more with His own hand He seemed
+        Intent to aggrivate my woe
+        Crossed all the fair designs I schemed
         Cast out my feelings, laid me low
       #+END_VERSE
     6.  
       #+BEGIN_VERSE
-        Lord why is this, I trembling cried;
-        Wilt Thou pursue thy worm to death?;
-        "Tis in this way" The Lord replied;
-        "I answer prayer for grace and faith";
+        Lord why is this, I trembling cried
+        Wilt Thou pursue thy worm to death?
+        "Tis in this way" The Lord replied
+        "I answer prayer for grace and faith"
       #+END_VERSE
     7.  
       #+BEGIN_VERSE
-        "These inward trials I employ;
-        From self and pride to set thee free;
-        And break thy schemes of earthly joy;
-        That thou mayest seek thy all in me,;
-        That thou mayest seek thy all in me.";
+        "These inward trials I employ
+        From self and pride to set thee free
+        And break thy schemes of earthly joy
+        That thou mayest seek thy all in me,
+        That thou mayest seek thy all in me."
       #+END_VERSE
 
 It's in Jesus Christ, abiding in His commandments, that we walk in the light and have fellowship with our family in Christ, and are washed clean by the blood of Jesus Christ. So having fellowship with Jesus isn't contrived. To go to where Jesus is we keep His commandments. The "roadmap" for finding Jesus would be instructions like, 1) have faith in God, have faith also in Jesus Christ, 2) love one another as Jesus Christ commanded. So when the Scripture says in I John 2:19, "They went out from us, but they were not of us", we should not fear separation from a congregation if they are teaching against Jesus' teachings, fearing that we are not born-again if we leave the congregation or something like that. Rather, what we're supposed to do is simply, trust and obey God's commandments for us as Christians and we will come into fellowship as a result of trusting and obeying Jesus Christ:
@@ -36762,8 +36792,33 @@ People are worth infinitely more than chatbots or anything worldly, for example.
 
 [[https://biblehub.com/greek/26.htm][26 (agápē) typically refers to divine love (= what God prefers)]].
 
++ [[https://biblehub.com/interlinear/1_john/2-15.htm][I John 2:15]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek    | Translation | Grammar   |
+    |--------------+-----------------+----------+-------------+-----------|
+    | [[strongs:G3361][G3361]]        | Mē              | Μὴ       | not         | [[https://biblehub.com/grammar/adv.htm][Adv]]       |
+    | [[strongs:G25][G25]]          | agapate         | ἀγαπᾶτε  | Love        | [[https://biblehub.com/grammar/v-pma-2p.htm][V-PMA-2P]]  |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν      | the         | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmon          | κόσμον , | world       | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
+    | [[strongs:G3366][G3366]]        | mēde            | μηδὲ     | nor         | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G3588][G3588]]        | ta              | τὰ       | the things  | [[https://biblehub.com/grammar/art-anp.htm][Art-ANP]]   |
+    | [[strongs:G1722][G1722]]        | en              | ἐν       | in          | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ       | the         | [[https://biblehub.com/grammar/art-dms.htm][Art-DMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmō           | κόσμῳ .  | world       | [[https://biblehub.com/grammar/n-dms.htm][N-DMS]]     |
+    | [[strongs:G1437][G1437]]        | ean             | ἐάν      | If          | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G5100][G5100]]        | tis             | τις      | anyone      | [[https://biblehub.com/grammar/ipro-nms.htm][IPro-NMS]]  |
+    | [[strongs:G25][G25]]          | agapa           | ἀγαπᾷ    | should love | [[https://biblehub.com/grammar/v-psa-3s.htm][V-PSA-3S]]  |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν      | the         | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmon          | κόσμον , | world       | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
+    | [[strongs:G3756][G3756]]        | ouk             | οὐκ      | not         | [[https://biblehub.com/grammar/adv.htm][Adv]]       |
+    | [[strongs:G1510][G1510]]        | estin           | ἔστιν    | is          | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]  |
+    | [[strongs:G3588][G3588]]        | hē              | ἡ        | the         | [[https://biblehub.com/grammar/art-nfs.htm][Art-NFS]]   |
+    | [[strongs:G26][G26]]          | agapē           | ἀγάπη    | love        | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]     |
+    | [[strongs:G3588][G3588]]        | tou             | τοῦ      | of the      | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]   |
+    | [[strongs:G3962][G3962]]        | Patros          | Πατρὸς   | Father      | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]     |
+    | [[strongs:G1722][G1722]]        | en              | ἐν       | in          | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G846][G846]]         | autō            | αὐτῷ ;   | him         | [[https://biblehub.com/grammar/ppro-dm3s.htm][PPro-DM3S]] |
+
 See where else this word used to describe agape love is used:
-- https://biblehub.com/interlinear/1_john/2-15.htm
 - https://biblehub.com/greek/agapa_25.htm
 - https://biblehub.com/greek/agapate_25.htm
 - https://biblehub.com/greek/26.htm
@@ -36953,10 +37008,18 @@ It's within our power to not bear grudges agaist our family in Christ and to not
 #+END_QUOTE
 
 Who Christians are called to agape love:
-- All people, even enemies (those who hate you)
-  - https://biblehub.com/greek/agapa_25.htm
-  - https://biblehub.com/interlinear/matthew/5-44.htm
-  - *[[https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV][Matthew 5:43-48]]* - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+
+All people, even enemies (those who hate you)
+- https://biblehub.com/greek/agapa_25.htm
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV][Matthew 5:43-48]]* - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+#+END_QUOTE
+
++ [[https://biblehub.com/interlinear/matthew/5-44.htm][Matthew 5:44]] (Interlinear) :: 
+    I however say to you Love (G25 agapate) - (G3588 tous) enemies (G2190 echthrous)
+    of you and pray for those persecuting you bless those cursing
+    you good do to those spitefully accusing you and hating you
 
 We should honor and be respectful to everyone. But when we talk about the brotherhood, it means our family in Christ. We *must* love our family in Christ:
 - *[[https://www.biblegateway.com/passage/?search=1%20Peter%202%3A17&version=ESV][I Peter 2:17]]* - Honor everyone. Love the brotherhood. Fear God. Honor the emperor. (ESV)
@@ -37053,7 +37116,7 @@ The same word for world is used when talking about the Earth. But I don't think 
   *[[https://www.biblegateway.com/passage/?search=Romans%201%3A20&version=ESV][Romans 1:20]]* - For his invisible attributes, namely, his eternal power and divine nature, have been clearly perceived, ever since the creation of the world, in the things that have been made. So they are without excuse. (ESV)
 #+END_QUOTE
 
-The world is created (G2889 kosmō):
+The world is created [[strongs:G2889][(G2889 kosmō)]]:
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=John%2017%3A5&version=ESV][John 17:5]]* - And now, Father, glorify me in your own presence with the glory that I had with you before the world existed. (ESV)
@@ -37065,7 +37128,29 @@ The "world" is reconcilable. I think what "reconciliation of the world" is means
   *[[https://www.biblegateway.com/passage/?search=Romans%2011%3A15&version=ESV][Romans 11:15]]* - For if their rejection means the reconciliation of the world, what will their acceptance mean but life from the dead? (ESV)
 #+END_QUOTE
 
-+ [[https://biblehub.com/interlinear/1_corinthians/4-9.htm][I Corinthians 4:9]] (Interlinear)]] :: I think for - God us - apostles last has exhibited as appointed to death because a spectacle (G2302 theatron) we have become (G1096 egenēthēmen) to the (G3588 tō) world (G2889 kosmō) both (G2532 kai) to angels (G32 angelois) and (G2532 kai) to men (G444 anthrōpois)
++ [[https://biblehub.com/interlinear/1_corinthians/4-9.htm][I Corinthians 4:9]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek          | Translation        | Grammar  |
+    |--------------+-----------------+----------------+--------------------+----------|
+    | [[strongs:G1380][G1380]]        | dokō            | δοκῶ           | I think            | [[https://biblehub.com/grammar/v-pia-1s.htm][V-PIA-1S]] |
+    | [[strongs:G1063][G1063]]        | gar             | γάρ ,          | for                | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G3588][G3588]]        | ho              | ὁ              | -                  | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]  |
+    | [[strongs:G2316][G2316]]        | Theos           | Θεὸς           | God                | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]    |
+    | [[strongs:G1473][G1473]]        | hēmas           | ἡμᾶς           | us                 | [[https://biblehub.com/grammar/ppro-a1p.htm][PPro-A1P]] |
+    | [[strongs:G3588][G3588]]        | tous            | τοὺς           | -                  | [[https://biblehub.com/grammar/art-amp.htm][Art-AMP]]  |
+    | [[strongs:G652][G652]]         | apostolous      | ἀποστόλους     | apostles           | [[https://biblehub.com/grammar/n-amp.htm][N-AMP]]    |
+    | [[strongs:G2078][G2078]]        | eschatous       | ἐσχάτους       | last               | [[https://biblehub.com/grammar/adj-amp.htm][Adj-AMP]]  |
+    | [[strongs:G584][G584]]         | apedeixen       | ἀπέδειξεν ,    | has exhibited      | [[https://biblehub.com/grammar/v-aia-3s.htm][V-AIA-3S]] |
+    | [[strongs:G5613][G5613]]        | hōs             | ὡς             | as                 | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1935][G1935]]        | epithanatious   | ἐπιθανατίους , | appointed to death | [[https://biblehub.com/grammar/adj-amp.htm][Adj-AMP]]  |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι            | because            | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G2302][G2302]]        | theatron        | θέατρον        | a spectacle        | [[https://biblehub.com/grammar/n-nns.htm][N-NNS]]    |
+    | [[strongs:G1096][G1096]]        | egenēthēmen     | ἐγενήθημεν     | we have become     | [[https://biblehub.com/grammar/v-aip-1p.htm][V-AIP-1P]] |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ             | to the             | [[https://biblehub.com/grammar/art-dms.htm][Art-DMS]]  |
+    | [[strongs:G2889][G2889]]        | kosmō           | κόσμῳ ,        | world              | [[https://biblehub.com/grammar/n-dms.htm][N-DMS]]    |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ            | both               | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G32][G32]]          | angelois        | ἀγγέλοις       | to angels          | [[https://biblehub.com/grammar/n-dmp.htm][N-DMP]]    |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ            | and                | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G444][G444]]         | anthrōpois      | ἀνθρώποις .    | to men             | [[https://biblehub.com/grammar/n-dmp.htm][N-DMP]]    |
 
 [[https://www.biblegateway.com/passage/?search=2%20Peter%203%3A6-8&version=ESV][II Peter 3:6-8]] does actually connect "world" to the world used for "heavens and Earth", so they're not separate things. But the terms for "heavens and Earth" are not about the people who reside there. When we talk about the "world", it's referring to both an evil generation of people and it's referring to a "heavens and earth" which are to be destroyed:
 
@@ -98311,7 +98396,31 @@ The ones who are made perfect are the ones who are being sanctified:
 
 + <2025-12-05 Fri> :: What is not done in faith is sin ([[https://www.biblegateway.com/passage/?search=Romans%2014%3A23&version=ESV][Romans 14:23]], [[https://www.biblegateway.com/passage/?search=James%204%3A17&version=ESV][James 4:17]]). What is not done in law-abiding agape love is also sin ([[https://www.biblegateway.com/passage/?search=Matthew%2022%3A36-40&version=ESV][Matthew 22:36-40]], [[https://www.biblegateway.com/passage/?search=1%20John%203%3A4&version=ESV][I John 3:4]]). Christians should imitating the love of Jesus Christ, trusting God will take care of them, doing good and refusing to harm others ([[https://www.biblegateway.com/passage/?search=Ecclesiastes%207%3A16&version=ESV][Ecclesiastes 7:16]], [[https://www.biblegateway.com/passage/?search=Romans%2013%3A10&version=ESV][Romans 13:10]], [[https://www.biblegateway.com/passage/?search=1%20Peter%204%3A19&version=ESV][I Peter 4:19]], [[https://www.biblegateway.com/passage/?search=1%20Peter%202%3A23&version=ESV][I Peter 2:23]]) according to God's commandments for us ([[https://www.biblegateway.com/passage/?search=1%20John%205%3A2&version=ESV][I John 5:2]]). God has taught through His word what doing no harm to one's neighbour looks like. We are instructed to share the gospel in the following of and the imitation of the Lord Jesus Christ ([[https://www.biblegateway.com/passage/?search=Mark%208%3A34-36&version=ESV][Mark 8:34-36]]) and the passing on of Jesus' teachings and commandments, discipling others ([[https://www.biblegateway.com/passage/?search=Matthew%2028%3A18-20&version=ESV][Matthew 28:18-20]]).
 
-- https://biblehub.com/interlinear/1_john/2-15.htm
++ [[https://biblehub.com/interlinear/1_john/2-15.htm][I John 2:15]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek    | Translation | Grammar   |
+    |--------------+-----------------+----------+-------------+-----------|
+    | [[strongs:G3361][G3361]]        | Mē              | Μὴ       | not         | [[https://biblehub.com/grammar/adv.htm][Adv]]       |
+    | [[strongs:G25][G25]]          | agapate         | ἀγαπᾶτε  | Love        | [[https://biblehub.com/grammar/v-pma-2p.htm][V-PMA-2P]]  |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν      | the         | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmon          | κόσμον , | world       | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
+    | [[strongs:G3366][G3366]]        | mēde            | μηδὲ     | nor         | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G3588][G3588]]        | ta              | τὰ       | the things  | [[https://biblehub.com/grammar/art-anp.htm][Art-ANP]]   |
+    | [[strongs:G1722][G1722]]        | en              | ἐν       | in          | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ       | the         | [[https://biblehub.com/grammar/art-dms.htm][Art-DMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmō           | κόσμῳ .  | world       | [[https://biblehub.com/grammar/n-dms.htm][N-DMS]]     |
+    | [[strongs:G1437][G1437]]        | ean             | ἐάν      | If          | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G5100][G5100]]        | tis             | τις      | anyone      | [[https://biblehub.com/grammar/ipro-nms.htm][IPro-NMS]]  |
+    | [[strongs:G25][G25]]          | agapa           | ἀγαπᾷ    | should love | [[https://biblehub.com/grammar/v-psa-3s.htm][V-PSA-3S]]  |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν      | the         | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmon          | κόσμον , | world       | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
+    | [[strongs:G3756][G3756]]        | ouk             | οὐκ      | not         | [[https://biblehub.com/grammar/adv.htm][Adv]]       |
+    | [[strongs:G1510][G1510]]        | estin           | ἔστιν    | is          | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]  |
+    | [[strongs:G3588][G3588]]        | hē              | ἡ        | the         | [[https://biblehub.com/grammar/art-nfs.htm][Art-NFS]]   |
+    | [[strongs:G26][G26]]          | agapē           | ἀγάπη    | love        | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]     |
+    | [[strongs:G3588][G3588]]        | tou             | τοῦ      | of the      | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]   |
+    | [[strongs:G3962][G3962]]        | Patros          | Πατρὸς   | Father      | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]     |
+    | [[strongs:G1722][G1722]]        | en              | ἐν       | in          | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G846][G846]]         | autō            | αὐτῷ ;   | him         | [[https://biblehub.com/grammar/ppro-dm3s.htm][PPro-DM3S]] |
 
 - https://biblehub.com/greek/agapa_25.htm
 - https://biblehub.com/greek/agapate_25.htm
@@ -98356,10 +98465,17 @@ It's within our power to not bear grudges agaist our family in Christ and to not
 #+END_QUOTE
 
 *** Who Christians are called to agape love:
-- All people, even enemies (those who hate you)
-  - https://biblehub.com/greek/agapa_25.htm
-  - https://biblehub.com/interlinear/matthew/5-44.htm
-  - *[[https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV][Matthew 5:43-48]]* - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+All people, even enemies (those who hate you)
+- https://biblehub.com/greek/agapa_25.htm
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV][Matthew 5:43-48]]* - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+#+END_QUOTE
+
++ [[https://biblehub.com/interlinear/matthew/5-44.htm][Matthew 5:44]] (Interlinear) :: 
+    I however say to you Love (G25 agapate) - (G3588 tous) enemies (G2190 echthrous)
+    of you and pray for those persecuting you bless those cursing
+    you good do to those spitefully accusing you and hating you
 
 We should honor and be respectful to everyone. But when we talk about the brotherhood, it means our family in Christ. We *must* love our family in Christ:
 - *[[https://www.biblegateway.com/passage/?search=1%20Peter%202%3A17&version=ESV][I Peter 2:17]]* - Honor everyone. Love the brotherhood. Fear God. Honor the emperor. (ESV)
@@ -98468,7 +98584,29 @@ The "world" is reconcilable. I think what "reconciliation of the world" is means
   *[[https://www.biblegateway.com/passage/?search=Romans%2011%3A15&version=ESV][Romans 11:15]]* - For if their rejection means the reconciliation of the world, what will their acceptance mean but life from the dead? (ESV)
 #+END_QUOTE
 
-+ [[https://biblehub.com/interlinear/1_corinthians/4-9.htm][I Corinthians 4:9]] (Interlinear)]] :: I think for - God us - apostles last has exhibited as appointed to death because a spectacle (G2302 theatron) we have become (G1096 egenēthēmen) to the (G3588 tō) world (G2889 kosmō) both (G2532 kai) to angels (G32 angelois) and (G2532 kai) to men (G444 anthrōpois)
++ [[https://biblehub.com/interlinear/1_corinthians/4-9.htm][I Corinthians 4:9]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek          | Translation        | Grammar  |
+    |--------------+-----------------+----------------+--------------------+----------|
+    | [[strongs:G1380][G1380]]        | dokō            | δοκῶ           | I think            | [[https://biblehub.com/grammar/v-pia-1s.htm][V-PIA-1S]] |
+    | [[strongs:G1063][G1063]]        | gar             | γάρ ,          | for                | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G3588][G3588]]        | ho              | ὁ              | -                  | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]  |
+    | [[strongs:G2316][G2316]]        | Theos           | Θεὸς           | God                | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]    |
+    | [[strongs:G1473][G1473]]        | hēmas           | ἡμᾶς           | us                 | [[https://biblehub.com/grammar/ppro-a1p.htm][PPro-A1P]] |
+    | [[strongs:G3588][G3588]]        | tous            | τοὺς           | -                  | [[https://biblehub.com/grammar/art-amp.htm][Art-AMP]]  |
+    | [[strongs:G652][G652]]         | apostolous      | ἀποστόλους     | apostles           | [[https://biblehub.com/grammar/n-amp.htm][N-AMP]]    |
+    | [[strongs:G2078][G2078]]        | eschatous       | ἐσχάτους       | last               | [[https://biblehub.com/grammar/adj-amp.htm][Adj-AMP]]  |
+    | [[strongs:G584][G584]]         | apedeixen       | ἀπέδειξεν ,    | has exhibited      | [[https://biblehub.com/grammar/v-aia-3s.htm][V-AIA-3S]] |
+    | [[strongs:G5613][G5613]]        | hōs             | ὡς             | as                 | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G1935][G1935]]        | epithanatious   | ἐπιθανατίους , | appointed to death | [[https://biblehub.com/grammar/adj-amp.htm][Adj-AMP]]  |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι            | because            | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G2302][G2302]]        | theatron        | θέατρον        | a spectacle        | [[https://biblehub.com/grammar/n-nns.htm][N-NNS]]    |
+    | [[strongs:G1096][G1096]]        | egenēthēmen     | ἐγενήθημεν     | we have become     | [[https://biblehub.com/grammar/v-aip-1p.htm][V-AIP-1P]] |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ             | to the             | [[https://biblehub.com/grammar/art-dms.htm][Art-DMS]]  |
+    | [[strongs:G2889][G2889]]        | kosmō           | κόσμῳ ,        | world              | [[https://biblehub.com/grammar/n-dms.htm][N-DMS]]    |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ            | both               | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G32][G32]]          | angelois        | ἀγγέλοις       | to angels          | [[https://biblehub.com/grammar/n-dmp.htm][N-DMP]]    |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ            | and                | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G444][G444]]         | anthrōpois      | ἀνθρώποις .    | to men             | [[https://biblehub.com/grammar/n-dmp.htm][N-DMP]]    |
 
 [[https://www.biblegateway.com/passage/?search=2%20Peter%203%3A6-8&version=ESV][II Peter 3:6-8]] does actually connect "world" to the world used for "heavens and Earth", so they're not separate things. But the terms for "heavens and Earth" are not about the people who reside there. When we talk about the "world", it's referring to both an evil generation of people and it's referring to a "heavens and earth" which are to be destroyed:
 
@@ -106771,7 +106909,7 @@ Just fast for God, and focus on God:
 
 Have a goal reason for fasting e.g. before baptism.
 
-+ Read :: [[https://bibletranslation.ws/down/Polycarp_Epistle_To_The_Philippians.pdf]][Polycarp to the Philippians, Chapter 7]]
++ Read :: [[https://bibletranslation.ws/down/Polycarp_Epistle_To_The_Philippians.pdf][Polycarp to the Philippians, Chapter 7]]
 
 + [[https://www.earlychristianwritings.com/text/polycarp-lightfoot.html][Polycarp 7:2 (Greek)]] :: διὸ ἀπολιπόντες τὴν ματαιότητα τῶν πολλῶν καὶ τὰς
   ψευδοδιδασκαλίας ἐπὶ τὸν ἐξ ἀρχῆς ἡμῖν παραδοθέντα λόγον
@@ -106784,7 +106922,7 @@ Have a goal reason for fasting e.g. before baptism.
   us return to the word which has been handed down to us from the beginning;
   “watching unto prayer,” and persevering in fasting; beseeching in our
   supplications the all-seeing God to “not lead us into temptation.” As the
-  Lord has said: “The spirit truly is willing, but the flesh is weak.”
+  Lord has said: *“The spirit truly is willing, but the flesh is weak.”*
 
 Go for about a month month, or 40 days, just go without:
 - breakfast
@@ -110055,7 +110193,31 @@ We must walk in Jesus' commandments and believe that He came from God.
 #+END_QUOTE
 
 ** We must agape love God, and our family in Christ and called to agape love even our enemies - How Christians agape love:
-- https://biblehub.com/interlinear/1_john/2-15.htm
++ [[https://biblehub.com/interlinear/1_john/2-15.htm][I John 2:15]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek    | Translation | Grammar   |
+    |--------------+-----------------+----------+-------------+-----------|
+    | [[strongs:G3361][G3361]]        | Mē              | Μὴ       | not         | [[https://biblehub.com/grammar/adv.htm][Adv]]       |
+    | [[strongs:G25][G25]]          | agapate         | ἀγαπᾶτε  | Love        | [[https://biblehub.com/grammar/v-pma-2p.htm][V-PMA-2P]]  |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν      | the         | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmon          | κόσμον , | world       | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
+    | [[strongs:G3366][G3366]]        | mēde            | μηδὲ     | nor         | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G3588][G3588]]        | ta              | τὰ       | the things  | [[https://biblehub.com/grammar/art-anp.htm][Art-ANP]]   |
+    | [[strongs:G1722][G1722]]        | en              | ἐν       | in          | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ       | the         | [[https://biblehub.com/grammar/art-dms.htm][Art-DMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmō           | κόσμῳ .  | world       | [[https://biblehub.com/grammar/n-dms.htm][N-DMS]]     |
+    | [[strongs:G1437][G1437]]        | ean             | ἐάν      | If          | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G5100][G5100]]        | tis             | τις      | anyone      | [[https://biblehub.com/grammar/ipro-nms.htm][IPro-NMS]]  |
+    | [[strongs:G25][G25]]          | agapa           | ἀγαπᾷ    | should love | [[https://biblehub.com/grammar/v-psa-3s.htm][V-PSA-3S]]  |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν      | the         | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]   |
+    | [[strongs:G2889][G2889]]        | kosmon          | κόσμον , | world       | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
+    | [[strongs:G3756][G3756]]        | ouk             | οὐκ      | not         | [[https://biblehub.com/grammar/adv.htm][Adv]]       |
+    | [[strongs:G1510][G1510]]        | estin           | ἔστιν    | is          | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]  |
+    | [[strongs:G3588][G3588]]        | hē              | ἡ        | the         | [[https://biblehub.com/grammar/art-nfs.htm][Art-NFS]]   |
+    | [[strongs:G26][G26]]          | agapē           | ἀγάπη    | love        | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]     |
+    | [[strongs:G3588][G3588]]        | tou             | τοῦ      | of the      | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]   |
+    | [[strongs:G3962][G3962]]        | Patros          | Πατρὸς   | Father      | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]     |
+    | [[strongs:G1722][G1722]]        | en              | ἐν       | in          | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G846][G846]]         | autō            | αὐτῷ ;   | him         | [[https://biblehub.com/grammar/ppro-dm3s.htm][PPro-DM3S]] |
 
 - https://biblehub.com/greek/agapa_25.htm
 - https://biblehub.com/greek/agapate_25.htm
@@ -110089,10 +110251,17 @@ It's within our power to not bear grudges agaist our family in Christ and to not
 #+END_QUOTE
 
 *** Who Christians are called to agape love:
-- All people, even enemies (those who hate you)
-  - https://biblehub.com/greek/agapa_25.htm
-  - https://biblehub.com/interlinear/matthew/5-44.htm
-  - *[[https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV][Matthew 5:43-48]]* - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+All people, even enemies (those who hate you)
+- https://biblehub.com/greek/agapa_25.htm
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Matthew%205%3A43-48&version=ESV][Matthew 5:43-48]]* - You have heard that it was said, You shall love your neighbor and hate your enemy. But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven. For he makes his sun rise on the evil and on the good, and sends rain on the just and on the unjust. For if you love those who love you, what reward do you have? Do not even the tax collectors do the same? And if you greet only your brothers, what more are you doing than others? Do not even the Gentiles do the same? You therefore must be perfect, as your heavenly Father is perfect. (ESV)
+#+END_QUOTE
+
++ [[https://biblehub.com/interlinear/matthew/5-44.htm][Matthew 5:44]] (Interlinear) :: 
+    I however say to you Love (G25 agapate) - (G3588 tous) enemies (G2190 echthrous)
+    of you and pray for those persecuting you bless those cursing
+    you good do to those spitefully accusing you and hating you
 
 We should honor and be respectful to everyone. But when we talk about the brotherhood, it means our family in Christ. We *must* love our family in Christ:
 - *[[https://www.biblegateway.com/passage/?search=1%20Peter%202%3A17&version=ESV][I Peter 2:17]]* - Honor everyone. Love the brotherhood. Fear God. Honor the emperor. (ESV)
