@@ -1,6 +1,6 @@
 #+TITLE: Thoughts on Faith and Judgement
 #+AUTHOR: Shane Mulligan
-#+DATE: <2026-12-10 Wed 01:00>
+#+DATE: <2026-12-10 Wed 10:35>
 
 #+KEYWORDS: faith christianity
 
@@ -18227,7 +18227,26 @@ Where John 1:17-18 has the word "alḗtheia", even though it accurately means "t
   *[[https://www.biblegateway.com/passage/?search=John%2014%3A6&version=ESV][John 14:6]]* - Jesus said to him, I am the way, and the truth [[strongs:G225][^{(G225 alētheia)}]], and the life. No one comes to the Father except through me. (ESV)
 #+END_QUOTE
 
-Heresy is self-destructive. There is a dangerous heresy that says it's wrong (i.e. it's not relying on faith alone in Christ alone) to believe that "we must continue in faith in Jesus rejecting sin for salvation". I think this anti-sanctification heresy goes hand in hand with prophesying lying dreams and visions and also with preaching that God's love is totally unconditional and that [[https://www.youtube.com/watch?v=5fSVWVYkh2A]["God wouldn't change a thing about you"]] and that a person is not saved by obeying Jesus, nor by loving Jesus:
+Faith needs to be in the truth. Saving faith needs to be in the person and words of Jesus Christ:
+- [[https://www.youtube.com/shorts/nyA-Sm6H2MI][youtube.com:  Damnable Heresy | Jack Hibbs # faith {@ ObeyHisWord }]]
+
+When I use the word "heresy", I mean it to mean "contrary to word of God".
+
+Heresy is self-destructive. There is a dangerous heresy that says it's wrong (i.e. it's not relying on faith alone in Christ alone) to believe that "we must continue in faith in Jesus rejecting sin for salvation", where the word of God says otherwise.
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Luke%208%3A15&version=ESV][Luke 8:15]]* - As for that in the good soil, they are those who, hearing the word, hold it fast in an honest and good heart, and bear fruit with patience. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Hebrews%2010%3A34-39&version=ESV][Hebrews 10:34-39]]* - For *you had compassion on those in prison, and you joyfully accepted the plundering of your property*, since you knew that *you yourselves had a better possession and an abiding one*. Therefore do not throw away your confidence, which has a great reward. For you have need of endurance, so that *when you have done the will of God you may receive what is promised*. For, Yet a little while, and the coming one will come and will not delay; but my righteous one shall live by faith, and if he shrinks back, my soul has no pleasure in him. But we are not of those who shrink back and are destroyed, but of those who have faith and preserve their souls. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=2%20John%201%3A9&version=ESV][II John 1:9]]* - Everyone who goes on ahead and does not abide in the teaching of Christ, does not have God. Whoever abides in the teaching has both the Father and the Son. (ESV)
+#+END_QUOTE
+
+I think this anti-sanctification heresy goes hand in hand with prophesying lying dreams and visions and also with preaching that God's love is totally unconditional and that [[https://www.youtube.com/watch?v=5fSVWVYkh2A]["God wouldn't change a thing about you"]] and that a person is not saved by obeying Jesus, nor by loving Jesus:
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=2%20Peter%202%3A1&version=ESV][II Peter 2:1]]* - But false prophets also arose among the people, just as there will be false teachers among you, who will secretly bring in destructive heresies, even denying the Master who bought them, bringing upon themselves swift destruction. (ESV)
@@ -36059,12 +36078,12 @@ with the odd [[https://www.biblegateway.com/versions/New-American-Standard-Bible
 [[https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/][KJV (King James Version)]], and
 [[https://bereanbibles.com/about-berean-study-bible/][BSB (Berean Study Bible)]] used here and there.
 
-I have also used the original Hebrew and Greek
-from the Interlinear Bible on Biblehub.com a
-couple of times.
+I have made use of Biblehub.com to study the original Hebrew and Greek,
+and have made use of the Interlinear Bible on Biblehub.com.
 
-By default I will use the [[https://www.biblegateway.com/versions/English-Standard-Version-ESV-Bible/][ESV]] and where it is
-not from the [[https://www.biblegateway.com/versions/English-Standard-Version-ESV-Bible/][ESV]], I have almost certainly marked it with the alternative version used.
+By default I have been using the [[https://www.biblegateway.com/versions/English-Standard-Version-ESV-Bible/][ESV]] and where it is
+not from the [[https://www.biblegateway.com/versions/English-Standard-Version-ESV-Bible/][ESV]],
+I have endeavoured to mark with the alternative version used as I go along.
 
 + [[https://youtube.com/watch?v=1wQ-rvbc_rY&t=187][youtube.com:  Frank Turek & David Wood Respond to KJV Only Position {@ CrossExamined } @time: 3 min 7 sec]] :: There are things in the King James that if you read it with current English usage, you'll get the opposite idea of what the Word is saying.
 
@@ -45766,31 +45785,32 @@ The interlinear on biblehub for [[https://www.biblegateway.com/passage/?search=R
   + *[[https://biblehub.com/interlinear/romans/3-25.htm][Romans 3:25]]* - whom set forth as - God a propitiation through - faith in - His blood for a showing forth of the righteousness of Him because of the forbearance of the having taken place beforehand sins in the forbearance - of God (Interlinear)
 #+END_QUOTE
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  3739       4388         3588    2316  2435           1223    3588    4102
-  hon        proetheto    ho      Theos hilastērion    dia     tēs     pisteōs
-  ὃν         προέθετο     ὁ       Θεὸς  ἱλαστήριον  ,  διὰ     [τῆς]   πίστεως
-  whom       set forth as  -      God   a propitiation through  -      faith
-  RelPro-AMS V-AIM-3S     Art-NMS N-NMS N-ANS          Prep    Art-GFS N-GFS
-
-  1722 3588    846       129       1519 1732            3588    1343
-  en   tō      autou     haimati   eis  endeixin        tēs     dikaiosynēs
-  ἐν   τῷ      αὐτοῦ     αἵματι  , εἰς  ἔνδειξιν        τῆς     δικαιοσύνης
-  in    -      His       blood     for  a showing forth of the  righteousness
-  Prep Art-DNS PPro-GM3S N-DNS     Prep N-AFS           Art-GFS N-GFS
-
-  846       1223       3588    3929        3588    4266
-  autou     dia        tēn     paresin     tōn     progegonotōn
-  αὐτοῦ  ,  διὰ        τὴν     πάρεσιν     τῶν     προγεγονότων
-  of Him    because of the     forbearance of the  having taken place beforehand
-  PPro-GM3S Prep       Art-AFS N-AFS       Art-GNP V-RPA-GNP
-
-  265             1722 3588    463         3588    2316
-  hamartēmatōn    en   tē      anochē      tou     Theou
-  ἁμαρτημάτων   — ἐν   τῇ      ἀνοχῇ       τοῦ     Θεοῦ  ;
-  sins            in   the     forbearance  -      of God
-  N-GNP           Prep Art-DFS N-DFS       Art-GMS N-GMS
-#+END_SRC
++ [[https://biblehub.com/interlinear/romans/3-25.htm][Romans 3:25]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek          | Translation                   | Grammar    |
+    |--------------+-----------------+----------------+-------------------------------+------------|
+    | [[strongs:G3739][G3739]]        | hon             | ὃν             | whom                          | [[https://biblehub.com/grammar/relpro-ams.htm][RelPro-AMS]] |
+    | [[strongs:G4388][G4388]]        | proetheto       | προέθετο       | set forth as                  | [[https://biblehub.com/grammar/v-aim-3s.htm][V-AIM-3S]]   |
+    | [[strongs:G3588][G3588]]        | ho              | ὁ              | -                             | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]    |
+    | [[strongs:G2316][G2316]]        | Theos           | Θεὸς           | God                           | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]      |
+    | [[strongs:G2435][G2435]]        | hilastērion     | ἱλαστήριον ,   | a propitiation                | [[https://biblehub.com/grammar/n-ans.htm][N-ANS]]      |
+    | [[strongs:G1223][G1223]]        | dia             | διὰ            | through                       | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3588][G3588]]        | tēs             | [τῆς]          | -                             | [[https://biblehub.com/grammar/art-gfs.htm][Art-GFS]]    |
+    | [[strongs:G4102][G4102]]        | pisteōs         | πίστεως        | faith                         | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]      |
+    | [[strongs:G1722][G1722]]        | en              | ἐν             | in                            | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ             | the                           | [[https://biblehub.com/grammar/art-dns.htm][Art-DNS]]    |
+    | [[strongs:G846][G846]]         | autou           | αὐτοῦ          | of him                        | [[https://biblehub.com/grammar/ppro-gm3s.htm][PPro-GM3S]]  |
+    | [[strongs:G129][G129]]         | haimati         | αἵματι ,       | blood                         | [[https://biblehub.com/grammar/n-dns.htm][N-DNS]]      |
+    | [[strongs:G1519][G1519]]        | eis             | εἰς            | for                           | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G1732][G1732]]        | endeixin        | ἔνδειξιν       | a showing forth               | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]      |
+    | [[strongs:G3588][G3588]]        | tēs             | τῆς            | of the                        | [[https://biblehub.com/grammar/art-gfs.htm][Art-GFS]]    |
+    | [[strongs:G1343][G1343]]        | dikaiosynēs     | δικαιοσύνης    | righteousness                 | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]      |
+    | [[strongs:G846][G846]]         | autou           | αὐτοῦ ,        | of him                        | [[https://biblehub.com/grammar/ppro-gm3s.htm][PPro-GM3S]]  |
+    | [[strongs:G1223][G1223]]        | dia             | διὰ            | because of                    | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3588][G3588]]        | tēn             | τὴν            | the                           | [[https://biblehub.com/grammar/art-afs.htm][Art-AFS]]    |
+    | [[strongs:G3929][G3929]]        | paresin         | πάρεσιν        | forbearance                   | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]      |
+    | [[strongs:G3588][G3588]]        | tōn             | τῶν            | of the                        | [[https://biblehub.com/grammar/art-gnp.htm][Art-GNP]]    |
+    | [[strongs:G4266][G4266]]        | progegonotōn    | προγεγονότων   | having taken place beforehand | [[https://biblehub.com/grammar/v-rpa-gnp.htm][V-RPA-GNP]]  |
+    | [[strongs:G265][G265]]         | hamartēmatōn    | ἁμαρτημάτων -- | sins                          | [[https://biblehub.com/grammar/n-gnp.htm][N-GNP]]      |
 
 *** Salvation is by faith and patience
 
@@ -45909,25 +45929,27 @@ Obey the Truth means obey Jesus:
   *[[https://biblehub.com/interlinear/romans/10-5.htm][Romans 10:5]]* - Moses for writes - [of] the righteousness that [is] of the law that The having done these things man will live by them (Interlinear)
 #+END_QUOTE
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  3475   1063 1125     3754 3588     1343          3588      1537
-  Mōusēs gar  graphei  hoti tēn      dikaiosynēn   tēn       ek
-  Μωϋσῆς γὰρ  γράφει   ὅτι  τὴν      δικαιοσύνην   τὴν       ἐκ
-  Moses  for  writes    -   [of] the righteousness that [is] of
-  N-NMS  Conj V-PIA-3S Conj Art-AFS  N-AFS         Art-AFS   Prep
-
-  3588    3551    3754  3588    4160        846          444
-  tou     nomou   hoti  Ho      poiēsas     auta         anthrōpos
-  ‹τοῦ›   νόμου , [ὅτι] Ὁ       ποιήσας     [αὐτὰ]       ἄνθρωπος  ,
-  the     law     that  The     having done these things man
-  Art-GMS N-GMS   Conj  Art-NMS V-APA-NMS   PPro-AN3P    N-NMS
-
-  2198      1722 846
-  zēsetai   en   autē
-  ζήσεται   ἐν   αὐτῇ  .
-  will live by   them
-  V-FIM-3S  Prep PPro-DF3S
-#+END_SRC
++ [[https://biblehub.com/interlinear/romans/10-5.htm][Romans 10:5]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek       | Translation      | Grammar   |
+    |--------------+-----------------+-------------+------------------+-----------|
+    | [[strongs:G3475][G3475]]        | Mōusēs          | Μωϋσῆς      | Moses            | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]     |
+    | [[strongs:G1063][G1063]]        | gar             | γὰρ         | indeed           | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G1125][G1125]]        | graphei         | γράφει      | writes           | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]  |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι         | That             | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G3588][G3588]]        | tēn             | τὴν         | [of] the         | [[https://biblehub.com/grammar/art-afs.htm][Art-AFS]]   |
+    | [[strongs:G1343][G1343]]        | dikaiosynēn     | δικαιοσύνην | righteousness    | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]     |
+    | [[strongs:G3588][G3588]]        | tēn             | τὴν         | that [is]        | [[https://biblehub.com/grammar/art-afs.htm][Art-AFS]]   |
+    | [[strongs:G1537][G1537]]        | ek              | ἐκ          | of               | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G3588][G3588]]        | tou             | ‹τοῦ›       | the              | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]   |
+    | [[strongs:G3551][G3551]]        | nomou           | νόμου ,     | law              | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]     |
+    | [[strongs:G3754][G3754]]        | hoti            | [ὅτι]       | That             | [[https://biblehub.com/grammar/conj.htm][Conj]]      |
+    | [[strongs:G3588][G3588]]        | ho              | ὁ           | the              | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]   |
+    | [[strongs:G4160][G4160]]        | poiēsas         | ποιήσας     | having practiced | [[https://biblehub.com/grammar/v-apa-nms.htm][V-APA-NMS]] |
+    | [[strongs:G846][G846]]         | auta            | [αὐτὰ]      | it               | [[https://biblehub.com/grammar/ppro-an3p.htm][PPro-AN3P]] |
+    | [[strongs:G444][G444]]         | anthrōpos       | ἄνθρωπος ,  | man              | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]     |
+    | [[strongs:G2198][G2198]]        | zēsetai         | ζήσεται     | will live        | [[https://biblehub.com/grammar/v-fim-3s.htm][V-FIM-3S]]  |
+    | [[strongs:G1722][G1722]]        | en              | ἐν          | by               | [[https://biblehub.com/grammar/prep.htm][Prep]]      |
+    | [[strongs:G846][G846]]         | autē            | αὐτῇ .      | righteousness    | [[https://biblehub.com/grammar/ppro-df3s.htm][PPro-DF3S]] |
 
 Paul links actively believing (trusting) in Jesus Himself to trusting in His blood:
 
@@ -45951,37 +45973,32 @@ The redemption is received through faith in Jesus' atoning blood (in His passion
   *[[https://biblehub.com/interlinear/romans/3-25.htm][Romans 3:25]]* - whom set forth as - God a propitiation through [[strongs:G2435][^{(G2435 dia)}]] faith [[strongs:G4102][^{(G4102 pisteōs)}]] in His [[strongs:G846][^{(G846 autou)}]] blood [[strongs:G129][^{(G129 haimati)}]] for a showing forth of the righteousness of Him because of the forbearance [[strongs:G3929][^{(G3929 parasin, overlooking, passing over)}]] of the having taken place beforehand sins in the forbearance [[strongs:G463][^{(G463 anoché, patience, tolerance)}]] - of God (Interlinear)
 #+END_QUOTE
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  3739       4388         3588    2316  2435           1223
-  hon        proetheto    ho      Theos hilastērion    dia
-  ὃν         προέθετο     ὁ       Θεὸς  ἱλαστήριον  ,  διὰ
-  whom       set forth as  -      God   a propitiation through
-  RelPro-AMS V-AIM-3S     Art-NMS N-NMS N-ANS          Prep
-
-  3588    4102    1722 3588    846       129       1519
-  tēs     pisteōs en   tō      autou     haimati   eis
-  [τῆς]   πίστεως ἐν   τῷ      αὐτοῦ     αἵματι  , εἰς
-   -      faith   in    -      His       blood     for
-  Art-GFS N-GFS   Prep Art-DNS PPro-GM3S N-DNS     Prep
-
-  1732            3588    1343          846       1223
-  endeixin        tēs     dikaiosynēs   autou     dia
-  ἔνδειξιν        τῆς     δικαιοσύνης   αὐτοῦ  ,  διὰ
-  a showing forth of the  righteousness of Him    because of
-  N-AFS           Art-GFS N-GFS         PPro-GM3S Prep
-
-  3588    3929        3588    4266
-  tēn     paresin     tōn     progegonotōn
-  τὴν     πάρεσιν     τῶν     προγεγονότων
-  the     forbearance of the  having taken place beforehand
-  Art-AFS N-AFS       Art-GNP V-RPA-GNP
-
-  265            1722 3588    463         3588    2316
-  hamartēmatōn   en   tē      anochē      tou     Theou
-  ἁμαρτημάτων  — ἐν   τῇ      ἀνοχῇ       τοῦ     Θεοῦ  ;
-  sins           in   the     forbearance  -      of God
-  N-GNP          Prep Art-DFS N-DFS       Art-GMS N-GMS
-#+END_SRC
++ [[https://biblehub.com/interlinear/romans/3-25.htm][Romans 3:25]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek          | Translation                   | Grammar    |
+    |--------------+-----------------+----------------+-------------------------------+------------|
+    | [[strongs:G3739][G3739]]        | hon             | ὃν             | whom                          | [[https://biblehub.com/grammar/relpro-ams.htm][RelPro-AMS]] |
+    | [[strongs:G4388][G4388]]        | proetheto       | προέθετο       | set forth as                  | [[https://biblehub.com/grammar/v-aim-3s.htm][V-AIM-3S]]   |
+    | [[strongs:G3588][G3588]]        | ho              | ὁ              | -                             | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]    |
+    | [[strongs:G2316][G2316]]        | Theos           | Θεὸς           | God                           | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]      |
+    | [[strongs:G2435][G2435]]        | hilastērion     | ἱλαστήριον ,   | a propitiation                | [[https://biblehub.com/grammar/n-ans.htm][N-ANS]]      |
+    | [[strongs:G1223][G1223]]        | dia             | διὰ            | through                       | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3588][G3588]]        | tēs             | [τῆς]          | -                             | [[https://biblehub.com/grammar/art-gfs.htm][Art-GFS]]    |
+    | [[strongs:G4102][G4102]]        | pisteōs         | πίστεως        | faith                         | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]      |
+    | [[strongs:G1722][G1722]]        | en              | ἐν             | in                            | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3588][G3588]]        | tō              | τῷ             | the                           | [[https://biblehub.com/grammar/art-dns.htm][Art-DNS]]    |
+    | [[strongs:G846][G846]]         | autou           | αὐτοῦ          | of him                        | [[https://biblehub.com/grammar/ppro-gm3s.htm][PPro-GM3S]]  |
+    | [[strongs:G129][G129]]         | haimati         | αἵματι ,       | blood                         | [[https://biblehub.com/grammar/n-dns.htm][N-DNS]]      |
+    | [[strongs:G1519][G1519]]        | eis             | εἰς            | for                           | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G1732][G1732]]        | endeixin        | ἔνδειξιν       | a showing forth               | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]      |
+    | [[strongs:G3588][G3588]]        | tēs             | τῆς            | of the                        | [[https://biblehub.com/grammar/art-gfs.htm][Art-GFS]]    |
+    | [[strongs:G1343][G1343]]        | dikaiosynēs     | δικαιοσύνης    | righteousness                 | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]      |
+    | [[strongs:G846][G846]]         | autou           | αὐτοῦ ,        | of him                        | [[https://biblehub.com/grammar/ppro-gm3s.htm][PPro-GM3S]]  |
+    | [[strongs:G1223][G1223]]        | dia             | διὰ            | because of                    | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3588][G3588]]        | tēn             | τὴν            | the                           | [[https://biblehub.com/grammar/art-afs.htm][Art-AFS]]    |
+    | [[strongs:G3929][G3929]]        | paresin         | πάρεσιν        | forbearance                   | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]      |
+    | [[strongs:G3588][G3588]]        | tōn             | τῶν            | of the                        | [[https://biblehub.com/grammar/art-gnp.htm][Art-GNP]]    |
+    | [[strongs:G4266][G4266]]        | progegonotōn    | προγεγονότων   | having taken place beforehand | [[https://biblehub.com/grammar/v-rpa-gnp.htm][V-RPA-GNP]]  |
+    | [[strongs:G265][G265]]         | hamartēmatōn    | ἁμαρτημάτων -- | sins                          | [[https://biblehub.com/grammar/n-gnp.htm][N-GNP]]      |
 
 *** Encouragement from the Bible
 #+BEGIN_QUOTE
@@ -46531,27 +46548,27 @@ We should be storing up treasure in heaving, as servants, keeping Jesus' command
   *[[https://www.biblegateway.com/passage/?search=2%20Corinthians%2011%3A2-4&version=ESV][II Corinthians 11:2-4]]* - I feel a divine jealousy for you, for I betrothed you to one husband, to present you as a pure virgin to Christ. But I am afraid that as the serpent deceived Eve by his cunning, your thoughts will be led astray from a sincere and pure devotion to Christ. For if someone comes and proclaims another Jesus than the one we proclaimed, or if you receive a different spirit from the one you received, or if you accept a different gospel [[strongs:G3844][^{(G3844 par’, contrary to)}]] from the one you accepted, you put up with it readily enough. (ESV)
 #+END_QUOTE
 
-Notice how II Cor 11:4 uses the greek word =par= which seems to translate to "contrary". OK, so if someone is speaking the same thing as Jesus and the Apostles, then great. But if they are preaching, say, against "repentance from sin" then they are not speaking the same gospel, they're not speaking the same thing as Jesus and the Apostles.
+Notice how [[https://www.biblegateway.com/passage/?search=2%20Corinthians%2011%3A4&version=ESV][II Cor 11:4]] uses the greek word =par= which seems to translate to "contrary". OK, so if someone is speaking the same thing as Jesus and the Apostles, then great. But if they are preaching, say, against "repentance from sin" then they are not speaking the same gospel, they're not speaking the same thing as Jesus and the Apostles.
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  235  2532 1437 1473     2228 32       1537   3772
-  Alla kai  ean  hēmeis   ē    angelos  ex     ouranou
-  Ἀλλὰ καὶ  ἐὰν  ἡμεῖς    ἢ    ἄγγελος  ἐξ     οὐρανοῦ
-  But  even if   we       or   an angel out of heaven
-  Conj Conj Conj PPro-N1P Conj N-NMS    Prep   N-GMS
-
-  2097                   4771     3844        3739
-  euangelizētai          hymin    par’        ho
-  εὐαγγελίζηται*         ὑμῖν     παρ’        ὃ
-  should preach a gospel to you   contrary to what
-  V-PSM-3S               PPro-D2P Prep        RelPro-ANS
-
-  2097            4771     331      1510
-  euēngelisametha hymin    anathema estō
-  εὐηγγελισάμεθα  ὑμῖν  ,  ἀνάθεμα  ἔστω  !
-  we proclaimed   to you   accursed let him be
-  V-AIM-1P        PPro-D2P N-NNS    V-PMA-3S
-#+END_SRC
++ [[https://biblehub.com/interlinear/galatians/1-8.htm][Galatians 1:8]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek          | Translation            | Grammar    |
+    |--------------+-----------------+----------------+------------------------+------------|
+    | [[strongs:G235][G235]]         | alla            | ἀλλὰ           | but                    | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ            | even                   | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G1437][G1437]]        | ean             | ἐὰν            | if                     | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G1473][G1473]]        | hēmeis          | ἡμεῖς ,        | we                     | [[https://biblehub.com/grammar/ppro-n1p.htm][PPro-N1P]]   |
+    | [[strongs:G2228][G2228]]        | ē               | ἢ              | or                     | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+    | [[strongs:G32][G32]]          | angelos         | ἄγγελος        | an angel               | [[https://biblehub.com/grammar/n-nms.htm][N-NMS]]      |
+    | [[strongs:G1537][G1537]]        | ex              | ἐξ             | out of                 | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3772][G3772]]        | ouranou         | οὐρανοῦ ,      | heaven                 | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]      |
+    | [[strongs:G2097][G2097]]        | euangelizētai   | εὐαγγελίζηται* | should preach a gospel | [[https://biblehub.com/grammar/v-psm-3s.htm][V-PSM-3S]]   |
+    | [[strongs:G4771][G4771]]        | hymin           | ὑμῖν           | to you                 | [[https://biblehub.com/grammar/ppro-d2p.htm][PPro-D2P]]   |
+    | [[strongs:G3844][G3844]]        | par’            | παρ’           | contrary to            | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+    | [[strongs:G3739][G3739]]        | ho              | ὃ              | what                   | [[https://biblehub.com/grammar/relpro-ans.htm][RelPro-ANS]] |
+    | [[strongs:G2097][G2097]]        | euēngelisametha | εὐηγγελισάμεθα | we proclaimed          | [[https://biblehub.com/grammar/v-aim-1p.htm][V-AIM-1P]]   |
+    | [[strongs:G4771][G4771]]        | hymin           | ὑμῖν ,         | to you                 | [[https://biblehub.com/grammar/ppro-d2p.htm][PPro-D2P]]   |
+    | [[strongs:G331][G331]]         | anathema        | ἀνάθεμα        | accursed               | [[https://biblehub.com/grammar/n-nns.htm][N-NNS]]      |
+    | [[strongs:G1510][G1510]]        | estō            | ἔστω !         | let him be             | [[https://biblehub.com/grammar/v-pma-3s.htm][V-PMA-3S]]   |
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=Revelation%2017%3A5-6&version=ESV][Revelation of John 17:5-6]]* - And on her forehead was written a name of mystery: Babylon the great, mother of prostitutes and of earth's abominations. And I saw the woman, drunk with the blood of the saints, the blood of the martyrs of Jesus. When I saw her, I marveled greatly. (ESV)
@@ -58849,9 +58866,73 @@ Grace is free, but a person *must* become obedient - God gives the heart to obey
   *[[https://www.biblegateway.com/passage/?search=Revelation%2022%3A3&version=ESV][Revelation of John 22:3]]* - No longer will there be anything accursed, but _the throne of God and of the Lamb_ will be in it, and *his servants will worship him.* (ESV)
 #+END_QUOTE
 
-*[[https://www.biblegateway.com/passage/?search=1%20Peter%201%3A14-19&version=ESV][I Peter 1:14-19]]* - As obedient children, do not be conformed to the passions of your former ignorance, but as he who called you is holy, you also be holy in all your conduct, since it is written, You shall be holy, for I am holy. And if you call on him as Father who judges impartially according to each one's deeds, conduct yourselves with fear throughout the time of your exile, knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like that of a lamb without blemish or spot. (ESV)
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Peter%201%3A14-19&version=ESV][I Peter 1:14-19]]* - As obedient children, do not be conformed to the passions of your former ignorance, but as he who called you is holy, you also be holy in all your conduct, since it is written, You shall be holy, for I am holy. And if you call on him as Father who judges impartially according to each one's deeds, conduct yourselves with fear throughout the time of your exile, knowing that you were ransomed from the futile ways inherited from your forefathers, not with perishable things such as silver or gold, but with the precious blood of Christ, like that of a lamb without blemish or spot. (ESV)
+#+END_QUOTE
 
-I believe that becoming the righteousness of God is *cooperative* when we begin trusting God through trusting Jesus and as we continue walking by faith, submitting to the righteousness of God (Jesus' righteousness), being found in Jesus and continuing to be found in Jesus, trusting in Him and not denying Him, letting Jesus wash us, and work in us and we working out our own salvation, transform us and purify us as we cleanse ourselves while trusting in Him, and that a childlike trust in Jesus (a believing and obedient trust), following Jesus, _walking_ in faith, and behaving as one of God's children, following Jesus our Lord and Saviour is how we receive and walk into the kingdom which is given to us and that walking in a childlike faith in Jesus is how we have the righteousness that is by faith.
+Being "child-like" implies that one takes after who begat them:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Ephesians%204%3A24&version=ESV][Ephesians 4:24]]* - and to put on the new self, created after the likeness of God in true righteousness and holiness. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Genesis%205%3A3&version=ESV][Genesis 5:3]]* - When Adam had lived 130 years, he fathered a son in his own likeness, after his image, and named him Seth. (ESV)
+#+END_QUOTE
+
+Child-like faith *receives* from the one who begat them, and they receive them though love, acceptance and imitation:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Luke%2018%3A16-22&version=ESV][Luke 18:16-22]]* - But Jesus called them to him, saying, Let the children come to me, and do not hinder them, for to such belongs the kingdom of God. Truly, I say to you, whoever does not *receive the kingdom of God like a child* shall not enter it. And a ruler asked him, Good Teacher, what must I do to inherit eternal life? And Jesus said to him, Why do you call me good? No one is good except God alone. You know the commandments: Do not commit adultery, Do not murder, Do not steal, Do not bear false witness, Honor your father and mother. And he said, All these I have kept from my youth. When Jesus heard this, he said to him, One thing you still lack. Sell all that you have and distribute to the poor, and you will have treasure in heaven; and come, follow me.
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Ephesians%205%3A1&version=ESV][Ephesians 5:1]]* - Therefore be imitators of God, as beloved children. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Mark%209%3A37&version=ESV][Mark 9:37]]* - Whoever receives one such child in my name receives me, and whoever receives me, receives not me but him who sent me. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV][John 12:44-50]]* - And Jesus cried out and said, Whoever believes in me, believes not in me but in him who sent me. And whoever sees me sees him who sent me. I have come into the world as light, so that whoever believes in me may not remain in darkness. If anyone hears my words and does not keep them, I do not judge him; for I did not come to judge the world but to save the world. The one who rejects me and does not receive my words has a judge; the word that I have spoken will judge him on the last day. For I have not spoken on my own authority, but *the Father who sent me has himself given me a commandment—what to say and what to speak. And I know that his commandment is eternal life. What I say, therefore, I say as the Father has told me.* (ESV)
+#+END_QUOTE
+
+Faith is cooperative, I believe, in the sense that it prioritises God's sovereign will above one's own will and desires to do God's word.
+A believer's will *can be* God's will but a believer who is being taught and/or reproved by God might be incorrectly willing things happen which are not a part of God's plan.
+But faith does involve a willingness to "receive" and "accept" God's will above one's own will, so a submission and coming into loyal alignment to God's will, rather than to oppose God's will:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%2013%3A8&version=ESV][John 13:8]]* - Peter said to him, You shall never wash my feet. Jesus answered him, If I do not wash you, you have no share with me. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Luke%2022%3A41-42&version=ESV][Luke 22:41-42]]* - And he withdrew from them about a stone's throw, and knelt down and prayed, saying, Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Mark%209%3A40&version=ESV][Mark 9:40]]* - For the one who is not against us is for us. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%207%3A17&version=ESV][John 7:17]]* - If anyone's will is to do God's will, he will know whether the teaching is from God or whether I am speaking on my own authority. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%208%3A43-47&version=ESV][John 8:43-47]]* - Why do you not understand what I say? It is because you cannot bear to hear my word. You are of your father the devil, and your will is to do your father's desires. He was a murderer from the beginning, and has nothing to do with the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies. But because I tell the truth, you do not believe me. Which one of you convicts me of sin? If I tell the truth, why do you not believe me? Whoever is of God hears the words of God. The reason why you do not hear them is that you are not of God. (ESV)
+#+END_QUOTE
+
+I believe that becoming the righteousness of God is *cooperative* when we begin trusting God through trusting Jesus and as we continue walking by faith, submitting to the righteousness of God (Jesus' righteousness), being found in Jesus and continuing to be found in Jesus, trusting in Him and not denying Him, letting Jesus wash us, and work in us as we work out our own salvation receiving and being corrected by the discipline of God and obeying Jesus more completly, God transforming us and purifying us as we cleanse ourselves while trusting in Him, and that a childlike trust in Jesus (a believing and obedient trust), following Jesus, _walking_ in faith, and behaving as one of God's children, following Jesus our Lord and Saviour is how we receive and walk into the kingdom which is given to us and that walking in a childlike faith in Jesus is how we have the righteousness that is by faith.
+
+Taking every thought captive to obey Christ, abstaining from committing sin, and being ready to punish every disobedience all involve a conscious submission to the will of God. That's to do with salvation. But be careful to not conflate obedience with "works" for obedience and works are two different concepts:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=2%20Corinthians%2010%3A5-6&version=ESV][II Corinthians 10:5-6]]* - We destroy arguments and every lofty opinion raised against the knowledge of God, and take every thought captive to obey Christ, being ready to punish every disobedience, when your obedience is complete. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Hebrews%205%3A9&version=ESV][Hebrews 5:9]]* - And being made perfect, he became the source of eternal salvation to _all who obey him,_
+#+END_QUOTE
 
 I believe we have righteousness because we are found *in* Him, and He is our High Priest and or Lord and King, and Saviour.  Living by faith is a lifestyle to be found in Jesus and that's how we have righteousness from Him, because we are found *in* Him and are being perfected and sanctified (in genuine agape love and holiness) like a branch getting healthier because it's connected to Jesus.  It does not mean we are able to displace Him as the head of the body because [[https://www.youtube.com/watch?v=cksbIq-g76k][we don't have righteousness apart from Him]] (as far as I understand):
 
