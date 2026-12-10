@@ -36207,10 +36207,11 @@ Also, I think that Q&A 133 could more greatly emphasise that we should [[https:/
 #+END_QUOTE
 
 #+BEGIN_VERSE
-  Lord’s Day 44
-  Q&A 113
-  Q. What is the aim of the tenth commandment?
-  A. That not even the slightest desire or thought
+  /Lord’s Day 44/
+
+  _Q&A 113_
+  *Q.* What is the aim of the tenth commandment?
+  *A.* That not even the slightest desire or thought
      contrary to any one of God’s commandments
      should ever arise in our hearts.
 
@@ -36218,8 +36219,8 @@ Also, I think that Q&A 133 could more greatly emphasise that we should [[https:/
      we should always hate sin
      and take pleasure in whatever is right.
 
-  - Ps. 19:7-14; 139:23-24; Rom 7:7-8
-#+END_SRC
+  - [[https://www.biblegateway.com/passage/?search=Psalms%2019%3A7-14&version=ESV][Ps 19:7-14]]; [[https://www.biblegateway.com/passage/?search=Psalms%20139%3A23-24&version=ESV][Ps 139:23-24]]; [[https://www.biblegateway.com/passage/?search=Romans%207%3A7-8&version=ESV][Rom 7:7-8]]
+#+END_VERSE
 
 I may use the catechism to make adjustments to my theology document if I find errors in my understanding.
 
