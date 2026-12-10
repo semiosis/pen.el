@@ -1,6 +1,6 @@
 #+TITLE: Thoughts on Faith and Judgement
 #+AUTHOR: Shane Mulligan
-#+DATE: <2026-12-11 Fri 09:28>
+#+DATE: <2026-12-11 Fri 10:27>
 
 #+KEYWORDS: faith christianity
 
@@ -744,7 +744,17 @@ A person is saved by Jesus out from practicing wickedness (wickedness which whic
   *[[https://www.biblegateway.com/passage/?search=Matthew%2025%3A31-40&version=ESV][Matthew 25:31-40]]* - When the Son of Man comes in his glory, and all the angels with him, then he will sit on his glorious throne. Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left. Then the King will say to those on his right, Come, you who are blessed by my Father, inherit the kingdom prepared for you from the foundation of the world. For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me. Then the righteous will answer him, saying, Lord, when did we see you hungry and feed you, or thirsty and give you drink? And when did we see you a stranger and welcome you, or naked and clothe you? And when did we see you sick or in prison and visit you? And the King will answer them, Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me. (ESV)
 #+END_QUOTE
 
-A person needs regeneration (to be born-again) in order to _maintain_ faith (i.e. to be set free from committing sin):
+I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and the other is to be born again of the spirit:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Matthew%207%3A21&version=ESV][Matthew 7:21]]* - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%203%3A3-8&version=ESV][John 3:3-8]]* - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes, and you hear its sound, but *you do not know where it comes from or where it goes.* So it is with everyone who is *born of the Spirit.* (ESV)
+#+END_QUOTE
+
+A person needs regeneration (to be born-again) in order to _maintain_ faith (i.e. to be set free from committing sin), but still need to continue walking by faith in the truth in order to enter the Kingdom of God:
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=John%208%3A31-32&version=ESV][John 8:31-32]]* - So Jesus said to the Jews who had believed [[strongs:G4100][^{(G4100 pepisteukotas; having believed)}]] in him, *If* you abide [[strongs:G3306][^{(G3306 meinēte; remain, abide, stay, continue, dwell, endure)}]] in my word, you are truly my disciples, and you will know the truth [[strongs:G225][^{(G225 alētheia; truth, reality; i.e. walking in reality)}]], and the truth will set you free. (ESV)
@@ -9441,6 +9451,16 @@ And God justifies even the ungodly if they have faith in Jesus Christ. But I bel
     
     #+BEGIN_QUOTE
       *[[https://www.biblegateway.com/passage/?search=Romans%2014%3A23&version=ESV][Romans 14:23]]* - But whoever has doubts is condemned if he eats, because the eating is not from faith. For whatever does not proceed from faith is sin. (ESV)
+    #+END_QUOTE
+
+    I've identified at least two conditions for entering the Kingdom of God. One is to be doing the will of God, and the other is to be born again of the spirit:
+    
+    #+BEGIN_QUOTE
+      *[[https://www.biblegateway.com/passage/?search=Matthew%207%3A21&version=ESV][Matthew 7:21]]* - Not everyone who says to me, Lord, Lord, will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven. (ESV)
+    #+END_QUOTE
+    
+    #+BEGIN_QUOTE
+      *[[https://www.biblegateway.com/passage/?search=John%203%3A3-8&version=ESV][John 3:3-8]]* - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes, and you hear its sound, but *you do not know where it comes from or where it goes.* So it is with everyone who is *born of the Spirit.* (ESV)
     #+END_QUOTE
 
     + Analogy :: Trying to maintain flight in the [[https://www.youtube.com/watch?v=JNMgeE90q7c][Birdman competition]] reminds me of trying to practice righteousness before getting born-again because a person who has not been born-again can't sustain practicing righteousness perpetually. And also must be able to recognise that they also bring with them a history of evil deeds. They might give alms every now and then to the one who asks, or they might have stopped practicing some sinful habit, and such behaviour could be regarded as "doing the truth", and this "doing of the truth" would lead a person to Jesus (*[[https://www.biblegateway.com/passage/?search=John%203%3A19-21&version=ESV][John 3:19-21]]*).
@@ -35864,8 +35884,8 @@ Not the Pope as head of the man, but Christ Himself as head of the man.
 
 *** 1689 Baptist confession of faith: Chapter 1
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  Paragraph 10
+#+BEGIN_VERSE
+  /Paragraph 10/
 
   The supreme judge, by which all controversies
   of religion are to be determined, and all
@@ -35877,8 +35897,8 @@ Not the Pope as head of the man, but Christ Himself as head of the man.
   into which Scripture so delivered, our faith
   is finally resolved
 
-  21 Matt. 22:29, 31, 32; Eph. 2:20; Acts 28:23
-#+END_SRC
+  - [[https://www.biblegateway.com/passage/?search=Matthew%2022%3A29%2C31%2C32&version=ESV][Matt 22:29,31,32]]; [[https://www.biblegateway.com/passage/?search=Ephesians%202%3A20&version=ESV][Eph 2:20]]; [[https://www.biblegateway.com/passage/?search=Acts%2028%3A23&version=ESV][Acts 28:23]]
+#+END_VERSE
 
 AMEN!!
 
@@ -36007,7 +36027,7 @@ Jesus will serve His servants who are awake:
   a natural man, being altogether averse from
   that good, and dead in sin, /5/ is not able by
   his own strength to convert himself, or to
-  prepare himself thereunto.6
+  prepare himself thereunto. /6/
 
   - [[https://www.biblegateway.com/passage/?search=Romans%205%3A6%2C8%3A7&version=ESV][Rom 5:6,8:7]]
   - [[https://www.biblegateway.com/passage/?search=Ephesians%202%3A1%2C5&version=ESV][Eph 2:1,5]]
@@ -36160,7 +36180,7 @@ Also, I think that Q&A 133 could more greatly emphasise that we should [[https:/
   *[[https://www.biblegateway.com/passage/?search=Colossians%203%3A5&version=ESV][Colossians 3:5]]* - Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil desire, and covetousness, which is idolatry. (ESV)
 #+END_QUOTE
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
+#+BEGIN_VERSE
   Lord’s Day 44
   Q&A 113
   Q. What is the aim of the tenth commandment?
@@ -36172,7 +36192,7 @@ Also, I think that Q&A 133 could more greatly emphasise that we should [[https:/
      we should always hate sin
      and take pleasure in whatever is right.
 
-  1 Ps. 19:7-14; 139:23-24; Rom 7:7-8
+  - Ps. 19:7-14; 139:23-24; Rom 7:7-8
 #+END_SRC
 
 I may use the catechism to make adjustments to my theology document if I find errors in my understanding.
@@ -42317,37 +42337,33 @@ I find both of these helpful:
 
 I think this verse could likely mean that the person who is born of God has the power to not sin, as opposed to "never sins", but I'd have to research that. I think it also means we are brought to no longer sin, but rather to be doing the will of God, just as Christ is without sin:
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  3956    3588    1080             1537 3588
-  Pas     ho      gegennēmenos     ek   tou
-  Πᾶς     ὁ       γεγεννημένος     ἐκ   τοῦ
-  Anyone   -      having been born of    -
-  Adj-NMS Art-NMS V-RPM/P-NMS      Prep Art-GMS
-
-  2316    266       3756 4160      3754    4690
-  Theou   hamartian ou   poiei     hoti    sperma
-  Θεοῦ  , ἁμαρτίαν  οὐ   ποιεῖ  ,  ὅτι     σπέρμα
-  God     sin       not  practices because seed
-  N-GMS   N-AFS     Adv  V-PIA-3S  Conj    N-NNS
-
-  846       1722 846       3306     2532 3756
-  autou     en   autō      menei    kai  ou
-  αὐτοῦ     ἐν   αὐτῷ      μένει  , καὶ  οὐ
-  of Him    in   him       abides   and  not
-  PPro-GM3S Prep PPro-DM3S V-PIA-3S Conj Adv
-
-  1410       264                 3754
-  dynatai    hamartanein         hoti
-  δύναται    ἁμαρτάνειν  ,       ὅτι
-  he is able to continue sinning because
-  V-PIM/P-3S V-PNA               Conj
-
-  1537 3588    2316  1080
-  ek   tou     Theou gegennētai
-  ἐκ   τοῦ     Θεοῦ  γεγέννηται  .
-  of   mfs -   God   he has been born
-  Prep Art-GMS N-GMS V-RIM/P-3S
-#+END_SRC
++ [[https://biblehub.com/interlinear/1_john/3-9.htm][I John 3:9]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek        | Translation         | Grammar     |
+    |--------------+-----------------+--------------+---------------------+-------------|
+    | [[strongs:G3956][G3956]]        | Pas             | Πᾶς          | Anyone              | [[https://biblehub.com/grammar/adj-nms.htm][Adj-NMS]]     |
+    | [[strongs:G3588][G3588]]        | ho              | ὁ            | -                   | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]     |
+    | [[strongs:G1080][G1080]]        | gegennēmenos    | γεγεννημένος | having been born    | [[https://biblehub.com/grammar/v-rpm%2Fp-nms.htm][V-RPM/P-NMS]] |
+    | [[strongs:G1537][G1537]]        | ek              | ἐκ           | of                  | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+    | [[strongs:G3588][G3588]]        | tou             | τοῦ          | -                   | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]     |
+    | [[strongs:G2316][G2316]]        | Theou           | Θεοῦ ,       | God                 | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]       |
+    | [[strongs:G266][G266]]         | hamartian       | ἁμαρτίαν     | sin                 | [[https://biblehub.com/grammar/n-afs.htm][N-AFS]]       |
+    | [[strongs:G3756][G3756]]        | ou              | οὐ           | not                 | [[https://biblehub.com/grammar/adv.htm][Adv]]         |
+    | [[strongs:G4160][G4160]]        | poiei           | ποιεῖ ,      | practices           | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]    |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι          | because             | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+    | [[strongs:G4690][G4690]]        | sperma          | σπέρμα       | seed                | [[https://biblehub.com/grammar/n-nns.htm][N-NNS]]       |
+    | [[strongs:G846][G846]]         | autou           | αὐτοῦ        | of Him              | [[https://biblehub.com/grammar/ppro-gm3s.htm][PPro-GM3S]]   |
+    | [[strongs:G1722][G1722]]        | en              | ἐν           | in                  | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+    | [[strongs:G846][G846]]         | autō            | αὐτῷ         | him                 | [[https://biblehub.com/grammar/ppro-dm3s.htm][PPro-DM3S]]   |
+    | [[strongs:G3306][G3306]]        | menei           | μένει ,      | abides              | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]    |
+    | [[strongs:G2532][G2532]]        | kai             | καὶ          | and                 | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+    | [[strongs:G3756][G3756]]        | ou              | οὐ           | not                 | [[https://biblehub.com/grammar/adv.htm][Adv]]         |
+    | [[strongs:G1410][G1410]]        | dynatai         | δύναται      | he is able          | [[https://biblehub.com/grammar/v-pim/p-3s.htm][V-PIM/P-3S]]  |
+    | [[strongs:G264][G264]]         | hamartanein     | ἁμαρτάνειν , | to continue sinning | [[https://biblehub.com/grammar/v-pna.htm][V-PNA]]       |
+    | [[strongs:G3754][G3754]]        | hoti            | ὅτι          | because             | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+    | [[strongs:G1537][G1537]]        | ek              | ἐκ           | of                  | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+    | [[strongs:G3588][G3588]]        | tou             | τοῦ          | -                   | [[https://biblehub.com/grammar/art-gms.htm][Art-GMS]]     |
+    | [[strongs:G2316][G2316]]        | Theou           | Θεοῦ         | God                 | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]       |
+    | [[strongs:G1080][G1080]]        | gegennētai      | γεγέννηται . | he has been born    | [[https://biblehub.com/grammar/v-rim%2Fp-3s.htm][V-RIM/P-3S]]  |
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=1%20Peter%204%3A1-5&version=ESV][I Peter 4:1-5]]* - _Since therefore Christ suffered in the flesh, arm yourselves with the same way of thinking, for *whoever has suffered in the flesh has ceased from sin*, so as to live for the rest of the time in the flesh no longer for human passions but for the will of God_. The time that is past suffices for doing what the Gentiles want to do, living in sensuality, passions, drunkenness, orgies, drinking parties, and lawless idolatry. With respect to this they are surprised when you do not join them in the same flood of debauchery, and they malign you; but they will give account to him who is ready to judge the living and the dead. (ESV)
@@ -53224,8 +53240,8 @@ Last month the Vatican put out another article:
 
 + [[https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html][vatican.va en.html: Antiqua et nova. Note AI and Our Relationship with God]] ::
 
-#+BEGIN_SRC text -n :async :results verbatim code :lang text
-  104. Technology offers remarkable tools to oversee and develop the world’s
+#+BEGIN_VERSE
+  *104.* Technology offers remarkable tools to oversee and develop the world’s
   resources. However, in some cases, humanity is increasingly ceding control of
   these resources to machines. Within some circles of scientists and futurists,
   there is optimism about the potential of artificial general intelligence
@@ -53234,14 +53250,14 @@ Last month the Vatican put out another article:
   that AGI could achieve superhuman capabilities. At the same time, as society
   drifts away from a connection with the transcendent, some are tempted to turn
   to AI in search of meaning or fulfillment—longings that can only be truly
-  satisfied in communion with God.[194]
+  satisfied in communion with God.
 
-  105. However, the presumption of substituting God for an artifact of human
-  making is idolatry, a practice Scripture explicitly warns against (e.g., Ex.
-  20:4; Ex. 32:1-5; Ex. 34:17). Moreover, AI may prove even more seductive than
+  *105.* However, the presumption of substituting God for an artifact of human
+  making is idolatry, a practice Scripture explicitly warns against (e.g., [[https://www.biblegateway.com/passage/?search=Exodus%2020%3A4&version=ESV][Ex 20:4]]; [[https://www.biblegateway.com/passage/?search=Exodus%2032%3A1-5&version=ESV][Ex 32:1-5]]; [[https://www.biblegateway.com/passage/?search=Exodus%2034%3A17&version=ESV][Ex 34:17]]).
+  Moreover, AI may prove even more seductive than
   traditional idols for, unlike idols that “have mouths but do not speak; eyes,
-  but do not see; ears, but do not hear” (Ps. 115:5-6), AI can “speak,” or at
-  least gives the illusion of doing so (cf. Rev. 13:15). Yet, it is vital to
+  but do not see; ears, but do not hear” ([[https://www.biblegateway.com/passage/?search=Psalms%20115%3A5-6&version=ESV][Ps 115:5-6]]), AI can “speak,” or at
+  least gives the illusion of doing so (cf. [[https://www.biblegateway.com/passage/?search=Revelation%2013%3A15&version=ESV][Rev 13:15]]). Yet, it is vital to
   remember that AI is but a pale reflection of humanity—it is crafted by human
   minds, trained on human-generated material, responsive to human input, and
   sustained through human labor. AI cannot possess many of the capabilities
@@ -53249,8 +53265,8 @@ Last month the Vatican put out another article:
   perceived “Other” greater than itself, with which to share existence and
   responsibilities, humanity risks creating a substitute for God. However, it
   is not AI that is ultimately deified and worshipped, but humanity
-  itself—which, in this way, becomes enslaved to its own work.[195]
-#+END_SRC
+  itself—which, in this way, becomes enslaved to its own work.
+#+END_VERSE
 
 An excerpt from John Piper on his take:
 
