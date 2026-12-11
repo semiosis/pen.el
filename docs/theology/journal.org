@@ -37617,3 +37617,62 @@ I don't do things perfectly but I want to do God's will.
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=1%20Thessalonians%205%3A23-24&version=ESV][I Thessalonians 5:23-24]]* - Now may the God of peace himself sanctify you completely, and may your whole spirit and soul and body be kept blameless at the coming of our Lord Jesus Christ. He who calls you is faithful; he will surely do it. (ESV)
 #+END_QUOTE
+
+** Journal <2026-12-11 Fri 16:17>
+
+God gives us a new spirit to help us to understand the things freely given us by God. And this person with this new Spirit from God, like the prophet Daniel (*[[https://www.biblegateway.com/passage/?search=Daniel%204%3A8&version=ESV][Daniel 4:8]]*), or like the Apostle Paul (*[[https://www.biblegateway.com/passage/?search=1%20Corinthians%202%3A12-16&version=ESV][I Corinthians 2:12-16]]*) is taught by the Spirit, the spirit interpreting spiritual truths to them. All people are spiritual beings in some sense, but in this case I think that the verse in saying "spiritual" is talking about those who are "walking by the spirit". The natural mind does not accept the things of the Spirit of God, though. It's not really possible to understand spiritual truths with natural reasoning:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%202%3A12-16&version=ESV][I Corinthians 2:12-16]]* - Now we have received not the spirit of the world, but the Spirit who is from God, that we might understand the things freely given us by God. And we impart this in words not taught by human wisdom but taught by the Spirit, interpreting spiritual truths to those who are spiritual. The natural person does not accept the things of the Spirit of God, for they are folly to him, and he is not able to understand them because they are spiritually discerned. The spiritual person judges all things, but is himself to be judged by no one. For who has understood the mind of the Lord so as to instruct him? But we have the mind of Christ. (ESV)
+#+END_QUOTE
+
+*** Speculative (not sure if I should add to theology document yet)
+
+Reading [[https://www.biblegateway.com/passage/?search=1%20Corinthians%202%3A15&version=ESV][I Corinthians 2:15]], my best present guess at what this verse is saying is that the spiritual person scrupulously "searches/investigates/discerns things" [for] themself (with the help of the spirit who is from God), learning as would a devoted Berean who is also being a doer of the word without hypocrisy (*[[https://www.biblegateway.com/passage/?search=1%20Corinthians%202%3A11-16&version=ESV][I Corinthians 2:11-16]]*), but is himself not "scrupulously investigated" by their peers. I think the spiritual person is empowered to learn from God. But drawing from experience to try to understand this, the guiding by the Holy Spirit while mantaining faith in God's word and good conscience (*[[https://www.biblegateway.com/passage/?search=1%20Timothy%201%3A18-19&version=ESV][I Timothy 1:18-19]]*) comes with what might seem by external appearances to be reproach from one's peers on account of the word, and such a person is somewhat left to their devices to learn but also be disciplined by the Lord and as Jesus instructs, "with the judgement one uses, one will be judged" (*[[https://www.biblegateway.com/passage/?search=Matthew%207%3A2&version=ESV][Matthew 7:2]]*), and "by one's words they will be justifed, and by one's words they will be condemned" (*[[https://www.biblegateway.com/passage/?search=Matthew%2012%3A33-37&version=ESV][Matthew 12:33-37]]*), and so for the spiritual person it is a matter of extreme importance to be soft-heartedly teachable and loyal to Jesus and to be corrected by God and to remain in agreement with God's word, abiding in Christ's teaching lest one drifts (*[[https://www.biblegateway.com/passage/?search=Hebrews%202%3A1&version=ESV][Hebrews 2:1]]*) away from sound doctrine.
+
+ #+BEGIN_QUOTE
+  + [[https://biblehub.com/interlinear/1_corinthians/2-15.htm][I Corinthians 2:15]] (Interlinear) ::
+      | Strongs Code | Transliteration | Greek         | Translation | Grammar    |
+      |--------------+-----------------+---------------+-------------+------------|
+      | [[strongs:G3588][G3588]]        | ho              | ὁ             | he who [is] | [[https://biblehub.com/grammar/art-nms.htm][Art-NMS]]    |
+      | [[strongs:G1161][G1161]]        | de              | δὲ            | moreover    | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+      | [[strongs:G4152][G4152]]        | pneumatikos     | πνευματικὸς , | spiritual   | [[https://biblehub.com/grammar/adj-nms.htm][Adj-NMS]]    |
+      | [[strongs:G350][G350]]         | anakrinei       | ἀνακρίνει     | judges      | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]]   |
+      | [[strongs:G3588][G3588]]        | ta              | τὰ**          | -           | [[https://biblehub.com/grammar/art-anp.htm][Art-ANP]]    |
+      | [[strongs:G3956][G3956]]        | panta           | πάντα         | all things  | [[https://biblehub.com/grammar/adj-anp.htm][Adj-ANP]]    |
+      | [[strongs:G846][G846]]         | autos           | αὐτὸς ;       | he himself  | [[https://biblehub.com/grammar/ppro-nm3s.htm][PPro-NM3S]]  |
+      | [[strongs:G1161][G1161]]        | de              | δὲ            | however     | [[https://biblehub.com/grammar/conj.htm][Conj]]       |
+      | [[strongs:G5259][G5259]]        | hyp’            | ὑπ’           | by          | [[https://biblehub.com/grammar/prep.htm][Prep]]       |
+      | [[strongs:G3762][G3762]]        | oudenos         | οὐδενὸς       | no one      | [[https://biblehub.com/grammar/adj-gms.htm][Adj-GMS]]    |
+      | [[strongs:G350][G350]]         | anakrinetai     | ἀνακρίνεται . | is judged   | [[https://biblehub.com/grammar/v-pim%2Fp-3s.htm][V-PIM/P-3S]] |
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%202%3A11-16&version=ESV][I Corinthians 2:11-16]]* - For who knows a person's thoughts except the spirit of that person, which is in him? So also no one comprehends the thoughts of God except the Spirit of God. Now we have received not the spirit of the world, but the Spirit who is from God, that we might understand the things freely given us by God. And we impart this in words not taught by human wisdom but taught by the Spirit, interpreting spiritual truths to those who are spiritual. The natural person does not accept the things of the Spirit of God, for they are folly to him, and he is not able to understand them because they are spiritually discerned. The spiritual person judges all things, but is himself to be judged by no one. For who has understood the mind of the Lord so as to instruct him? But we have the mind of Christ. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%203%3A3&version=ESV][John 3:3]]* - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. (ESV)
+#+END_QUOTE
+
++ Thoughts about conscience and faith after being born-again along with an analogy : :: 
+    I went for a walk into town with my clipboard today and did some thinking about conscience and faith after being born-again. Please don't turn my musings as authoritative. But I hope it's helpful.
+
+    Getting born-again of the spirit, a person now walks with a much heightened spiritual awareness which in collaboration
+    with their faith, and being aware of God's precepts, and with an active and working conscience, and
+    perceiving steady feedback from their environment in response to their beliefs,
+    choices, desires, and confessions, and with (at least for me) also feedback from dreams and visions,
+    now has a very active conscience that is dismissable
+    only at great cost and danger of serious spiritual peril, but if doing what one trusts pleases God,
+    they are rewarded with great hope and joy and confidence.
+
+    #+BEGIN_QUOTE
+      *[[https://www.biblegateway.com/passage/?search=Job%2033%3A14-18&version=ESV][Job 33:14-18]]* - For God speaks in one way, and in two, though man does not perceive it. In a dream, in a vision of the night, when deep sleep falls on men, while they slumber on their beds, then he opens the ears of men and terrifies them with warnings, that he may turn man aside from his deed and conceal pride from a man; he keeps back his soul from the pit, his life from perishing by the sword. (ESV)
+    #+END_QUOTE
+
+    It is so important, though, to be taught God's will and I think especially important if having been born-again to be walking soundly in faith.
+
+    + A limited analogy :: 
+        Before being born-again, a person is dead in sin, and is making poor decisions, but now being made alive, it's a
+        bit like "the plane they were in is already flying (still here in a flesh body), and the incompetent pilot who was crashing the plane and wasted most of the gas (old self) is out of the way, and the new person needs to take over flight so needs to be walking soundly doing God's will, so shouldn't waste time getting up to speed and should make best use of the time because the days are evil and people's lives are at stake and there are no more copilots."
+
