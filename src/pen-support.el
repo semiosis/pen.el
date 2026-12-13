@@ -972,6 +972,15 @@ This also exports PEN_PROMPTS_DIR, so lm-complete knows where to find the .promp
                     (eval 'pen-sh-update))
                (>= (prefix-numeric-value current-prefix-arg) 16)))
           (setq shell-cmd (concat "export UPDATE=y; " shell-cmd)))
+      
+      (if (or (or
+               (pen-var-value-maybe 'pen-sh-update-net)
+               (>= (prefix-numeric-value current-global-prefix-arg) 32))
+              (or
+               (and (variable-p 'pen-sh-update-net)
+                    (eval 'pen-sh-update-net))
+               (>= (prefix-numeric-value current-prefix-arg) 32)))
+          (setq shell-cmd (concat "export UPDATE_NET=y; " shell-cmd)))
 
       ;; If shell is /bin/sh, then pipefail will break j:pen-sn
       (setq shell-cmd (concat ". $HOME/.shellrc; test \"/bin/sh\" = \"$0\" || set -o pipefail; " shell-cmd))

@@ -802,7 +802,12 @@ Any extra args go to that function"
         ;; for cacheit
         (pen-sh-update t)
         ;; for memoize
-        (do-pen-update t))
+        (do-pen-update t)
+        (pen-sh-update-net
+         (if (string-equal "-i" (car args))
+             (progn
+               (setq args (cdr args))
+               t))))
     (pen-eshell-escolorize-err-lines
      (pen-snc (apply 'cmd (append (list "mixstdoutstderr" "-nooutlabel" "com" "env" (format "%s=%s" "INSIDE_EMACS" eshell-inside-emacs)) args))))))
 
