@@ -3961,3 +3961,6 @@ snippet oargs
 	sn="\$(basename -- "\$0")"
 	oargs=("\$@")
 	"\$sn" "\${oargs[@]}"
+snippet gop
+	# Expand getopts arguments
+	eval "set -- \$(gop "dEl1nas:b:" "\$@")"

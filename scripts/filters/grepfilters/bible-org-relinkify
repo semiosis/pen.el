@@ -1,0 +1,14 @@
+#!/bin/bash
+export TTY
+
+# TODO First, unlinkify
+# Secondly,relinkify
+
+# scrape-bible-references -v   # verses only
+
+biblegateway-unlinkify | 
+    bibleorg-unlinkify |
+    grepfilter "wrlp bibleorgify-bible-ref" "scrape-bible-references"
+
+# biblegateway-unlinkify | 
+#     grepfilter "wrlp bibleorgify-bible-ref" "scrape-bible-references -v"

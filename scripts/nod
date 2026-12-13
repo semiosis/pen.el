@@ -5,6 +5,9 @@ export TTY
 
 sn="$(basename -- "$0")"
 
+# Expand getopts arguments
+eval "set -- $(gop "l1nam:" "$@")"
+
 case "$sn" in
     nodl) {
         export WITH_LINKS=y
@@ -18,6 +21,24 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     "") { shift; }; ;;
     -l) {
         export WITH_LINKS=y
+        shift
+    }
+    ;;
+
+    -1) {
+        export ONELINED=y
+        shift
+    }
+    ;;
+
+    -n) {
+        export NUMBERED=y
+        shift
+    }
+    ;;
+
+    -a) {
+        export ANNOTATED=y
         shift
     }
     ;;

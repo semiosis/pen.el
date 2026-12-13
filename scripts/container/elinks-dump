@@ -4,6 +4,7 @@ export TTY
 # ( hs "$(basename -- "$0")" "$@" "#" "<==" "$(ps -o comm= $PPID)" 0</dev/null ) &>/dev/null
 
 unicode=y
+fargs=()
 while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     "") { shift; }; ;;
     -8|-utf) {
@@ -70,6 +71,21 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
 
     -orefs|-l) {
         ONLY_REFS=y
+        shift
+    }
+    ;;
+
+    # Enable caching
+    -ci) {
+        fargs+=("$1")
+        shift
+    }
+    ;;
+
+    # A filter function for the html (has caching)
+    -P|-pp) {
+        fargs+=("$1" "$2")
+        shift
         shift
     }
     ;;
@@ -141,11 +157,11 @@ fi
 export COLUMNS
 
 # TODO Fix inye
-# outtf="$(pen-ci -nd -f -m "$EXTRA_METADATA$USETOR" elinks -dump-width "$COLUMNS" $(inye "$elinks_use_numbering" --no-numbering) --dump "$@" | output_filter | pen-tf -X "$EXTRA_METADATA" txt)" 
+# outtf="$(pen-ci -nd -f -m "$EXTRA_METADATA$USETOR" elinks "${fargs[@]}" -dump-width "$COLUMNS" $(inye "$elinks_use_numbering" --no-numbering) --dump "$@" | output_filter | pen-tf -X "$EXTRA_METADATA" txt)" 
 if test "$elinks_use_numbering" = "y"; then
-    outtf="$(pen-ci -nd -f -m "$EXTRA_METADATA$USETOR" elinks -dump-width "$COLUMNS" --dump "$@" | output_filter | pen-tf -X "$EXTRA_METADATA" txt)" 
+    outtf="$(pen-ci -nd -f -m "$EXTRA_METADATA$USETOR" elinks "${fargs[@]}" -dump-width "$COLUMNS" --dump "$@" | output_filter | pen-tf -X "$EXTRA_METADATA" txt)" 
 else
-    outtf="$(pen-ci -nd -f -m "$EXTRA_METADATA$USETOR" elinks -dump-width "$COLUMNS" --no-numbering --dump "$@" | output_filter | pen-tf -X "$EXTRA_METADATA" txt)" 
+    outtf="$(pen-ci -nd -f -m "$EXTRA_METADATA$USETOR" elinks "${fargs[@]}" -dump-width "$COLUMNS" --no-numbering --dump "$@" | output_filter | pen-tf -X "$EXTRA_METADATA" txt)" 
 fi
 
 if ! test -s "$outtf"; then

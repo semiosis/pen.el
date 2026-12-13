@@ -5,11 +5,23 @@
 ;; See j:tabulated-list-init-header for an example
 ;; j:ses-create-header-string
 
+(defun set-auto-hscroll-mode-normal ()
+  (setq auto-hscroll-mode t))
+
+(add-hook 'ses-mode-hook 'set-auto-hscroll-mode-normal)
+
+;; TODO Try to fix bugs in ses
+
+;; TODO Try to fix the bugs in the headerline
 (defun ses-create-header-string ()
   "Set up `ses--header-string' as the buffer's header line.
 Based on the current set of columns and `window-hscroll' position."
 
   (let ((width (header-line-indent--line-number-width)))
+    ;; (if (not (equal width 0))
+    ;;     (progn
+    ;;       ;; (tv width)
+    ;;       (setq width (+ 1 width))))
     (setq header-line-indent-width width)
     (setq header-line-indent (make-string width ?\s)))
 

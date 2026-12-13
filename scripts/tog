@@ -1,0 +1,77 @@
+#!/bin/bash
+export TTY
+
+. $SCRIPTS/lib/hs
+
+# e:use
+
+sn="$(basename -- "$0")"
+
+# Expand getopts arguments
+eval "set -- $(gop "dEl1nas:b:" "$@")"
+
+case "$sn" in
+    nodl) {
+        export WITH_LINKS=y
+    }
+    ;;
+
+    *)
+esac
+
+while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
+    "") { shift; }; ;;
+    -l) {
+        export WITH_LINKS=y
+        shift
+    }
+    ;;
+
+    -1) {
+        export ONELINED=y
+        shift
+    }
+    ;;
+
+    -n) {
+        export NUMBERED=y
+        shift
+    }
+    ;;
+
+    -s) {
+        export SOCKET="$2"
+        shift
+        shift
+    }
+    ;;
+
+    -b) {
+        export BROWSER="$2"
+        shift
+        shift
+    }
+    ;;
+
+    -E) {
+        export NOEMACS=y
+        shift
+    }
+    ;;
+
+    -d) {
+        export DECORATED=y
+        shift
+    }
+    ;;
+
+    -a) {
+        export ANNOTATED=y
+        shift
+    }
+    ;;
+
+    *) break;
+esac; done
+
+"$@"

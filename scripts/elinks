@@ -53,8 +53,35 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     }
     ;;
 
+    # Enable caching
+    -ci) {
+        : "${preprocessor:="cat"}"
+        shift
+    }
+    ;;
+
+    # A filter function for the html (has caching)
+    -P|-pp) {
+        preprocessor="$2"
+        shift
+        shift
+    }
+    ;;
+
     *) break;
 esac; done
+
+if test -n "$preprocessor"; then
+    test "$#" -gt 0 && last_arg="${@: -1}"
+
+    if test -f "$last_arg"; then
+        exec < <(cat "$last_arg" | eval "$preprocessor")
+        test "$#" -gt 0 && set -- "${@:1:$(($#-1))}" # shift last arg
+    elif printf -- "%s\n" "$last_arg" | grep -q -P '^http'; then
+        exec < <(ocif curl "$last_arg" | eval "$preprocessor")
+        test "$#" -gt 0 && set -- "${@:1:$(($#-1))}" # shift last arg
+    fi
+fi
 
 if test "$#" -gt 0; then
     last_arg="${@: -1}"
@@ -93,4 +120,23 @@ fi
 # even with  the eval it's not working.
 cmd="$precmd $bin -eval 'set terminal.screen-2color.colors = 0' -eval 'set connection.ssl.cert_verify = 0' $CMD"
 # lit "$cmd" | tv
-eval "$cmd"
+# eval "$cmd"
+
+stdin_exists() {
+    {
+    ! [ -t 0 ] && \
+    ! test "$NO_STDIN" = y ` # for notty. e.g. notty xt vim ` && \
+    ! test "$(readlink /proc/$$/fd/0)" = /dev/null  && \
+    ! test "$(readlink /proc/$$/fd/0)" = "$(readlink /proc/$$/fd/1)"
+    # stdin may be redirected to the tty, but  will continue to say false (due to a bash bug)
+    # So test to make sure 0 does not point to 1
+    } &>/dev/null
+}
+
+if stdin_exists; then
+    input_fp="$(cat | tf html)"
+    eval "$cmd $input_fp"
+else
+    eval "$cmd"
+fi
+# zrepl -E "$cmd $input_fp"

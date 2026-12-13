@@ -1016,6 +1016,12 @@ Any extra args go to that function"
   (apply 'dired (or args '("."))))
 (defalias 'eshell/d 'eshell/dired)
 
+(defalias 'eshell/nasb 'nasb-bible)
+(defalias 'eshell/esv 'esv-bible)
+(defalias 'eshell/kjv 'kjv-bible)
+(defalias 'eshell/bsb 'bsb-bible)
+(defalias 'eshell/rlt 'rlt-bible)
+
 ;; (define-key eshell-mode-map (kbd "M-h") 'pen-sph)
 ;; (define-key eshell-mode-map (kbd "M-h") 'eshell-sph)
 

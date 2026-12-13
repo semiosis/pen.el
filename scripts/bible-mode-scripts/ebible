@@ -128,7 +128,7 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     }
     ;;
 
-    -st) {
+    -l|-st) {
         export WITH_LINKS=y
         shift
     }
@@ -304,10 +304,14 @@ IFS= read -r -d '' pipeline <<'HEREDOC'
             cat
         } | {
             if test "$VERSE_NUMBERS" = "y"; then
-                if test "$DECORATED" = "y"; then
-                    sed -e 's/^\(.* \)\([0-9]\+\)\(:1\): */[[bible:\1\2\3 ('$module')][^{\2:ONE:}]] /' -e 's/^\(.* \)\([0-9]\+:\)\([0-9]\+\): */[[bible:\1\2\3 ('$module')][^{\3}]] /' | sed 's/ONE:/1/' | pen-s remove-trailing-whitespace | sed '/^$/d'
+                if test "$WITH_LINKS" = "y"; then
+                    if test "$DECORATED" = "y"; then
+                        sed -e 's/^\(.* \)\([0-9]\+\)\(:1\): */[[bible:\1\2\3 ('$module')][^{\2:ONE:}]] /' -e 's/^\(.* \)\([0-9]\+:\)\([0-9]\+\): */[[bible:\1\2\3 ('$module')][^{\3}]] /' | sed 's/ONE:/1/' | pen-s remove-trailing-whitespace | sed '/^$/d'
+                    else
+                        sed -e 's/^\(.* \)\([0-9]\+\)\(:1\): */[[bible:\1\2\3 ('$module')][\2:ONE:]] /' -e 's/^\(.* \)\([0-9]\+:\)\([0-9]\+\): */[[bible:\1\2\3 ('$module')][\3]] /' | sed 's/ONE:/1/' | pen-s remove-trailing-whitespace | sed '/^$/d'
+                    fi
                 else
-                    sed -e 's/^\(.* \)\([0-9]\+\)\(:1\): */[[bible:\1\2\3 ('$module')][\2:ONE:]] /' -e 's/^\(.* \)\([0-9]\+:\)\([0-9]\+\): */[[bible:\1\2\3 ('$module')][\3]] /' | sed 's/ONE:/1/' | pen-s remove-trailing-whitespace | sed '/^$/d'
+                    sed -e 's/^\(.* \)\([0-9]\+\)\(:1\): */\2:ONE: /' -e 's/^\(.* \)\([0-9]\+:\)\([0-9]\+\): */\3 /' | sed 's/ONE:/1/' | pen-s remove-trailing-whitespace | sed '/^$/d'
                 fi
             else
                 # Remove the verse references from the start of each line
@@ -371,7 +375,8 @@ else
     # output="$(upd ocif -nd spin -m "verse pipeline" upd bash -c "$assignments $pipeline")"
     output="$(upd ocif -nd upd bash -c "$assignments $pipeline")"
     if test "$WITH_LINKS" = "y"; then
-        output="$(printf -- "%s" "$output" | biblegateway-relinkify)"
+        # output="$(printf -- "%s" "$output" | grepfilter biblegateway-relinkify "scrape '\\*.*\\* - '")"
+        output="$(printf -- "%s" "$output" | grepfilter bible-org-relinkify "scrape '^.* - '")"
     fi
     slug="$(printf -- "%s" "$CMD " | pen-c ascify | slugify; printf -- "%s\n" "$output" | head -n 1 | slugify)"
     printf -- "%s\n" "$output" | org_templatify_maybe | {

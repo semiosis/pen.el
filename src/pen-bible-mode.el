@@ -615,12 +615,15 @@
   (goto-char (point-min)))
 
 (defmacro defun-bible-open-version (module-name module-sym)
-  `(defun ,module-sym ()
+  `(defun ,module-sym (&rest ref)
      (interactive)
      (if (selected-p)
          (call-interactively-with-prefix-and-parameters 'bible-search-phrase (prefix-numeric-value current-prefix-arg) (pen-selection))
        ;; (bible-search-phrase (pen-selection))
-       (bible-open-version ,module-name))))
+       (setq ref (s-join " " (mapcar 'str ref)))
+       (if (sor ref)
+           (bible-mode-lookup ref ,module-name)
+         (bible-open-version ,module-name)))))
 
 
 ;; TODO Loop over:
