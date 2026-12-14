@@ -1,6 +1,6 @@
 #+TITLE: Thoughts on Faith and Judgement
 #+AUTHOR: Shane Mulligan
-#+DATE: <2026-12-14 Mon 17:07>
+#+DATE: <2026-12-14 Mon 17:57>
 
 #+KEYWORDS: faith christianity
 
@@ -352,7 +352,31 @@ Jesus Christ has said that whoever is believing in Him, though they die, yet the
   *[[https://www.biblegateway.com/passage/?search=John%203%3A3-10&version=ESV][John 3:3-10]]* - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. Nicodemus said to him, How can a man be born when he is old? Can he enter a second time into his mother's womb and be born? Jesus answered, Truly, truly, I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of the Spirit is spirit. Do not marvel that I said to you, You must be born again. The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is born of the Spirit. Nicodemus said to him, How can these things be? Jesus answered him, Are you the teacher of Israel and yet you do not understand these things? (ESV)
 #+END_QUOTE
 
-When a person is born-again, though they have died (*[[https://www.biblegateway.com/passage/?search=Colossians%203%3A1-10&version=ESV][Colossians 3:1-10]]*) they still do not taste/see death. They are reborn spiritually:
+What does Jesus mean here by "tasting/seeing death" (*[[https://www.biblegateway.com/passage/?search=John%208%3A51-52&version=ESV][John 8:51-52]]*)? A believer *can* die (*[[https://www.biblegateway.com/passage/?search=John%2011%3A25-27&version=ESV][John 11:25-27]]*), evidently, but they are reborn spiritually through the death and resurrection of Jesus Christ. Sin empowered by the law kills a believer in Jesus but because they believe in Him then they don't stay dead. Jesus Christ tasted death for all:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Hebrews%202%3A9&version=ESV][Hebrews 2:9]]* - But we see him who for a little while was made lower than the angels, namely Jesus, crowned with glory and honor because of the suffering of death, so that by the grace of God he might taste [[strongs:G1089][(G1089 geusētai)]] death [[strongs:G2288][(G2288 thanatou)]] for everyone. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Luke%209%3A27&version=ESV][Luke 9:27]]* - But I tell you truly, there are some standing here who will not taste [[strongs:G1089][(G1089 geusētai)]] death [[strongs:G2288][(G2288 thanatou)]] until they see the kingdom of God. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[bible:John 8:52][John 8:52]]* - [[bible:John 8:52 (ESV)][^{52}]] The Jews said to him, /“Now we know that you have a demon! Abraham died, as did the prophets, yet you say, ‘If anyone keeps my word, he will never taste [[strongs:G1089][(G1089 geusētai)]] death [[strongs:G2288][(G2288 thanatou)].’ (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A55-56&version=ESV][I Corinthians 15:55-56]]* - O death, where is your victory? O death, where is your sting? The sting of death is sin, and the power of sin is the law. (ESV)
+#+END_QUOTE
+
+A person is saved through faith in Jesus Christ and this means that they have become lovingly, trutingly obedient to Him:
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Romans%206%3A6-11%2C17-18%2C20-22&version=ESV][Romans 6:6-11,17-18,20-22]]* - We know that our old self was crucified with him in order that the body of sin might be brought to nothing, so that we would no longer be enslaved to sin. For one who has died has been set free from sin. Now if we have died with Christ, we believe that we will also live with him. We know that Christ being raised from the dead will never die again; death no longer has dominion over him. For the death he died he died to sin, once for all, but the life he lives he lives to God. So you also must consider yourselves dead to sin and alive to God in Christ Jesus. But thanks be to God, that you who were once slaves of sin have become obedient from the heart to the standard of teaching to which you were committed, and, having been set free from sin, have become slaves of righteousness. When you were slaves of sin, you were free in regard to righteousness. But what fruit were you getting at that time from the things of which you are now ashamed? The end of those things is death. But now that you have been set free from sin and have become slaves of God, the fruit you get leads to sanctification and its end, eternal life. (ESV)
+#+END_QUOTE
+
+When a person is born-again, their old self has died (*[[https://www.biblegateway.com/passage/?search=Colossians%203%3A1-10&version=ESV][Colossians 3:1-10]]*), their flesh is dead (*[[https://www.biblegateway.com/passage/?search=Romans%208%3A10&version=ESV][Romans 8:10]]*) and they have a new spirit. So spiritually their old self to which the flesh belongs has died, and they are the new spirit which for the time being is still in the old flesh. When Jesus talks about how some will "not taste death" *until* the have seen the Kingdom of God (*[[https://www.biblegateway.com/passage/?search=Luke%209%3A27&version=ESV][Luke 9:27]]*), I think that considering someone needs to be born-again in order to see the Kingdom of God, Jesus could have been saying that some standing there would be born-again, have their old self die) and see the Kingdom of God at the moment of being born-again:
 
 + [[https://biblehub.com/interlinear/john/8-51.htm][John 8:51]] (Interlinear) :: 
     | Strongs Code | Transliteration | Greek     | Translation  | Grammar   |
