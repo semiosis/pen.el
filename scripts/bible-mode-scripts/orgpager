@@ -1,0 +1,30 @@
+#!/bin/bash
+export TTY
+shopt -s nullglob # use for 'for' loops but not for 'ls', 'grep'
+
+. $SCRIPTS/lib/hs
+
+stdin_exists() {
+    {
+    ! [ -t 0 ] && \
+    ! test "$NO_STDIN" = y ` # for notty. e.g. notty xt vim ` && \
+    ! test "$(readlink /proc/$$/fd/0)" = /dev/null  && \
+    ! test "$(readlink /proc/$$/fd/0)" = "$(readlink /proc/$$/fd/1)"
+    # stdin may be redirected to the tty, but  will continue to say false (due to a bash bug)
+    # So test to make sure 0 does not point to 1
+    } &>/dev/null
+}
+
+if stdin_exists; then
+    input_fp="$(cif tf org)"
+else
+    arg_s="$@"
+    if test -f "$arg_s"; then
+        input_fp="$arg_s"
+    else
+        input_fp="$(ocif "$@" | cif tf org)"
+    fi
+fi
+
+exec <&1
+nvc emacs --color=never -nw -Q --eval "(progn (setq-default mode-line-format nil) (find-file \"$input_fp\") (mapcar 'call-interactively '(org-mode visual-line-mode menu-bar-mode)))"

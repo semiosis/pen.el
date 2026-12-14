@@ -2527,13 +2527,14 @@ Concatenate FILE(s), or standard input, to standard output.")
 (defun eshell/Bible ()
   (interactive)
   (call-interactively 'bible-open))
+(defalias 'eshell/bible 'eshell/Bible)
 
 ;; So I can simply run "man" in eshell, without arguments
 (defun eshell/man-around-advice (proc &rest args)
   (let ((res (apply proc (or args
                              (let ((sel (fz (mapcar (lambda (s) (s-split " - " s)) (str2lines (snc "/usr/bin/man -k . | sed 's/ \\+/ /g'")))
-                                             nil nil "man page: "))
-                                    )
+                                            nil nil "man page: "))
+                                   )
                                (if (sor sel)
                                    (let ((name (car (s-split " (" sel)))
                                          (num (s-substring "(\\([^)]+\\))" sel)))
