@@ -64685,7 +64685,6 @@ Believing Father God Jehovah, loving Him, obeying His commandments, loving and o
 #+END_QUOTE
 
 It's interesting the way this verse has been interpreted and some words removed.
-I want to do a more in-depth study on ages and generations.
 
 #+BEGIN_QUOTE
   *[[https://biblehub.com/interlinear/john/11-25.htm][John 11:25-26]]* - Said to her - Jesus I am the resurrection and the life the [one] believing in Me even if he should die he will live and everyone - living and believing in Me never not shall die _to the age_ Believe you this (Interlinear)
@@ -64736,6 +64735,51 @@ I want to do a more in-depth study on ages and generations.
     | [[strongs:G165][^{G165}]]         | aiōna           | αἰῶνα .   | age         | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]     |
     | [[strongs:G4100][^{G4100}]]        | pisteueis       | πιστεύεις | Believe you | [[https://biblehub.com/grammar/v-pia-2s.htm][V-PIA-2S]]  |
     | [[strongs:G3778][^{G3778}]]        | touto           | τοῦτο ?   | this        | [[https://biblehub.com/grammar/dpro-ans.htm][DPro-ANS]]  |
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%2011%3A25-26&version=ESV][John 11:25-26]]* - 25 Jesus said to her, `I am the rising again, and the life; he who is believing in me, even if he may die, shall live; 26 and every one who is living and believing in me shall not die--to the age; (YLT)
+#+END_QUOTE
+
+I want to do a more in-depth study on ages and generations.
+
+#+BEGIN_QUOTE
+  + [[https://biblehub.com/interlinear/colossians/1-26.htm][Colossians 1:26]] (Interlinear) ::
+      | Strongs Code | Transliteration | Greek          | Translation            | Grammar     |
+      |--------------+-----------------+----------------+------------------------+-------------|
+      | [[strongs:G3588][G3588]]        | to              | τὸ             | the                    | [[https://biblehub.com/grammar/art-ans.htm][Art-ANS]]     |
+      | [[strongs:G3466][G3466]]        | mystērion       | μυστήριον      | mystery                | [[https://biblehub.com/grammar/n-ans.htm][N-ANS]]       |
+      | [[strongs:G3588][G3588]]        | to              | τὸ             | -                      | [[https://biblehub.com/grammar/art-ans.htm][Art-ANS]]     |
+      | [[strongs:G613][G613]]         | apokekrymmenon  | ἀποκεκρυμμένον | having been hidden     | [[https://biblehub.com/grammar/v-rpm%2Fp-ans.htm][V-RPM/P-ANS]] |
+      | [[strongs:G575][G575]]         | apo             | ἀπὸ            | from                   | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+      | [[strongs:G3588][G3588]]        | tōn             | τῶν            | the                    | [[https://biblehub.com/grammar/art-gmp.htm][Art-GMP]]     |
+      | [[strongs:G165][G165]]         | *aiōnōn*          | αἰώνων         | ages                   | [[https://biblehub.com/grammar/n-gmp.htm][N-GMP]]       |
+      | [[strongs:G2532][G2532]]        | kai             | καὶ            | and                    | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+      | [[strongs:G575][G575]]         | apo             | ἀπὸ            | from                   | [[https://biblehub.com/grammar/prep.htm][Prep]]        |
+      | [[strongs:G3588][G3588]]        | tōn             | τῶν            | the                    | [[https://biblehub.com/grammar/art-gfp.htm][Art-GFP]]     |
+      | [[strongs:G1074][G1074]]        | *geneōn*          | γενεῶν ,       | generations            | [[https://biblehub.com/grammar/n-gfp.htm][N-GFP]]       |
+      | [[strongs:G3568][G3568]]        | nyn             | νῦν            | now                    | [[https://biblehub.com/grammar/adv.htm][Adv]]         |
+      | [[strongs:G1161][G1161]]        | de              | δὲ             | moreover               | [[https://biblehub.com/grammar/conj.htm][Conj]]        |
+      | [[strongs:G5319][G5319]]        | ephanerōthē     | ἐφανερώθη      | has been made manifest | [[https://biblehub.com/grammar/v-aip-3s.htm][V-AIP-3S]]    |
+      | [[strongs:G3588][G3588]]        | tois            | τοῖς           | to the                 | [[https://biblehub.com/grammar/art-dmp.htm][Art-DMP]]     |
+      | [[strongs:G40][G40]]          | hagiois         | ἁγίοις         | saints                 | [[https://biblehub.com/grammar/adj-dmp.htm][Adj-DMP]]     |
+      | [[strongs:G846][G846]]         | autou           | αὐτοῦ ;        | of him                 | [[https://biblehub.com/grammar/ppro-gm3s.htm][PPro-GM3S]]   |
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Genesis%207%3A1&version=ESV][Genesis 7:1]]* - Then the LORD said to Noah, Go into the ark, you and all your household, for I have seen that you are righteous before me in this generation. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Acts%2014%3A15-17&version=ESV][Acts 14:15-17]]* - Men, why are you doing these things? We also are men, of like nature with you, and we bring you good news, that you should turn from these vain things to a living God, who made the heaven and the earth and the sea and all that is in them. *In past generations he allowed all the nations to walk in their own ways.* Yet he did not leave himself without witness, for he did good by giving you rains from heaven and fruitful seasons, satisfying your hearts with food and gladness. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Philippians%202%3A15-16&version=ESV][Philippians 2:15-16]]* - that you may be blameless and innocent, _children of God without blemish_ in the midst of a crooked and twisted generation, among whom you shine as lights in the world, holding fast to the word of life, so that in the day of Christ I may be proud that I did not run in vain or labor in vain. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Mark%209%3A19&version=ESV][Mark 9:19]]* - And he answered them, O faithless generation, how long am I to be with you? How long am I to bear with you? Bring him to me. (ESV)
+#+END_QUOTE
 
 *** The Way, the Truth and the Life
 #+BEGIN_QUOTE
