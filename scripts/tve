@@ -1,17 +1,1 @@
-#!/bin/bash
-export TTY
-
-# . $SCRIPTS/lib/hs
-
-# tv error
-
-slug="$(printf -- "%s\n" "$@" | tr '\n' ' ' | sed 's/ $//' | slugify | cut -c -20)"
-
-"$@" 2>"/tmp/${slug}.txt"
-ret="$?"
-
-if test -s "/tmp/${slug}.txt"; then
-    unbuffer sps vs "/tmp/${slug}.txt"
-fi
-
-exit "$ret"
+tverr

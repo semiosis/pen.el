@@ -31,7 +31,11 @@ fi
 
 maybe_spin() {
     if test "$DO_SPIN" = "y"; then
-        spin -m "tub" "$@"
+        # The spinner breaks tub because tub tries to run in the popup and
+        # doesn't have many cols and rows.  tub x -shE "tmux-current-session | tv"
+        # spin -m "tub" "$@"
+        notify-send "spinner not implemented for tub"
+        "$@"
     else
         "$@"
     fi

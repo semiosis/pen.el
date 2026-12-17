@@ -8,6 +8,9 @@ fp="$1"
 test -f "$fp" || exit 1
 rp="$(realpath "$fp")"
 
+dn="$(dirname "$rp")"
+fn=$(basename -- "$fp")
+
 sn="$(basename -- "$0")"
 
 : "${VANILLA:="y"}"
@@ -51,7 +54,9 @@ echo "Running $sn through emacs" 1>&2
 # That way, I can use modifications I have made to org-mode
 
 if test "$VANILLA" = "y"; then
-    tub x -shE "emacs -nw -Q $(aqf-nice "$fp")" -e UU -m : -s "(progn (require 'ox-latex)(add-to-list 'org-latex-compilers \"pdflatex-bookify\")(add-to-list 'org-latex-compilers \"pdflatex-cvify\")(setq org-export-with-broken-links t))" -c m -m x -s "$f" -c m -sl 2 -m x -s kill-emacs -c m -i &>/dev/null
+    # sps -w zrepl
+    # echo "$VANILLA" | tv &>/dev/null
+    tub indir "$dn" x -shE "emacs -nw -Q $(aqf-nice "$fn")" -e UU -m : -s "(progn (require 'ox-latex)(add-to-list 'org-latex-compilers \"pdflatex-bookify\")(add-to-list 'org-latex-compilers \"pdflatex-cvify\")(setq org-export-with-broken-links t))" -c m -m x -s "$f" -c m -sl 2 -m x -s kill-emacs -c m -i &>/dev/null
 else
     # TODO Make something to get the first available server
     # Query all the servers and choose the one which responds first.
