@@ -21,13 +21,13 @@
 (defsetface bible-verse-ref
             '((t
                :foreground "#5555ff"))
-            "Bible verse ref"
+            "Bible verse iref"
             :group 'bible-mode)
 
 (defsetface bible-verse-ref-notes
             '((t
                :foreground "green"))
-            "Bible verse ref with notes"
+            "Bible verse iref with notes"
             :group 'bible-mode)
 
 (defsetface bible-codes
@@ -203,13 +203,24 @@
   (car (-sort (-on '< 'length) (-filter (lambda (e) (not (string-match-p " " e)))
                                         (car (-filter (lambda (e) (member name e)) bible-book-map-names))))))
 
+(comment
+ (bible-book-name-from-number 25))
 (defun bible-book-name-from-number (number &optional base1-else-base0)
   (if base1-else-base0
-      (car (nth (- number 1) bible-book-map-names))
-    (car (nth number bible-book-map-names))))
+      (setq number (- number 1)))
 
+  (car (nth number bible-book-map-names)))
+
+;; (bible-book-keyname "Eze")
 (defun bible-book-keyname (name)
   (car (car (-filter (lambda (e) (member name e)) bible-book-map-names))))
+
+(comment
+ (bible-book-number "Eze"))
+(defun bible-book-number (name &optional base1-else-base0)
+  (+ (if base1-else-base0 1 0)
+     (-elem-index (bible-book-keyname name)
+                  (mapcar 'car bible-book-map-names))))
 
 (defun bible-book-all-name-variants ()
   (-flatten bible-book-map-names))
@@ -330,11 +341,11 @@
 
 ;; This will turn out to be a great way of learning greek
 
-(defun bible-open (&optional global-chapter verse module ref buffer)
+(defun bible-open (&optional global-chapter verse module iref buffer)
   "Creates and opens a `bible-mode' buffer"
   (interactive)
   (let*
-      ((buffername_ref (or ref "Genesis"))
+      ((buffername_ref (or iref "Genesis"))
        (slug (slugify buffername_ref))
        (buf (or buffer
                 (get-buffer-create "*bible*"))))
@@ -352,9 +363,9 @@
 
     ;; (redraw-frame)
 
-    (if (and ref
-             (sor ref))
-        (bible-mode-lookup (bible-canonicalise-ref ref) module buf)
+    (if (and iref
+             (sor iref))
+        (bible-mode-lookup (bible-canonicalise-ref iref) module buf)
       (progn
         (bible-mode--set-global-chapter (or global-chapter 1) verse)
         (set-window-buffer (get-buffer-window (current-buffer)) buf)))
@@ -515,7 +526,7 @@
             (let* ((shortbook (bible-book-tinyname bookref)))
               (while (re-search-forward (concat "^" bookref " ") nil t)
                 (replace-match (concat shortbook " ")))))))
-  
+
   (save-excursion
     (beginning-of-buffer)
     (while (re-search-forward ":[0-9]+: " nil t)
@@ -524,8 +535,8 @@
               (progn
                 (beginning-of-line)
                 (point)))
-             (ref (s-replace-regexp ": " "" (buffer-substring start (+ 1 end))))
-             (fp (bible-mode-get-notes-fp-for-verse (bible-book-keyname ref))))
+             (iref (s-replace-regexp ": " "" (buffer-substring start (+ 1 end))))
+             (fp (bible-mode-get-notes-fp-for-verse (bible-book-keyname iref))))
         (if (f-exists-p fp)
             (put-text-property start end 'font-lock-face
                                'bible-verse-ref-notes
@@ -615,14 +626,14 @@
   (goto-char (point-min)))
 
 (defmacro defun-bible-open-version (module-name module-sym)
-  `(defun ,module-sym (&rest ref)
+  `(defun ,module-sym (&rest iref)
      (interactive)
      (if (selected-p)
          (call-interactively-with-prefix-and-parameters 'bible-search-phrase (prefix-numeric-value current-prefix-arg) (pen-selection))
        ;; (bible-search-phrase (pen-selection))
-       (setq ref (s-join " " (mapcar 'str ref)))
-       (if (sor ref)
-           (bible-mode-lookup ref ,module-name)
+       (setq iref (s-join " " (mapcar 'str iref)))
+       (if (sor iref)
+           (bible-mode-lookup iref ,module-name)
          (bible-open-version ,module-name)))))
 
 
@@ -662,28 +673,28 @@
 
 (defalias 'member-caseinsensitive 'member-similar)
 
-(defun sh-canonicalise-bible-ref (ref)
-  (pen-snc "canonicalise-bible-book-title" ref))
+(defun sh-canonicalise-bible-ref (iref)
+  (pen-snc "canonicalise-bible-book-title" iref))
 
-(defun bible-canonicalise-book-title (ref &optional nilfailure)
-  (setq ref (s-replace-regexp "\\(\\. \\?\\|\\.\\)" " " ref))
-  (setq ref (esed "\\.$" "" ref))
+(defun bible-canonicalise-book-title (iref &optional nilfailure)
+  (setq iref (s-replace-regexp "\\(\\. \\?\\|\\.\\)" " " iref))
+  (setq iref (esed "\\.$" "" iref))
   (cl-loop for tp in bible-book-map-names
-           until ;; (member ref (cdr tp))
-           (member-similar ref tp)
-           ;; (member ref tp)
+           until ;; (member iref (cdr tp))
+           (member-similar iref tp)
+           ;; (member iref tp)
            finally return
-           (if ;; (member ref (cdr tp))
-               (member-similar ref tp)
-               ;; (member ref tp)
+           (if ;; (member iref (cdr tp))
+               (member-similar iref tp)
+               ;; (member iref tp)
                (car tp)
              (if nilfailure
                  nil
-               ref))))
+               iref))))
 
-(defun bible-canonicalise-ref (ref &optional nilfailure)
-  (let* ((booktitle (s-replace-regexp "[. ][0-9].*" "" ref))
-         (chapverse (pen-snc "sed -n 's/.*[. ]\\([0-9].*\\)/\\1/p'" ref))
+(defun bible-canonicalise-ref (iref &optional nilfailure)
+  (let* ((booktitle (s-replace-regexp "[. ][0-9].*" "" iref))
+         (chapverse (pen-snc "sed -n 's/.*[. ]\\([0-9].*\\)/\\1/p'" iref))
          (booktitle (bible-canonicalise-book-title booktitle nilfailure)))
     (if (test-n chapverse)
         (concat booktitle " " chapverse)
@@ -778,12 +789,12 @@
      (found (car found))
      (t (thing-at-point 'line t)))))
 
-(defun bible-rename-buffer (ref &optional buffer)
+(defun bible-rename-buffer (iref &optional buffer)
   "if create-if-buf-is-nil is true then when buf is nil, a buffer is created rather than renaming the current buffer"
   (let* ((buf (or
                buffer
                (current-buffer)))
-         (slug (slugify ref))
+         (slug (slugify iref))
          (current_name (buffer-name buf))
          (optimal_name (concat "*bible-" slug "*"))
          (next_name (generate-new-buffer-name
@@ -808,14 +819,14 @@
   (interactive)
   (if (>= (prefix-numeric-value current-prefix-arg) 4)
       (pen-he "bible-mode-lookup")
-    (let ((ref (fz
+    (let ((iref (fz
                 (bible-mode-lookup-list-history)
                 nil
                 nil
                 "Bible mode verse history: ")))
-      (if ref
-          ;; (lg-eww ref)
-          (bible-mode-lookup ref)))))
+      (if iref
+          ;; (lg-eww iref)
+          (bible-mode-lookup iref)))))
 
 (defun bible-mode-fz-history-edit ()
   (interactive)
@@ -836,14 +847,14 @@
   (interactive)
   (if (>= (prefix-numeric-value current-prefix-arg) 4)
       (pen-he "bible-search-phrase")
-    (let ((ref (fz
+    (let ((iref (fz
                 (bible-search-phrase-list-history)
                 nil
                 nil
                 "Bible search phrase history: ")))
-      (if ref
-          ;; (lg-eww ref)
-          (bible-search-phrase ref)))))
+      (if iref
+          ;; (lg-eww iref)
+          (bible-search-phrase iref)))))
 
 ;; (bible-mode-lookup "Ps.33.6")
 ;; (bible-mode-lookup "Ps 33:6")
@@ -1042,9 +1053,9 @@ creating a new `bible-mode' buffer positioned at the specified verse."
 
   (setq text (or text (thing-at-point 'line t)))
 
-  (let ((ref (bible-mode-get-link text)))
-    (setq ref (s-replace-regexp ":[^:]*" "" ref))
-    ref))
+  (let ((iref (bible-mode-get-link text)))
+    (setq iref (s-replace-regexp ":[^:]*" "" iref))
+    iref))
 
 (defalias 'bible-mode-get-ref 'bible-mode-get-link)
 (defalias 'bible-mode-get-verse 'bible-mode-get-link)
@@ -1323,9 +1334,9 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
              ;;  ;;        ;; (start (- (point) (length (string-trim-right verse-start-text))))
              ;;  ;;        (start (- (point) (length verse-start-text))))
              ;;  ;;   ;; (lo verse-start-text)
-             ;;  ;;   (let* ((ref (s-replace-regexp ":$" "" verse-match))
-             ;;  ;;          (fp (bible-mode-get-notes-fp-for-verse ref)))
-             ;;  ;;     ;; (lo ref)
+             ;;  ;;   (let* ((iref (s-replace-regexp ":$" "" verse-match))
+             ;;  ;;          (fp (bible-mode-get-notes-fp-for-verse iref)))
+             ;;  ;;     ;; (lo iref)
              ;;  ;;     (if (f-exists-p fp)
              ;;  ;;         (put-text-property start (+ start (length (string-trim-right verse-match))) 'font-lock-face '(:foreground "green"))
              ;;  ;;       (put-text-property start (+ start (length (string-trim-right verse-match))) 'font-lock-face '(:foreground "purple")))))
@@ -1526,38 +1537,38 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
    ((>= (prefix-numeric-value current-prefix-arg) 16) (let ((prefix-numeric-value nil)
                                                             (current-prefix-arg nil))
                                                         (let ((ver (sor version))
-                                                              (ref (sor (bible-mode-get-link))))
+                                                              (iref (sor (bible-mode-get-link))))
                                                           (if (and version
-                                                                   ref)
-                                                              (sps (concat "ebible -m " version " " ref " | cvs"))))))
+                                                                   iref)
+                                                              (sps (concat "ebible -m " version " " iref " | cvs"))))))
    ((>= (prefix-numeric-value current-prefix-arg) 4) (let ((prefix-numeric-value nil)
                                                            (current-prefix-arg nil))
                                                        (let ((ver (sor version))
-                                                             (ref (sor (bible-mode-get-link))))
+                                                             (iref (sor (bible-mode-get-link))))
                                                          (if (and version
-                                                                  ref)
-                                                             (pen-e-sps (lm (etv (snc (concat "ebible -m " version " " ref " | cat")))))))))
+                                                                  iref)
+                                                             (pen-e-sps (lm (etv (snc (concat "ebible -m " version " " iref " | cat")))))))))
    (t (let ((ver (sor version))
-            (ref (sor (bible-mode-get-link))))
+            (iref (sor (bible-mode-get-link))))
         (if (and version
-                 ref)
-            (pen-e-sps (lm (bible-mode-lookup ref version))))))))
+                 iref)
+            (pen-e-sps (lm (bible-mode-lookup iref version))))))))
 
 (defun bible-mode-open-notes-for-verse (text)
   (interactive (list (thing-at-point 'line t)))
   (setq text (or text (thing-at-point 'line t)))
-  (let* ((ref (bible-mode-get-link text))
-         (refslug (slugify (s-replace-regexp "," " " (s-replace-regexp "-" " to " (s-replace-regexp ":" " v" ref)))))
+  (let* ((iref (bible-mode-get-link text))
+         (refslug (slugify (s-replace-regexp "," " " (s-replace-regexp "-" " to " (s-replace-regexp ":" " v" iref)))))
          (dp (f-join penconfdir "documents" "bible-notes" "verse"))
          (fn (concat refslug ".org"))
          (fp (f-join dp fn)))
     (f-mkdir dp)
     (find-file fp)))
 
-(defun bible-mode-get-notes-fp-for-verse (&optional ref)
+(defun bible-mode-get-notes-fp-for-verse (&optional iref)
   (interactive (list (bible-mode-get-link (thing-at-point 'line t))))
-  (setq ref (or ref (bible-mode-get-link (thing-at-point 'line t))))
-  (let* ((refslug (slugify (s-replace-regexp "," " " (s-replace-regexp "-" " to " (s-replace-regexp ":" " v" ref)))))
+  (setq iref (or iref (bible-mode-get-link (thing-at-point 'line t))))
+  (let* ((refslug (slugify (s-replace-regexp "," " " (s-replace-regexp "-" " to " (s-replace-regexp ":" " v" iref)))))
          (dp (f-join penconfdir "documents" "bible-notes" "verse"))
          (fn (concat refslug ".org"))
          (fp (f-join dp fn)))
@@ -1567,8 +1578,8 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
 (defun bible-mode-search-for-verse (text)
   (interactive (list (thing-at-point 'line t)))
   (setq text (or text (thing-at-point 'line t)))
-  (let* ((ref (bible-mode-get-link text))
-         (refslug (slugify (s-replace-regexp "," " " (s-replace-regexp "-" " to " (s-replace-regexp ":" " v" ref)))))
+  (let* ((iref (bible-mode-get-link text))
+         (refslug (slugify (s-replace-regexp "," " " (s-replace-regexp "-" " to " (s-replace-regexp ":" " v" iref)))))
          (dp (f-join penconfdir "documents" "bible-notes" "verse"))
          (fn (concat refslug ".org"))
          (fp (f-join dp fn)))
@@ -1578,40 +1589,40 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
     (f-mkdir dp)
     (find-file fp)))
 
-(defun view-notes-fp-verse (&optional ref editor)
+(defun view-notes-fp-verse (&optional iref editor)
   (interactive (list (bible-mode-get-link (thing-at-point 'line t) t)))
-  (setq ref (or ref (bible-mode-get-link (thing-at-point 'line t) t)))
-  ;; (tpop (cmd "less" "-rS") (cat (bible-mode-get-notes-fp-for-verse ref)))
+  (setq iref (or iref (bible-mode-get-link (thing-at-point 'line t) t)))
+  ;; (tpop (cmd "less" "-rS") (cat (bible-mode-get-notes-fp-for-verse iref)))
 
   (if (>= (prefix-numeric-value current-prefix-arg) 4)
       (let ((current-prefix-arg nil))
-        (sps (cmd "note" ref)))
-    (let ((fp (bible-mode-get-notes-fp-for-verse ref)))
+        (sps (cmd "note" iref)))
+    (let ((fp (bible-mode-get-notes-fp-for-verse iref)))
       (if (sor editor)
-          (tpop (cmd editor (bible-mode-get-notes-fp-for-verse ref)))
-        (find-file-other-window (bible-mode-get-notes-fp-for-verse ref))))))
+          (tpop (cmd editor (bible-mode-get-notes-fp-for-verse iref)))
+        (find-file-other-window (bible-mode-get-notes-fp-for-verse iref))))))
 
-(defun view-notes-fp-verse-v (&optional ref editor)
+(defun view-notes-fp-verse-v (&optional iref editor)
   (interactive (list (bible-mode-get-link (thing-at-point 'line t))))
-  (setq ref (or ref (bible-mode-get-link (thing-at-point 'line t))))
-  (view-notes-fp-verse ref "v"))
+  (setq iref (or iref (bible-mode-get-link (thing-at-point 'line t))))
+  (view-notes-fp-verse iref "v"))
 
 ;; https://www.openbible.info/labs/cross-references/search?q=1+Samuel+7%3A3
 
 ;; https://www.openbible.info/labs/cross-references/search?q=Revelation+7%3A3
 
-(defun openbible-canonicalise-ref (ref)
-  (let ((ref (bible-canonicalise-ref ref)))
+(defun openbible-canonicalise-ref (iref)
+  (let ((iref (bible-canonicalise-ref iref)))
 
-    (setq ref (s-replace-regexp "^III" "3" ref))
-    (setq ref (s-replace-regexp "^II" "2" ref))
-    (setq ref (s-replace-regexp "^I" "1" ref))
-    (setq ref (s-replace-regexp "^Revelation of John" "Revelation" ref))
-    ref))
+    (setq iref (s-replace-regexp "^III" "3" iref))
+    (setq iref (s-replace-regexp "^II" "2" iref))
+    (setq iref (s-replace-regexp "^I" "1" iref))
+    (setq iref (s-replace-regexp "^Revelation of John" "Revelation" iref))
+    iref))
 
-(defun bible-mode-cross-references-ext (ref)
+(defun bible-mode-cross-references-ext (iref)
   (interactive (list (bible-mode-get-link (thing-at-point 'line t))))
-  (let ((link (concat "https://www.openbible.info/labs/cross-references/search?q=" (urlencode (openbible-canonicalise-ref ref)))))
+  (let ((link (concat "https://www.openbible.info/labs/cross-references/search?q=" (urlencode (openbible-canonicalise-ref iref)))))
     (message "%s" (concat "Visiting: " link))
     ;; (browse-url link)
     (let ((xrefs (list2str (scrape-bible-references (curl link t)))))
@@ -1619,40 +1630,40 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
           (let ((b (nbfo
                     (concat
                      "OpenBible cross references:\n\n"
-                     ref "\n"
+                     iref "\n"
                      xrefs))))
             (with-current-buffer b
               (org-verse-mode)
               (setq buffer-read-only t)
-              (rename-buffer (format "*%s crossreferences*" ref) t))
+              (rename-buffer (format "*%s crossreferences*" iref) t))
             b)
-        (message "No cross references for %s" ref)))))
+        (message "No cross references for %s" iref)))))
 
-(defun bible-mode-cross-references (ref)
+(defun bible-mode-cross-references (iref)
   (interactive (list
                 (let ((current-prefix-arg nil))
                   (sor (bible-verse-refs-at-point)
                        (bible-mode-get-link (thing-at-point 'line t))))))
 
-  ;; (setq ref (snc "canonicalise-bible-ref" ref))
+  ;; (setq iref (snc "canonicalise-bible-ref" iref))
   (if (>= (prefix-numeric-value current-prefix-arg) 4)
       (let ((current-prefix-arg nil))
-        (bible-mode-cross-references-ext ref))
-    ;; (etv (snc "in-pen bible-get-cross-references | wrlp cif bible-canonicalise-cross-reference" ref))
+        (bible-mode-cross-references-ext iref))
+    ;; (etv (snc "in-pen bible-get-cross-references | wrlp cif bible-canonicalise-cross-reference" iref))
     (let ((xrefs
-           ;; (snc "in-pen bible-get-cross-references | bible-canonicalise-cross-reference | bible-show-verses | cat" ref)
-           (snc "in-pen bible-get-cross-references | bible-canonicalise-cross-reference" ref)))
+           ;; (snc "in-pen bible-get-cross-references | bible-canonicalise-cross-reference | bible-show-verses | cat" iref)
+           (snc "in-pen bible-get-cross-references | bible-canonicalise-cross-reference" iref)))
       (if (sor xrefs)
           (let ((b (nbfo
                     (concat
-                     ref "\n"
+                     iref "\n"
                      xrefs))))
             (with-current-buffer b
               (org-verse-mode)
               (setq buffer-read-only t)
-              (rename-buffer (format "*%s crossreferences*" ref) t))
+              (rename-buffer (format "*%s crossreferences*" iref) t))
             b)
-        (message "No cross references for %s" ref)))))
+        (message "No cross references for %s" iref)))))
 
 (defun bible-term-greek-get (term_g_num)
   "Queries user for a Strong Greek Lexicon term."
@@ -1819,12 +1830,12 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
      :style "heavy"))
   sval)
 
-(defun bible-mode-tpop (ref)
+(defun bible-mode-tpop (iref)
   (interactive (list (or (bible-mode-copy-link)
                          (read-string-hist "Bible ref: "))))
 
-  (setq ref (pen-snc "canonicalise-bible-ref" ref))
-  
+  (setq iref (pen-snc "canonicalise-bible-ref" iref))
+
   (let* ((concordance_arg
           (cond
            ((>= (prefix-numeric-value current-prefix-arg) 64) "-cac")
@@ -1838,7 +1849,7 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
          (current-prefix-arg nil)
          (s (snc (cmd "bible-tpop-lookup"
                       concordance_arg
-                      "-m" bible-mode-book-module ref))))
+                      "-m" bible-mode-book-module iref))))
 
     (tpop-fit-vim-string s)
 
@@ -2091,7 +2102,7 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
     (let ((current-prefix-arg nil ))
       (call-interactively 'bible-mode-fz-history))))
 
-  
+
   (if (selected-p)
       (call-interactively-with-prefix-and-parameters 'bible-search-phrase
                                                      (prefix-numeric-value current-prefix-arg)
@@ -2127,9 +2138,9 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
               (fz results nil nil "Bible fuzzy phrase search results:"))))
 
     (if (sor sel)
-        (let ((ref
+        (let ((iref
                (s-replace-regexp ": $" "" (s-replace-regexp "\\(.*[0-9]: \\).*" "\\1" sel))))
-          (bible-mode-lookup-ref ref)))))
+          (bible-mode-lookup-ref iref)))))
 
 (define-key bible-mode-map (kbd "F") 'bible-mode-fast-toggle)
 
@@ -2173,9 +2184,9 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
 
 ;; Why is this still slow?
 ;; The memoization doesn't seem to work at all.
-(defun nbd-ebible-m (module ref)
-  ;; (pen-snc (concat (cmd "ocif" "nbd" "ebible" "-m" module ref) " | cat"))
-  (pen-snc (concat (pen-cmd "ocif" "nbd" "ebible" "-m" module ref) " | cat")))
+(defun nbd-ebible-m (module iref)
+  ;; (pen-snc (concat (cmd "ocif" "nbd" "ebible" "-m" module iref) " | cat"))
+  (pen-snc (concat (pen-cmd "ocif" "nbd" "ebible" "-m" module iref) " | cat")))
 
 (comment
  (nbd-ebible-m "ESV" "Genesis 8:1"))
@@ -2190,7 +2201,7 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
   (interactive)
 
   ;; e:to-biblehub-book-name
-  
+
   (let* ((tup (bible-mode-get-ref-tuple))
          (book-lc
           (-->
@@ -2237,7 +2248,7 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
 (defset bible-mode-commentaries
   '(
     ("Precept Austin" "austin")
-    
+
     ("Barnes' Notes" "barnes")
     ("Benson Commentary" "benson")
     ("Biblical Illustrator" "illustrator")
@@ -2437,7 +2448,7 @@ creating a new `bible-mode' buffer positioned at the specified verse."
                              (chaps (cadr tp)))
                          (list (concat book " (1-" (str chaps) ")")
                                chaps)))
-          bible-mode-book-chapters)) 
+          bible-mode-book-chapters))
 
 ;; TODO Make it so the number of chapters is visible
 
@@ -2475,7 +2486,7 @@ creating a new `bible-mode' buffer positioned at the specified verse."
 
 (defun bible-mode--open-term-greek-tpop (term)
   "Opens a buffer of the Strong Greek TERM's definition"
-  (let 
+  (let
       ((buf (get-buffer-create (concat "*bible-term-greek-" term "*")))
 
        (content
@@ -2628,8 +2639,8 @@ creating a new `bible-mode' buffer positioned at the specified verse."
          ;;  | pen-sort line-length
          (refs (str2lines (snc "scrape-bible-references" line)))
          (found nil))
-    (dolist (ref refs) 
-      (setq found (or found (regex-at-point ref t))))
+    (dolist (iref refs)
+      (setq found (or found (regex-at-point iref t))))
     found))
 
 (defun bible-verse-ref-at-point-p ()
@@ -2649,14 +2660,14 @@ creating a new `bible-mode' buffer positioned at the specified verse."
 (defun bible-verse-menu-at-point-tpop ()
   (interactive)
   ;; For the time being, just use fzf
-  (let* ((ref (bible-verse-refs-at-point))
+  (let* ((iref (bible-verse-refs-at-point))
          ;; It would be nicer to expand the list of verses,
          ;; rather than simply try to get the first one
-         (ref (s-replace-regexp "[-,].*" "" ref))
+         (iref (s-replace-regexp "[-,].*" "" iref))
          (command
           (fz '(bible-mode-cross-references
                 bible-mode-cross-references-ext)
-              nil nil (concat ref ":"))))
+              nil nil (concat iref ":"))))
     (if (sor command)
         (apply (intern command) (list (bible-verse-refs-at-point))))))
 
@@ -2701,13 +2712,92 @@ creating a new `bible-mode' buffer positioned at the specified verse."
                                         results)))))
          ;; Extract the verse references from the page titles? from the results or from the urls? or from the pages?
          ;; Start with the page titles and urls.
-         (ref (fz (append (mapcar (lambda (ref) (list ref "from search results")) refs)
+         (iref (fz (append (mapcar (lambda (iref) (list iref "from search results")) refs)
                           (-filter (lambda (e) (car e))
                                    (mapcar (lambda (pgref) (list (sor pgref) "from page contents"))
                                            ;; (tv pagerefs :pp 'list2str)
                                            pagerefs)))
                   nil nil "fz-ddgr-bibleverse: ")))
-    (if (not (string-blank-p ref))
-        (bible-mode-lookup-ref ref))))
+    (if (not (string-blank-p iref))
+        (bible-mode-lookup-ref iref))))
+
+(define-derived-mode interlinear-org-mode org-strippeddown-mode "InterlinearOrg")
+
+;; Like scanf, I guess
+(comment
+ (format-extract "%s %d:%d" "Genesis 1:1"))
+(defun format-extract (format data)
+  "Like the opposite of printf. Extract data from a string based on a pattern."
+
+  
+  )
+
+(defun interlinear-org-viewer (&optional iref)
+  (interactive)
+  (setq iref (sor iref "Genesis 1:1"))
+  (let ((cb (new-buffer (snc (format "int %s | cat" iref)) "*InterlinarOrg*" 'interlinear-org-mode)))
+    (with-current-buffer cb
+      (read-only-mode t)
+      (make-local-variable 'book)
+      (make-local-variable 'chapter)
+      (make-local-variable 'verse)
+
+      (setq bible-intl-book "Genesis")
+      (setq bible-intl-chapter 1)
+      (setq bible-intl-verse 1))))
+
+(defun bible-intl-next-chapter ()
+  (interactive)
+  (setq bible-intl-chapter (+ 1 bible-intl-chapter))
+  ;; bible-mode-book-chapters
+  )
+
+(defun bible-intl-next-verse ()
+  (interactive)
+  (bible-intl-goto-verse bible-intl-book bible-intl-chapter (+ 1 bible-intl-verse)))
+
+(defun bible-intl-prev-verse ()
+  (interactive)
+  (bible-intl-goto-verse bible-intl-book bible-intl-chapter (- bible-intl-verse 1)))
+  
+  ;; bible-mode-book-chapters)
+
+(defun bible-intl-goto-verse (book chapter verse)
+  (interactive (list (fz-bible-book)
+                     (read-number "Chapter: ")
+                     (read-number "Verse: ")))
+  ;; bible-mode-book-chapters
+
+  (let* ((ref (format "%s %d:%d" book chapter verse)))
+    (if (not (major-mode-p 'interlinear-org-mode))
+        (interlinear-org-viewer ref)
+      (progn
+        (setq bible-intl-book book)
+        (setq bible-intl-chapter chapter)
+        (setq bible-intl-verse verse)
+        (read-only-mode -1)
+        (erase-buffer)
+        (insert (snc (format "int %s | cat" ref)))
+        (read-only-mode t)
+        (beginning-of-buffer)))))
+
+(defun bible-intl-update ()
+  (interactive)
+
+  (if (major-mode-p 'interlinear-org-mode)
+      (let* ((ref (format "%s %d:%d" bible-intl-book bible-intl-chapter bible-intl-verse)))
+        (snc (format "upd int %s | cat" ref))
+        (interlinear-org-viewer ref))))
+
+(defun bible-intl-quit ()
+  (interactive)
+
+  (if (major-mode-p 'interlinear-org-mode)
+      (kill-buffer)))
+
+(define-key interlinear-org-mode-map (kbd "n") 'bible-intl-next-verse)
+(define-key interlinear-org-mode-map (kbd "p") 'bible-intl-prev-verse)
+(define-key interlinear-org-mode-map (kbd "u") 'bible-intl-update)
+(define-key interlinear-org-mode-map (kbd "q") 'bible-intl-quit)
 
 (provide 'pen-bible-mode)

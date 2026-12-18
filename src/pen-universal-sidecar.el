@@ -156,6 +156,25 @@ If FRAME is nil, use `selected-frame'."
                         (org-verse-buttonize-buffer)
                         (comment (some-post-processing-of-org-text))))))))
 
+(universal-sidecar-define-section man-section (file title)
+                                  (
+                                   :major-modes Man-mode
+                                                ;; :predicate (not (buffer-modified-p))
+                                   )
+  (ignore-errors (let* ((man-args (with-current-buffer buffer Man-arguments))
+                        (page-name (-last 'identity (s-split " " man-args)))
+                        (file-location (pen-snc (format "man -w %s" man-args)))
+                        (package (pen-snc (format "man -w %s" man-args)))
+                        (cmdout (shell-command-to-string "pwd")))
+                   (universal-sidecar-insert-section man-section title
+                     (insert
+                      (universal-sidecar-fontify-as org-mode ((org-fold-core-style 'overlays))
+                        ;; This is inserted
+                        crossrefs
+                        ;; This runs after the above
+                        (org-verse-buttonize-buffer)
+                        (comment (some-post-processing-of-org-text))))))))
+
 ;; Fix this
 (comment
  (universal-sidecar-fontify-as org-mode ((org-fold-core-style 'overlays))
