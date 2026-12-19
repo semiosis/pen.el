@@ -25,4 +25,4 @@ export TTY
 #     cat
 # fi
 
-pen-pa -E vs "$@"
+pen-pa -unansi -E vs "$@"

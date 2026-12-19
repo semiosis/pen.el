@@ -337,7 +337,7 @@
   `(let ((result ,@body))
      (if (interactive-p)
          (pen-etv
-          (pen-snc
+          (pen-esnc
            "pen-tabulate"
            (concat "Fact\tProbability\n"
                    (s-replace-regexp
@@ -350,7 +350,7 @@
 (defun problog-eval (s)
   (interactive (list (read-string-hist "problog code: ")))
   (ifi-etv-tsv-mode
-   (pen-snc "problog" (problog-final-pp s))
+   (pen-esnc "problog" (problog-final-pp s))
    ;; s
    ))
 

@@ -8,4 +8,5 @@ if test -n "$1"; then
     COLUMNS="$1"
 fi
 
-pen-wrap ${COLUMNS}
+# pen-wrap ${COLUMNS}
+fold -w 20 ${COLUMNS}

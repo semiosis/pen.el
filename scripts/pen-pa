@@ -64,6 +64,12 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     }
     ;;
 
+    -unansi) {
+        unansify=y
+        shift
+    }
+    ;;
+
     -x) {
         ext="$2"
         shift
@@ -163,4 +169,9 @@ pager() {
     fi
 }
 
-pen-dos2unix | pager "$@"
+if test "$unansify" = "y"; then
+    pen-dos2unix | pen-strip-ansi | pager "$@"
+else
+    pen-dos2unix | pager "$@"
+fi
+

@@ -640,11 +640,12 @@ the namespace in the Clojure source buffer"
   (setq dir (pen-umn
              (or (sor dir)
                  "/root/.emacs.d/host/khala")))
-  (let* ((syms (pen-sn
-                "cut -d ' ' -f 2"
-                ;; grep -HnoP -- "defn [a-z \!?-]+" $(glob -b '**/*.clj')
-                (pen-sn (concat "cd " (pen-q dir) "; grep -HnoP -- " (pen-q (concat "(defn|deftest|def) [a-z \!?-]+( |$)")) " $(pen-glob '**/*.{clj,bb}')"
-                                nil) dir))))
+  (let* ((syms ;; grep -HnoP -- "defn [a-z \!?-]+" $(glob -b '**/*.clj')
+                (pen-esn (concat "cd " (pen-q dir) "; grep -HnoP -- "
+                                 (pen-q (concat "(defn|deftest|def) [a-z \!?-]+( |$)"))
+                                 " $(pen-glob '**/*.{clj,bb}')"
+                                 " | cut -d ' ' -f 2")
+                         nil dir)))
     syms))
 
 (defun clojure-fz-symbol (dir)
@@ -671,14 +672,14 @@ the namespace in the Clojure source buffer"
                ((re-match-p "!$" symstr) (s-replace-regexp "!" "\\\\!" symstr))
                ((re-match-p "?$" symstr) (s-replace-regexp "?" "\\?" symstr))
                (t (concat symstr "( |$)"))))
-         (locs (pen-sn
-                "cut -d ':' -f 1,2"
-                (pen-sn (concat "cd " (pen-q dir) "; grep -HnoP -- " (pen-q (concat "(defn|deftest|def) " pat)) " $(pen-glob '**/*.clj')")
-                        nil dir)))
+         (locs (pen-esn (concat "cd " (pen-q dir) "; grep -HnoP -- "
+                                (pen-q (concat "(defn|deftest|def) " pat))
+                                " $(pen-glob '**/*.clj') | cut -d ':' -f 1,2")
+                        nil dir))
          (loc (fz locs nil nil (format "khala-go-to-symbol (%s): " symstr) nil t))
-         (fp (pen-snc "cut -d : -f 1" loc))
+         (fp (pen-esnc "cut -d : -f 1" loc))
          (fp (f-join dir fp))
-         (pos (pen-snc "cut -d : -f 2" loc)))
+         (pos (pen-esnc "cut -d : -f 2" loc)))
     (if (f-exists-p fp)
         (with-current-buffer
             (find-file fp)

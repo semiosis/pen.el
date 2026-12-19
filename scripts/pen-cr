@@ -2477,14 +2477,28 @@ case "$file_type" in
             # agi libsqlite3-0 libsqlite3-dev
         fi
 
+        gcc_extra_args+=" -std=c17 -Wall -Wextra "
         if test "$runit" = "y"; then
             (
                 cd "$td_cr"
                 ln -s "$rp"
-                eval "gcc -g \"./$fn\" -lm $gcc_extra_args -o \"$mant\";"
+                # eval "gcc -g \"./$fn\" -lm $gcc_extra_args -o \"$mant\";"
+
+                if test "$PEN_DEBUG" = "y"; then
+                    compile_cmd="$(cmd indir "$td_cr" mixstdoutstderr showexitcode gcc -v -g "./$fn" -lm) $gcc_extra_args $(cmd -o "$mant")"
+                    0</dev/null myeval -tv -E "$compile_cmd | wrapindent 80 4 | pavs"
+                else
+                    compile_cmd="$(cmd indir "$td_cr" gcc -g "./$fn" -lm) $gcc_extra_args $(cmd -o "$mant")"
+                    0</dev/null eval "$compile_cmd"
+                fi
+                # 0</dev/null eval "$compile_cmd"
             )
             if test -f "$td_cr/$mant"; then
-                "$td_cr/$mant" "$@"
+                if test "$PEN_DEBUG" = "y"; then
+                    myeval -tv "$td_cr/$mant" "$@"
+                else
+                    "$td_cr/$mant" "$@"
+                fi
             else
                 exit 1
             fi
@@ -2496,6 +2510,7 @@ case "$file_type" in
             # g++ main.cpp -lsqlite3
 
             CWD="$td_cr" zrepl -cm -E "gcc -g \"./$fn\" -lm $gcc_extra_args -o \"$mant\"; ./$mant"
+            # CWD="$td_cr" zrepl -E "gcc -g \"./$fn\" -lm $gcc_extra_args -o \"$mant\"; ./$mant"
 
             # cd_run "$cd_cr"
             # And here I could use my terminal automation script to pretype

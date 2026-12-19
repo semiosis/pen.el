@@ -1,0 +1,16 @@
+#!/bin/bash
+export TTY
+
+# cat /root/dump/tmp/scratchmT4O9z.txt | wrapindent 80 4
+
+# . $SCRIPTS/lib/hs
+
+wrapwidth="$1"
+indentwidth="$2"
+
+wrapwidth="$(( wrapwidth + $indentwidth ))"
+indent="$(printf %${indentwidth}s)"
+
+sed "s/^/NOIND:/" | fold -w "$wrapwidth" |
+    sed "/^NOIND:/!{s/^/${indent}/;}" |
+    sed "s/^NOIND://"

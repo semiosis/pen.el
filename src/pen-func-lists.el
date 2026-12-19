@@ -62,7 +62,8 @@
                              magit-log-buffer-file)))
                           (comint-mode
                            ((true)
-                            (comint-history-isearch-backward-regexp))
+                            (comint-history-isearch-backward-regexp
+                             fz-comint-command))
                            ((string-match-p "tail:" (buffer-name))
                             (itail-highlight))
                            ((pen-sidecar-match-current-buffer-name "battlestar")
@@ -345,6 +346,7 @@
                              cider-jack-in
                              cider-repl-set-ns
                              clojure-find-deps
+                             clojure-fz-symbol
                              pen-clojure-lein-run
                              clojure-select-copy-dependency
                              helm-cider-spec

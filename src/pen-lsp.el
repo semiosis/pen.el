@@ -1117,7 +1117,7 @@ FORMAT and ARGS i the same as for `message'."
               (backward-char)
               (insert "\n"))
             ;; (insert (ascify message))
-            (insert (pen-snc "pen-c ascify" message))
+            (insert (pen-esnc "pen-c ascify" message))
 
             (setq lsp--log-lines (+ lsp--log-lines newlines))
 

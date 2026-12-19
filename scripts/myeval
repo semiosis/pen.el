@@ -90,14 +90,27 @@ else
         CMD="env INSIDE_EMACS=$(aqf "$INSIDE_EMACS") $CMD"
     fi
 
-    if test "$DO_TV" = "y"; then
-        if stdin_exists; then
-            exec < <(tv)
-            echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
-        else
-            echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
-        fi
+    if stdin_exists; then
+        input_fp="$(cat | tf txt)"
+        CMD="cat-in $input_fp $CMD"
     fi
+
+    if test "$DO_TV" = "y"; then
+        echo "$CMD" | tv -editor "v -wrap" "-$TV_TYPE" &>/dev/null
+    fi
+
+    # if test "$DO_TV" = "y"; then
+    #     if stdin_exists; then
+    #         # exec < <(tv)
+    #         # echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
+
+    #         # echo "$CMD < $(tf txt) | tv "-$TV_TYPE" &>/dev/null
+    #         zrepl -E "$CMD < $(tf txt)"
+    #         exit "$?"
+    #     else
+    #         echo "$CMD" | tv "-$TV_TYPE" &>/dev/null
+    #     fi
+    # fi
 
     if test "$do_echo_pwd" = "y" && test "$do_echo" = "y"; then
         echo-exec -docd -E "$CMD"

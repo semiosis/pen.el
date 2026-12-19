@@ -1,1 +1,2 @@
 alias ls='/bin/ls --color=tty -A'
+alias dpkg='d_dpkg'

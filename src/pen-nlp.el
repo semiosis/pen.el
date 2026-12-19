@@ -79,8 +79,8 @@
   (setq to (or to from))
 
   (if ordinal
-      (snc (cmd "spellout" "-p" "ordinal" (format "%d-%d" from to)))
-    (snc (cmd "spellout" (format "%d-%d" from to))))
+      (esnc (cmd "spellout" "-p" "ordinal" (format "%d-%d" from to)))
+    (esnc (cmd "spellout" (format "%d-%d" from to))))
   ;; (cl-loop for i from from to to do
   ;;          (message "%d\n" i))
   )
@@ -123,7 +123,7 @@
        (second (-unzip zipped))))))
 
 (defun monotonically-increasing-tuple-permutations (input)
-  (s-lines (pen-snc "monotonically-increasing-tuple-permutations.py" input)))
+  (s-lines (pen-esnc "monotonically-increasing-tuple-permutations.py" input)))
 
 ;; Why is this not working [[el:(etv (ultimatelexicon-define "pesteringly"))]]
 
@@ -135,7 +135,7 @@
              (url (format "https://ultimatelexicon.com/definitions/%s/%s/" firstchar word)))
         (if (interactive-p)
             (w3m url)
-          (pen-snc (concat (cmd "rdrview" url) " | cat | tv"))))))
+          (pen-esnc (concat (cmd "rdrview" url) " | cat | tv"))))))
 
 (defun dictionaryapi-define (word)
   (interactive (list (rshi "dictionaryapi-define: " (pen-word-at-point))))
@@ -153,7 +153,7 @@
 
 (defun pen-wiki-summary (term)
   (interactive (list (rshi "wiki-summary: " (pen-word-at-point))))
-  (let ((s (snc (concat "wiki-summary " term))))
+  (let ((s (esnc (concat "wiki-summary " term))))
     (if (interactive-p)
         (etv s)
       s)))
@@ -173,7 +173,7 @@
 (defun gen-google-ngram-queries (s i)
   (-filter-not-empty-string
    (str2list
-    (snc (concat "echo " (pen-q s) " | google-ngram-query-combinations " (str i))))))
+    (esnc (concat "echo " (pen-q s) " | google-ngram-query-combinations " (str i))))))
 
 (defun ngram-query-replace-this ()
   (interactive)

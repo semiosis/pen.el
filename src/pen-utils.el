@@ -231,7 +231,7 @@ buffer."
       (switch-to-buffer ret)))
 
 (defun crc32 (s)
-  (pen-snc "hash-crc32" s))
+  (pen-esnc "hash-crc32" s))
 
 (defun elisp-serialise (o)
   ;; I guess this works a lot like pps

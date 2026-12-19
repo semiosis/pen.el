@@ -449,6 +449,14 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
         VIPE_MODE_FORCE=y; shift
     ;;
 
+    -editor) {
+        export EDITOR="$2"
+
+        shift
+        shift
+    }
+    ;;
+
     -v)
         set -xv
         shift
@@ -3306,6 +3314,13 @@ case "$f" in
 
             -nv|-vs|-s) {
                 EDITOR=vs
+                shift
+            }
+            ;;
+
+            -editor) {
+                EDITOR="$2"
+                shift
                 shift
             }
             ;;

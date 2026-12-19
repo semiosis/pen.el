@@ -6,7 +6,7 @@
   "hex can be one hex num per line"
   (let ((results
          (cl-loop for n in (str2lines hex) collect
-                  (string-to-number (pen-snc (concat "echo " n " | math hex2dec"))))))
+                  (string-to-number (pen-esnc (concat "echo " n " | math hex2dec"))))))
     (if (eq 1 (length results))
         (car results)
       results)))

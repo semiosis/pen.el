@@ -1,6 +1,9 @@
 (require 'autoinsert)
 
-(auto-insert-mode t)
+;; j:auto-insert-prompt
+
+;; "Perform Emacs Lisp header auto-insertion"
+;; (auto-insert-mode t)
 
 ;; ** TODO Fix this - I need to be able to use C-M-j in completing read, but I use that chord in tmux
 

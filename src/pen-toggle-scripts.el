@@ -111,86 +111,96 @@
     (with-current-buffer "*button cloud*"
       (setq-local imenu-create-index-function #'button-cloud-create-imenu-index)
       (cl-loop for c in toggle-modes do
-               (insert-button (concat (pcre-replace-string "^toggle-" "" (sym2str c)) "(m)")
-                              'type
-                              (if (eval c)
-                                  'on-button
-                                'off-button)
-                              'action
-                              (eval
-                               `(lambda (b)
-                                  (if (eval ,c)
-                                      (,c -1)
-                                    (,c 1))
-                                  ;; (call-interactively ',c)
-                                  (if (eval ,c)
-                                      (button-put b 'type 'on-button)
-                                    (button-put b 'type 'off-button)))))
+               (let ((bn (concat (pcre-replace-string "^toggle-" "" (sym2str c)) "(m)")))
+                 (message (format "Adding button: %s" bn))
+                 (insert-button bn
+                                'type
+                                (if (eval c)
+                                    'on-button
+                                  'off-button)
+                                'action
+                                (eval
+                                 `(lambda (b)
+                                    (if (eval ,c)
+                                        (,c -1)
+                                      (,c 1))
+                                    ;; (call-interactively ',c)
+                                    (if (eval ,c)
+                                        (button-put b 'type 'on-button)
+                                      (button-put b 'type 'off-button))))))
                (insert "\n"))
 
       (cl-loop for c in toggle-commands do
-               (insert-button (concat (pcre-replace-string "^toggle-" "" (sym2str c)) "(c)")
-                              'type
-                              (if (funcall c)
-                                  'on-button
-                                'off-button)
-                              'action
-                              (eval
-                               `(lambda (b)
-                                  (call-interactively ',c)
-                                  (if (,c)
-                                      (button-put b 'type 'on-button)
-                                    (button-put b 'type 'off-button)))))
+               (let ((bn (concat (pcre-replace-string "^toggle-" "" (sym2str c)) "(c)")))
+                 (message (format "Adding button: %s" bn))
+                 (insert-button bn
+                                'type
+                                (if (funcall c)
+                                    'on-button
+                                  'off-button)
+                                'action
+                                (eval
+                                 `(lambda (b)
+                                    (call-interactively ',c)
+                                    (if (,c)
+                                        (button-put b 'type 'on-button)
+                                      (button-put b 'type 'off-button))))))
                (insert "\n"))
 
       (cl-loop for v in toggle-values do
-               (insert-button (concat (sym2str v) "(v)")
-                              'type
-                              (if (eval v)
-                                  'on-button
-                                'off-button)
-                              'action
-                              (eval
-                               `(lambda (b)
-                                  (kill-local-variable ,v)
-                                  (setq ,v (not ,v))
-                                  (if ,v
-                                      (button-put b 'type 'on-button)
-                                    (button-put b 'type 'off-button)))))
+               (let ((bn (concat (sym2str v) "(v)")))
+                 (message (format "Adding button: %s" bn))
+                 (insert-button bn
+                                'type
+                                (if (eval v)
+                                    'on-button
+                                  'off-button)
+                                'action
+                                (eval
+                                 `(lambda (b)
+                                    (kill-local-variable ,v)
+                                    (setq ,v (not ,v))
+                                    (if ,v
+                                        (button-put b 'type 'on-button)
+                                      (button-put b 'type 'off-button))))))
                (insert "\n"))
 
       (cl-loop for s in toggle-scripts do
-               (insert-button (concat s "(s)")
-                              'type
-                              (if (toggle-script s)
-                                  'on-button
-                                'off-button)
-                              'action
-                              (eval
-                               `(lambda (b)
-                                  (let* ((currentstatus (toggle-script ,s))
-                                         (status (toggle-script ,s (if currentstatus
-                                                                       "0"
-                                                                     "1"))))
-                                    (if status
-                                        (button-put b 'type 'on-button)
-                                      (button-put b 'type 'off-button))))))
+               (let ((bn (concat s "(s)")))
+                 (message (format "Adding button: %s" bn))
+                 (insert-button bn
+                                'type
+                                (if (toggle-script s)
+                                    'on-button
+                                  'off-button)
+                                'action
+                                (eval
+                                 `(lambda (b)
+                                    (let* ((currentstatus (toggle-script ,s))
+                                           (status (toggle-script ,s (if currentstatus
+                                                                         "0"
+                                                                       "1"))))
+                                      (if status
+                                          (button-put b 'type 'on-button)
+                                        (button-put b 'type 'off-button)))))))
                (insert "\n"))
 
       (cl-loop for r in toggle-pen-rc-keys do
-               (insert-button (concat r "(r)")
-                              'type
-                              (if (pen-rc-test r)
-                                  'on-button
-                                'off-button)
-                              'action
-                              (eval
-                               `(lambda (b)
-                                  (let* ((currentstatus (pen-rc-test ,r))
-                                         (status (toggle-pen-rc ,r)))
-                                    (if status
-                                        (button-put b 'type 'on-button)
-                                      (button-put b 'type 'off-button))))))
+               (let ((bn (concat r "(r)")))
+                 (message (format "Adding button: %s" bn))
+                 (insert-button bn
+                                'type
+                                (if (pen-rc-test r)
+                                    'on-button
+                                  'off-button)
+                                'action
+                                (eval
+                                 `(lambda (b)
+                                    (let* ((currentstatus (pen-rc-test ,r))
+                                           (status (toggle-pen-rc ,r)))
+                                      (if status
+                                          (button-put b 'type 'on-button)
+                                        (button-put b 'type 'off-button)))))))
                (insert "\n"))
 
       (never

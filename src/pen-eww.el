@@ -1534,7 +1534,7 @@ xdg-open is a desktop utility that calls your preferred web browser."
 
 (defun reload-eww-use-google-cache-matchers ()
   (setq eww-use-google-cache-matchers
-        (pen-str2list (chomp (cat (f-join penconfdir "conf" "google-cache-url-patterns.txt"))))))
+        (pen-str2list (chomp (or (ignore-errors (cat (f-join penconfdir "conf" "google-cache-url-patterns.txt"))) "")))))
 (reload-eww-use-google-cache-matchers)
 
 (defun reload-eww-use-chrome-dom-matchers ()

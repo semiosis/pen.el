@@ -1,0 +1,13 @@
+#!/bin/bash
+export TTY
+
+# This command name is a bit ambiguous.
+# Rather, should use cat-in or print-in.
+
+# . $SCRIPTS/lib/hs
+
+if test -f "$1"; then
+    cat-in "$@"
+else
+    print-in "$@"
+fi

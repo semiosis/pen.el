@@ -1,0 +1,41 @@
+#!/bin/bash
+export TTY
+
+. $SCRIPTS/lib/hs
+
+# Similar to a the e:csvise script, e:extractinfo runs a command and then postprocesses it.
+# However, the method it uses to postprocess the output is specified/named with datum_query.
+
+datum_query=value
+while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
+    "") { shift; }; ;;
+    -*) {
+        datum_query="$(p "$opt" | sed 's/^-//')"
+        shift
+    }
+    ;;
+
+    *) break;
+esac; done
+
+arg_s="$@"
+
+input="$("$@")"
+
+{
+case "$arg_s" in
+    "dpkg -S"*) {
+        case "$datum_query" in
+            package) {
+                printf -- "%s\n" "$input"
+            }
+            ;;
+
+            *)
+        esac
+    }
+    ;;
+
+    *)
+esac
+} | pavs

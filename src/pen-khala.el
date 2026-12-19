@@ -8,7 +8,7 @@
 
 (defun pen-get-khala-port ()
   (string-to-number
-   (sor (pen-snc "cat $HOME/.pen/ports/khala.txt")
+   (sor (pen-esnc "cat $HOME/.pen/ports/khala.txt")
         "9837")))
 
 (defun khala-stop ()

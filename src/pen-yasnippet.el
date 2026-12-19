@@ -9,8 +9,8 @@
 (setq yas-snippet-dirs
       (-uniq-u
        (append yas-snippet-dirs
-               (string2list (snc "find ~+ -name 'snippets' -type d" nil pen-user-emacs-directory))
-               (string2list (snc "find ~+ -name 'snippets' -type d" nil (f-join user-emacs-directory "elpa-full"))))))
+               (string2list (esnc "find ~+ -name 'snippets' -type d" nil pen-user-emacs-directory))
+               (string2list (esnc "find ~+ -name 'snippets' -type d" nil (f-join user-emacs-directory "elpa-full"))))))
 
 ;; (pendir (f-join pen-user-emacs-directory "pen.el"))
 

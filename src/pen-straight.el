@@ -7,7 +7,7 @@
 
 (let ((bootstrap-file
        (let ((fp (expand-file-name "straight/repos/straight.el/bootstrap.el" user-emacs-directory)))
-         (pen-snc (pen-cmd "sed" "-i" "s=(load (expand-file-name (concat straight.el \"c\")=(load (expand-file-name (concat straight.el)=" fp))
+         (pen-esnc (pen-cmd "sed" "-i" "s=(load (expand-file-name (concat straight.el \"c\")=(load (expand-file-name (concat straight.el)=" fp))
          fp))
       (bootstrap-version 5))
   (unless (file-exists-p bootstrap-file)

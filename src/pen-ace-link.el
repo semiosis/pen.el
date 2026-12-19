@@ -14,6 +14,7 @@
 ;; (advice-add 'link-hint-copy-link :around #'link-hint-copy-link-around-advice)
 ;; (advice-remove 'link-hint-copy-link #'link-hint-copy-link-around-advice)
 
+;; TODO Make it so this adds brackets if the link has spaces
 (defun pen-link-hint-copy-link ()
   (interactive)
   (cond

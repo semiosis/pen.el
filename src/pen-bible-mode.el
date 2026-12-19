@@ -2633,23 +2633,31 @@ creating a new `bible-mode' buffer positioned at the specified verse."
       (pen-snq "bible-verse-ref-p -anywhere" s)
     (pen-snq "bible-verse-ref-p" s)))
 
+(defun bible-verse-refs-on-line ()
+  (let* ((line (current-line-string)))
+    (str2lines (snc "scrape-bible-references" line))))
+
 ;; TODO Make line permutations first
-(defun bible-verse-refs-at-point ()
-  (let* ((line (current-line-string))
+(defun bible-verse-refs-at-point (&optional or-from-line)
+  (let* (
          ;;  | pen-sort line-length
-         (refs (str2lines (snc "scrape-bible-references" line)))
+         (refs (bible-verse-refs-on-line))
          (found nil))
     (dolist (iref refs)
       (setq found (or found (regex-at-point iref t))))
-    found))
 
-(defun bible-verse-ref-at-point-p ()
+    (if found
+        found
+      (if or-from-line (car refs)))))
+
+(defun bible-verse-ref-at-point-p (&optional anywhere)
   (let* ((line (current-line-string)))
-    (bible-verse-ref-p line)))
+    (bible-verse-ref-p line anywhere)))
 
 (defun bible-verse-at-point-tpop ()
   (interactive)
-  (bible-mode-tpop (bible-verse-refs-at-point)))
+  (bible-mode-tpop (or (bible-verse-refs-at-point)
+                       (bible-verse-refs-at-point t))))
 
 (defun go-tobible-verse-at-point ()
   (interactive)

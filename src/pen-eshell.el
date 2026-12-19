@@ -886,7 +886,7 @@ Any extra args go to that function"
   ;; (pen-snc (apply 'cmd (cons "command" args)))
 
   (pen-eshell-escolorize-err-lines
-   (pen-snc (apply 'cmd (append (list "mixstdoutstderr" "-nooutlabel" "com" "env" (format "%s=%s" "INSIDE_EMACS" eshell-inside-emacs)) args)))))
+   (pen-esnc (apply 'cmd (append (list "mixstdoutstderr" "-nooutlabel" "com" "env" (format "%s=%s" "INSIDE_EMACS" eshell-inside-emacs)) args)))))
 (defalias 'eshell/com 'eshell/command)
 
 (defun pen-eshell-insert (&rest args)

@@ -1,0 +1,9 @@
+* 
+** TODO Learn to generate code with m4
+e:/root/.emacs.d/host/pen.el/scripts/c-scripts/scanf.c
+
+I want to generate this c program depending on the scanf format.
+For %lf I should generate a double.
+For %s I should generate a string.
+
+etc.

@@ -1,0 +1,11 @@
+#!/bin/bash
+export TTY
+
+# . $SCRIPTS/lib/hs
+
+text="$1"
+shift
+
+test "$#" -gt 0 || exit 1
+
+printf -- "%s" "$text" | "$@"

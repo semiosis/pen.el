@@ -8,33 +8,45 @@ export TTY
 sn="$(basename -- "$0")"
 
 # Expand getopts arguments
-eval "set -- $(gop "dEl1nas:b:" "$@")"
+eval "set -- $(gop "XdEl1nas:b:" "$@")"
 
 case "$sn" in
-    nodl) {
-        export WITH_LINKS=y
+    ctog) {
+        do_cache=y
     }
     ;;
 
     *)
 esac
 
+explanation=""
+
 while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     "") { shift; }; ;;
+    -X) {
+        export EXPLAIN=y
+        explanation+=" -X:EXPLAIN=y"
+        shift
+    }
+    ;;
+
     -l) {
         export WITH_LINKS=y
+        explanation+=" -l:WITH_LINKS=y"
         shift
     }
     ;;
 
     -1) {
         export ONELINED=y
+        explanation+=" -1:ONELINED=y"
         shift
     }
     ;;
 
     -n) {
         export NUMBERED=y
+        explanation+=" -n:ONELINED=y"
         shift
     }
     ;;
@@ -43,6 +55,7 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
         export SOCKET="$2"
         shift
         shift
+        explanation+=" -s:<socket>:SOCKET=$2"
     }
     ;;
 
@@ -50,23 +63,27 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
         export BROWSER="$2"
         shift
         shift
+        explanation+=" -b:<browser>:BROWSER=$2"
     }
     ;;
 
     -E) {
         export NOEMACS=y
+        explanation+=" -E:NOEMACS=y"
         shift
     }
     ;;
 
     -d) {
         export DECORATED=y
+        explanation+=" -d:DECORATED=y"
         shift
     }
     ;;
 
     -a) {
         export ANNOTATED=y
+        explanation+=" -a:ANNOTATED=y"
         shift
     }
     ;;
@@ -74,4 +91,27 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     *) break;
 esac; done
 
-"$@"
+if test "$EXPLAIN" = "y"; then
+    echo "Options:$explanation" | vimcat | cat 1>&2
+fi
+
+stdin_exists() {
+    {
+    ! [ -t 0 ] && \
+    ! test "$NO_STDIN" = y ` # for notty. e.g. notty xt vim ` && \
+    ! test "$(readlink /proc/$$/fd/0)" = /dev/null  && \
+    ! test "$(readlink /proc/$$/fd/0)" = "$(readlink /proc/$$/fd/1)"
+    # stdin may be redirected to the tty, but  will continue to say false (due to a bash bug)
+    # So test to make sure 0 does not point to 1
+    } &>/dev/null
+}
+
+if test "$do_cache" = "y"; then
+    if stdin_exists; then
+        cif "$@" | pavs
+    else
+        ocif "$@" | pavs
+    fi
+else
+    "$@"
+fi

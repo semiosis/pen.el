@@ -96,16 +96,17 @@
         (if literal
             (setq re (regexp-quote re)))
 
-        (let ((found)
-              (sel))
-          (save-excursion-and-region-reliably
-           (pen-select-regex-at-point re)
-           (setq sel (pen-selection))
-           (let ((m (mark)))
-             (goto-char m)
-             (setq found (looking-at-p re))))
-          (if found
-              sel)))))
+        (sor
+         (let ((found)
+               (sel))
+           (save-excursion-and-region-reliably
+            (pen-select-regex-at-point re)
+            (setq sel (pen-selection))
+            (let ((m (mark)))
+              (goto-char m)
+              (setq found (looking-at-p re))))
+           (if found
+               sel))))))
 (defalias 'regex-at-point 'pen-regex-at-point-p)
 
 (defmacro pen-re-sensitive (&rest body)

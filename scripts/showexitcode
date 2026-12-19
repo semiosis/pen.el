@@ -1,0 +1,10 @@
+#!/bin/bash
+export TTY
+
+# . $SCRIPTS/lib/hs
+
+"$@"
+ret="$?"
+echo "Exit code: $ret" 1>&2
+exit "$ret"
+

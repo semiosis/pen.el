@@ -163,16 +163,34 @@ If FRAME is nil, use `selected-frame'."
                                    )
   (ignore-errors (let* ((man-args (with-current-buffer buffer Man-arguments))
                         (page-name (-last 'identity (s-split " " man-args)))
-                        (file-location (pen-snc (format "man -w %s" man-args)))
-                        (package (pen-snc (format "man -w %s" man-args)))
-                        (cmdout (shell-command-to-string "pwd")))
+                        ;; (file-location (pen-snc (format "man -w %s" man-args)))
+                        (file-location (esnc (format "man -w %s" man-args)))
+                        ;; (package (pen-snc (concat (cmd "dpkg" "-S" file-location) " | cut -d : -f 1")))
+                        (package (esnc (concat (cmd "extractinfo" "-package" "dpkg" "-S" file-location) " | cut -d : -f 1")))
+                        ;; (cmdout (shell-command-to-string "pwd"))
+                        )
                    (universal-sidecar-insert-section man-section title
                      (insert
                       (universal-sidecar-fontify-as org-mode ((org-fold-core-style 'overlays))
                         ;; This is inserted
-                        crossrefs
+                        (shorthand
+                         (let ((acom (fm "apt show %s" package))
+                               (acomout (esnc (fm "apt show %s" package))))
+                           (concat
+                            (fm "+ man args :: %s\n" man-args)
+                            (fm "+ page name :: %s\n" page-name)
+                            (fm "+ file location :: e:%s\n" file-location)
+                            (if (and (sor package)
+                                     (sor acomout)
+                                     )
+                                ;; (fm "+ package :: [[etv-snc:\"apt show %s\"][%s]]\n" package package)
+                                ;; (etv-snc "echo hi" nil nil 'conf-mode)
+                                (fm "+ package :: %s\n" (fm "[[etv-snc:%s nil nil 'conf-mode][%s]]"
+                                                            (cmd acom)
+                                                            package))))))
+
                         ;; This runs after the above
-                        (org-verse-buttonize-buffer)
+
                         (comment (some-post-processing-of-org-text))))))))
 
 ;; Fix this
@@ -186,6 +204,7 @@ If FRAME is nil, use `selected-frame'."
 ;; (add-to-list 'universal-sidecar-sections '(quote-section :file "definitions"))
 (add-to-list 'universal-sidecar-sections '(quote-section :title "Quote!"))
 (add-to-list 'universal-sidecar-sections '(bible-section :title "Bible!"))
+(add-to-list 'universal-sidecar-sections '(man-section :title "Man"))
 ;; (remove-from-list 'universal-sidecar-sections '(bible-section :title "Bible!"))
 ;; (add-to-list 'universal-sidecar-sections '(quote-section :file "definitions" :title "Random Definition"))
 

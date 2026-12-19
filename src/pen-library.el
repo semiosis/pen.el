@@ -799,7 +799,7 @@ single-character strings, or a string of characters."
 
 (defun short-hash (input)
   "Probably a CRC hash of the input."
-  (chomp (pen-snc "short-hash" input)))
+  (chomp (pen-esnc "short-hash" input)))
 
 (defun uniqify-buffer (b)
   "Give the buffer a unique name"
@@ -858,7 +858,7 @@ single-character strings, or a string of characters."
 (defmacro pen-b (&rest body)
   "Runs a shell command
 Write straight bash within elisp syntax (it looks like emacs-lisp)"
-  `(pen-sn (e-cmd ,@body)))
+  `(pen-esn (e-cmd ,@body)))
 
 ;; (pen-b-stdin "yo" "sps" "v")
 (cl-defmacro pen-b-stdin (stdin &rest body)

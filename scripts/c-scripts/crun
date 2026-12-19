@@ -3,11 +3,30 @@ export TTY
 
 . $SCRIPTS/lib/hs
 
-test "$#" -gt 0 && last_arg="${@: -1}"
+# test "$#" -gt 0 && last_arg="${@: -1}"
+# : "${script_fp:="$last_arg"}"
 
-: "${script_fp:="$last_arg"}"
+while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
+    "") { shift; }; ;;
+    -d) {
+        export PEN_DEBUG=y
+        shift
+    }
+    ;;
 
-test -f "$script_fp" || exit 1
+    *) break;
+esac; done
+
+test -n "$1" || exit 1
+script_fp="$1"
+shift
+
+if ! test -f "$script_fp"; then
+    script_fp="$(which "$script_fp")"
+    if ! test -f "$wp"; then
+        exit 1
+    fi
+fi
 
 rp="$(realpath "$script_fp")"
 bn="$(basename -- "$rp")"
@@ -21,4 +40,4 @@ cp -a "$script_fp" "$td_compile"
 cd "$td_compile"
 sed -i '1{/^#!/d}' "$bn"
 cmd1blue2 cr -runit "$bn"
-cr -runit "$bn"
+cr -runit "$bn" "$@"

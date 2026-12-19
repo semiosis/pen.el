@@ -2950,3 +2950,5 @@ e ia coterm
 e ia -r sweeprolog
 
 e ia mines poker ascii-table
+
+e ia namespaces

@@ -214,6 +214,7 @@ The arguments are in English like this:
 (require 'pcre2el)
 (require 'pen-pcre)
 (require 'pen-custom)
+
 (require 'pen-support)
 (require 'pen-hex)
 (require 'pen-files)
@@ -312,6 +313,7 @@ The arguments are in English like this:
 (require 'pen-autosuggest)
 (require 'pen-shackle)
 (require 'pen-rosie)
+(require 'pen-namespaces)
 (require 'pen-translation-map)
 (require 'helm-fzf)
 (if (inside-docker-p)
@@ -378,6 +380,7 @@ The arguments are in English like this:
 (require 'pen-vim)
 (require 'pen-insert-shebang)
 (require 'pen-comint)
+(provide 'pen-comint-commands)
 (require 'pen-comint-sidecar)
 (require 'pen-nlsh)
 (require 'pen-continuum)
@@ -1147,127 +1150,11 @@ Reconstruct the entire yaml-ht for a different language."
   ;;   (pen-snc cmd))
   )
 
-(defun qf-or-empty (input)
-  (if input
-      (pen-q input)
-    ""))
-
-;; TODO See if I can use shell-quote-argument instead
-;; (shell-quote-argument "Hi '")
-;; (pen-list2cmd '("Hi '" "Yo \"" " sup"))
-;; I think shell-quote-argument has a similar function to qf-or-empty
-;; combine-and-quote-strings has a similar function to pen-list2cmd
-;; (combine-and-quote-strings '("Hi '" "Yo \"" " sup"))
-
-;; Dir is specified here to prevent a bug with tramp
-;; Call with "/"
-(comment
- (defun pen-list2cmd (l)
-   (pen-snc (concat "cmd-nice-posix " (mapconcat 'qf-or-empty l " "))
-            nil default-directory)))
-
-;; (defalias 'pen-list2cmd 'combine-and-quote-strings)
-;; Use my modified version
-(defalias 'pen-list2cmd 'pen-combine-and-quote-strings)
-
-(defun sh/pen-list2cmd-f (l)
-  (pen-snc (concat "cmd-nice-posix " (mapconcat 'pen-q l " "))
-           nil default-directory))
-
-(defun e/pen-list2cmd-f (l)
-  (mapconcat 'pen-q l " "))
-
-(defalias 'pen-list2cmd-f 'e/pen-list2cmd-f)
-
-(defun combine-and-quote-strings-safe (strings &optional separator)
-  "Concatenate the STRINGS, adding the SEPARATOR (default \" \")."
-
-  (let* ((sep (or separator " "))
-         (re (concat "[\\\"]" "\\|" (regexp-quote sep))))
-    (mapconcat
-     'shell-quote-argument
-     strings sep)))
-
-(defalias 'pen-list2cmd-safe 'combine-and-quote-strings-safe)
-
-(defun pen-q-cip (s)
-  (snc "q-cip" s))
-(defalias 'q-cip 'pen-q-cip)
-
-(defun pen-list2cmd-cip (l)
-  (pen-snc (concat "cmd-cip " (mapconcat 'pen-q l " "))
-           nil default-directory))
-
-;; (cmd-cip "-5" 5 "hello" "=h")
-;; [[sps:eval "cmd-cip -5 5 \"hello there\" =h" | v]]
-(defun pen-cmd-cip (&rest args)
-  ;; default-directory specified here to avoid a bug with tramp
-  (let ((default-directory "/"))
-    (pen-list2cmd-cip args)))
-(defalias 'cmd-cip 'pen-cmd-cip)
-
-;; j:combine-and-quote-strings
-;; I made a modification
-(defun pen-combine-and-quote-strings (strings &optional separator)
-  "Concatenate the STRINGS, adding the SEPARATOR (default \" \").
-This tries to quote the strings to avoid ambiguity such that
-  (split-string-and-unquote (combine-and-quote-strings strs)) == strs
-Only some SEPARATORs will work properly.
-
-Note that this is not intended to protect STRINGS from
-interpretation by shells, use `shell-quote-argument' for that."
-  (let* ((sep (or separator " "))
-         (re (concat "[\\\"]" "\\|" (regexp-quote sep))))
-    (mapconcat
-     (lambda (str)
-       (if (string-match re str)
-	       (concat "\"" (replace-regexp-in-string "[\\\"]" "\\\\\\&" str) "\"")
-	     str))
-     ;; Remove nil. This is so pen-cmd can take nil and ignore them completely
-     (-filter 'identity strings) sep)))
-
-(defun pen-cmd (&rest args)
-  ;; default-directory specified here to avoid a bug with tramp
-  (let ((default-directory "/"))
-    (pen-list2cmd args)))
-(defalias 'e/cmd 'pen-cmd)
-
-(defun pen-cmd-safe (&rest args)
-  ;; default-directory specified here to avoid a bug with tramp
-  (let ((default-directory "/"))
-    (pen-list2cmd-safe args)))
-
-;; pen-cip-string "yo -5 =yo yo \"YO YO\""
-;; (pen-snc (concat "printf -- \"%s\\n\" " "yo -5 =yo yo"))
-;; (pen-sn (concat "printf -- \"%s\\n\" " "yo -5 =yo yo") nil nil nil nil nil nil nil t nil "zsh")
-;; (pen-sn (concat "printf -- \"%s\\n\" " "yo -5 =yo yo") nil nil nil nil nil nil nil t nil "bash")
-;; (pen-sn "echo $SHELL" nil nil nil nil nil nil nil t nil "zsh")
-;; (pen-sn "echo $SHELL" nil nil nil nil nil nil nil t nil "bash")
-;; (shell-command-to-string (concat "printf -- \"%s\\n\" " "yo -5 =yo yo"))
-(defun pen-cip-string (s)
-  ;; (eval-string (concat "'(" (apply 'cmd-cip (s-split " " s)) ")"))
-  ;; Bash is important. This wont work with zsh
-  (eval-string (concat "'(" (apply 'cmd-cip (str2lines (pen-snc (concat "bash -c " (cmd (concat "printf -- \"%s\\n\" "  s)))))) ")"))
-  ;; (eval-string (concat "'(" (apply 'cmd-cip (str2lines (pen-snc (concat "printf -- \"%s\\n\" "  s)))) ")"))
-  )
-
 (defun test-emacs-default-shell-binary ()
   (interactive)
   (start-process "my-env-process" "*env*" "/usr/bin/env")
   (sleep 0.05)
   (switch-to-buffer "*env*"))
-
-;; (defvar test-cip-string
-;;   (pen-cip-string "yo -5 =yo yo"))
-
-(defun pen-cmd-f (&rest args)
-  "This uses e:cmd-nice-posix"
-  ;; default-directory specified here to avoid a bug with tramp
-  (let ((default-directory "/"))
-    ;; (pen-list2cmd-f (-filter 'identity args))
-    (pen-list2cmd-f (-filter 'identity args))))
-
-(defalias 'cmd-f 'pen-cmd-f)
 
 (defun multicmd (&rest commands)  
   (s-join " \";\" " (append
@@ -1284,7 +1171,7 @@ interpretation by shells, use `shell-quote-argument' for that."
 (defalias 'cmd-nice 'pen-cmd-nice)
 
 (defun tee (fp input)
-  (pen-sn (pen-cmd "tee" fp) input))
+  (pen-esn (pen-cmd "tee" fp) input))
 
 ;; TODO Make an e/awk1
 (defun sh/awk1 (&rest ss)
@@ -2588,6 +2475,7 @@ May use to generate code from comments."
 (require 'pen-engine)
 ;; Allow Pen.el to use a docker container containing Pen.el as its 'engine'.
 (require 'pen-quineserver)
+
 (if (inside-docker-p)
     (require 'pen-yasnippet))
 (require 'pen-filters)

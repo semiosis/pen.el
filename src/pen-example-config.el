@@ -247,7 +247,7 @@
         ;; (switch-to-buffer "*pen-banner*")
         (kill-buffer "*pen-banner*"))
 
-    (let ((b (new-buffer-from-string (pen-sn "pen-banner.sh -xterm|cat"))))
+    (let ((b (new-buffer-from-string (pen-esn "pen-banner.sh -xterm|cat"))))
       (with-current-buffer b
         ;; (new-buffer-from-string (pen-sn "pen-banner.sh|cat"))
 

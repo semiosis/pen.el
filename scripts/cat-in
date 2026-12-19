@@ -1,7 +1,7 @@
 #!/bin/bash
 export TTY
 
-. $SCRIPTS/lib/hs
+# . $SCRIPTS/lib/hs
 
 file="$1"
 test -f "$file" || exit 1

@@ -12,7 +12,7 @@
 
 (defun hs (name &rest body)
   "Function. Record the arguments into hs before running."
-  (pen-sn (concat "hist-save " (pen-q name) " " (mapconcat 'pen-q (mapcar 'str body) " "))))
+  (pen-esn (concat "hist-save " (pen-q name) " " (mapconcat 'pen-q (mapcar 'str body) " "))))
 
 (defun hg (name)
     (interactive (list (read-string-hist "hist-edit: ")))
@@ -49,7 +49,7 @@ Be mindful of quoting arguments correctly."
 
 (defmacro sh/tt (&rest body)
   `(let ((mylist ',body))
-     (string-equal (pen-sn (concat (quote-args "tt" ,@body) " && echo -n $?")) "0")))
+     (string-equal (pen-esnc (concat (quote-args "code-out" "tt" ,@body))) "0")))
 (defalias 'tt 'sh/tt)
 
 (defun current-function ()
@@ -67,12 +67,13 @@ Be mindful of quoting arguments correctly."
 
 (defmacro sh/test (&rest body)
   `(let ((mylist ',body))
-     (string-equal (pen-sn (concat (quote-args "test" ,@body) " && echo $?")) "0")))
+     ;; (string-equal (pen-sn (concat (quote-args "test" ,@body) " && echo $?")) "0")
+     (string-equal (pen-snc (concat (quote-args "code-out" "test" ,@body))) "0")))
 (defalias 'test 'sh/test)
 
-(defmacro pen-str (&rest body)
-  `(let ((mylist ',body))
-     (pen-sn (concat (quote-args ,@body))) "0"))
+;; (defmacro pen-str (&rest body)
+;;   `(let ((mylist ',body))
+;;      (pen-sn (concat (quote-args ,@body))) "0"))
 
 (defmacro echo (&rest body)
   `(pen-b echo ,@body))
@@ -83,7 +84,7 @@ Be mindful of quoting arguments correctly."
 
 (defmacro pen-bp (&rest body)
   "Pipe string into bash command. Return stdout."
-  `(pen-sn (concat (quote-args ,@(butlast body))) ,@(last body)))
+  `(pen-esn (concat (quote-args ,@(butlast body))) ,@(last body)))
 
 (defmacro bp-tty (&rest body)
   "Pipe string into bash command. Return stdout."
@@ -91,7 +92,7 @@ Be mindful of quoting arguments correctly."
 
 (defmacro bx-right (&rest body)
   "Evaluate the last argument and use as the last argument to shell script. Use the last lisp argument as the final argument to the preceding bash command."
-  `(pen-sn (concat (quote-args ,@(butlast body)) " " (pen-q (str ,@(last body))))))
+  `(pen-esn (concat (quote-args ,@(butlast body)) " " (pen-q (str ,@(last body))))))
 (defalias 'bxr 'bx-right)
 (defalias 'bl 'bx-right)
 
@@ -132,21 +133,21 @@ Be mindful of quoting arguments correctly."
 
 (defun aes (input)
   ;; This is dodgy. -nopad and -nosmake it dodgy. Never use in production
-  (pen-sn "openssl aes-128-cbc -K 61 -e -iv 61 -nopad -nosalt" input))
+  (pen-esn "openssl aes-128-cbc -K 61 -e -iv 61 -nopad -nosalt" input))
 
 (defun xxd (input)
-  (pen-sn "xxd -g1" input))
+  (pen-esn "xxd -g1" input))
 
 (defun sh/bs (input &optional chars)
   (if (not chars)
       (setq chars "\\"))
-  (pen-sn (concat "pen-bs " (pen-q chars)) input))
+  (pen-esn (concat "pen-bs " (pen-q chars)) input))
 
 (defun sh/hls (input pattern)
   (sh (concat "hls -r " pattern) input t))
 
 (defun udl (input)
-  (pen-sn "udl | chomp" input))
+  (pen-esn "udl | chomp" input))
 
 (defun sh/cat (&optional path input no_unminimise)
   "cat out a file, or write to one"
@@ -154,7 +155,7 @@ Be mindful of quoting arguments correctly."
       (setq path (pen-umn path)))
   (cond
    ((and (test-f path) input)
-    (pen-sn (concat "sponge " (pen-q path) " 2>/dev/null") input))
+    (pen-esn (concat "code-out sponge " (pen-q path)) input))
    ((test-f path)
     (pen-sn (concat "cat " (pen-q path) " 2>/dev/null") nil nil nil nil nil t))
    (t (error "Bad path"))))
@@ -253,7 +254,7 @@ at point instead."
 (defmacro s/cd (dir &rest body)
   "cd for current buffer then return after body is executed."
   (setq dir (pen-umn dir))
-  (pen-sn (concat "mkdir -p " (pen-q dir)))
+  (pen-esn (concat "mkdir -p " (pen-q dir)))
   `(progn (cd ,dir) ,@body (cd ,_pwd)))
 
 (cl-defun sh/cut (stdin &key d &key f)
@@ -263,7 +264,7 @@ at point instead."
   (if (not f)
       (setq f "1"))
   (s-preserve-trailing-whitespace  
-   (pen-sn (concat "cut -d " (pen-q d) " -f " (pen-q f) " 2>/dev/null") stdin)
+   (pen-esn (concat "cut -d " (pen-q d) " -f " (pen-q f) " 2>/dev/null") stdin)
    stdin))
 
 (cl-defun e/cut (stdin &key d &key f)
@@ -284,16 +285,16 @@ at point instead."
 
 (defun sh/u-rm-dirsuffix (nl-paths)
   "Ensures directories and only directories (excluding symbolic links) show a slash at the end."
-  (pen-sn "u rmdirsuffix " nl-paths))
+  (pen-esn "ux rmdirsuffix " nl-paths))
 (defalias 'rmds 'sh/u-rm-dirsuffix)
 
 (defun sh/u-dirsuffix (nl-paths)
   "Ensures directories and only directories (excluding symbolic links) show a slash at the end."
-  (pen-sn "u dirsuffix " nl-paths))
+  (pen-esn "ux dirsuffix " nl-paths))
 
 (defun sh/u-dirname (nl-paths)
   "For directory paths, returns unchanged. For paths, returns the path of the directory they are in."
-  (chomp (pen-sn "u dirname " nl-paths)))
+  (chomp (pen-esn "ux dirname " nl-paths)))
 (defalias 'cast-to-dirname 'sh/u-dirname)
 (defalias 'u/dn 'sh/u-dirname)
 (defalias 'c/dn 'sh/u-dirname)
@@ -301,36 +302,37 @@ at point instead."
 (cl-defun sh/rsync (src &optional dest)
   (if (not dest)
       (setq dest "")
-    (pen-sn (concat "rsync -rtlphx " (pen-q (sh/u-dirsuffix src)) (pen-q (sh/u-rmdirsuffix dest))))))
+    (pen-esn (concat "rsync -rtlphx " (pen-q (sh/u-dirsuffix src)) (pen-q (sh/u-rmdirsuffix dest))))))
 (defalias 'sh/rs 'sh/rsync)
 
 (defun sh/get-shebang (path)
-  (pen-sn (concat "get-shebang " (pen-q path) " | chomp 2>/dev/null")))
+  (pen-esn (concat "get-shebang " (pen-q path) " | chomp 2>/dev/null")))
 (defalias 'get-shebang 'sh/get-shebang)
 
 (defun sh/repeat-string (times string)
-  (pen-sn (concat "s rs " (pen-q (str times))) string))
+  (pen-esn (concat "s rs " (pen-q (str times))) string))
 (defalias 'sh/rps 'sh/repeat-string)
 
 (defun sh/grep (pattern input &optional options)
-  (pen-sn (concat "grep " options " " (pen-q pattern) " 2>/dev/null") input))
+  (pen-esn (concat "grep " options " " (pen-q pattern) " 2>/dev/null") input))
 
 (defun sh/glob-grep (pattern input)
-  (pen-sn (concat "glob-grep " (pen-q pattern) " 2>/dev/null") input))
+  (pen-esn (concat "glob-grep " (pen-q pattern) " 2>/dev/null") input))
 
 (defun curl (url &optional cache-result)
   (if cache-result
-      (pen-sn (concat "ocif -i curl " (pen-q url) " 2>/dev/null"))
-    (pen-sn (concat "curl " (pen-q url) " 2>/dev/null"))))
+      (pen-esn (concat "2dn ocif -i curl " (pen-q url)))
+    (pen-esn (concat "2dn curl " (pen-q url)))))
 
 (defun rb (command)
-  (pen-sn (concat "rb " (pen-q command) " 2>/dev/null")))
+  (pen-esn (concat "2dn rb " (pen-q command))))
 
 (defmacro globm (&rest pattern)
   `(pen-b glob -b ,@pattern 2>/dev/null))
 
+;; What was the ca script?
 (defun ca (pattern &optional dir)
-  (pen-sn (concat "ca " (pen-q pattern) " 2>/dev/null") nil (pen-umn dir)))
+  (pen-esn (concat "2dn ca " (pen-q pattern)) nil (pen-umn dir)))
 
 (defmacro bds (stdin &rest body)
   "Save to named file on disk. (ds value key)"
@@ -347,10 +349,10 @@ at point instead."
 (defalias 'gs 'bgs)
 
 (defun s/awk1 (s)
-  (pen-sn "awk 1" s))
+  (pen-esn "awk 1" s))
 (defun s/cat-awk1 (path &optional dir)
   (setq path (pen-umn path))
-  (pen-sn (concat "cat " (pen-q path) " | awk 1" " 2>/dev/null") nil dir))
+  (pen-esn (concat "2dn cat " (pen-q path) " | awk 1") nil dir))
 
 (defun e/cat (&optional path input no_unminimise maxbyte)
   "cat out a file, or write to one"
@@ -371,7 +373,7 @@ at point instead."
 (defun s/sort (path &optional dir)
   "sort out a file"
   (setq path (pen-umn path))
-  (pen-sn (consort "sort " (pen-q path) " 2>/dev/null") nil dir))
+  (pen-esn (consort "2dn sort " (pen-q path)) nil dir))
 (defalias 'sh/cat 's/cat)
 (defalias 'sh/cat-file 's/cat)
 (defalias 'sh/cat-awk1 's/cat-awk1)
@@ -382,44 +384,44 @@ at point instead."
 (defalias 'cat 's/cat)
 
 (defun /bn (path &optional dir)
-  (pen-sn (concat "basename " (pen-q path) " 2>/dev/null | chomp") nil dir))
+  (pen-esn (concat "2dn basename " (pen-q path) " | chomp") nil dir))
 (defalias 's/bn '/bn)
 
 (require 'eshell)
 (defalias 'basename 'eshell/basename)
 
 (defun /dn (path &optional dir)
-  (pen-sn (concat "dirname " (pen-q path) " 2>/dev/null | chomp") nil dir))
+  (pen-esn (concat "2dn dirname " (pen-q path) " | chomp") nil dir))
 
 (defun udn (paths &optional dir)
-  (pen-sn (concat "u dn | chomp") paths dir))
+  (pen-esn (concat "2dn ux dn | chomp") paths dir))
 
 (defun e/dn (paths &optional dir)
   (mapcar (lambda (path) (file-name-directory path)) (split-string paths "\n")))
 (defalias 'dn 'e/dn)
 
 (defun /rp (path &optional dir)
-  (pen-sn (concat "realpath " (pen-q path) " 2>/dev/null | chomp") nil dir))
+  (pen-esn (concat "2dn realpath " (pen-q path) " | chomp") nil dir))
 (defalias 's/rp '/rp)
 
 (defun /ext (path)
-  (pen-sn (concat "ext " (pen-q path) " 2>/dev/null | chomp")))
+  (pen-esn (concat "2dn ext " (pen-q path) " | chomp")))
 
 (defun /mant (path)
-  (pen-sn (concat "mant " (pen-q path) " 2>/dev/null | chomp")))
+  (pen-esn (concat "2dn mant " (pen-q path) " | chomp")))
 
 (defun /mkdir-p (path)
-  (pen-sn (concat "mkdir -p " (pen-q path))))
+  (pen-esn (concat "mkdir -p " (pen-q path))))
 (defalias 's/mkdir-p '/mkdir-p)
 (defalias 'mkdir-p '/mkdir-p)
 
 (defun sh/git-hash (stdin)
-  (pen-sn "git hash-object -w --stdin | chomp" stdin))
+  (pen-esn "git hash-object -w --stdin | chomp" stdin))
 (defalias 'git-hash 'sh/git-hash)
 
 (defun sh/format-json (stdin)
   "Formats the json."
-  (pen-sn "python -m json.tool" stdin))
+  (pen-esn "python -m json.tool" stdin))
 
 (defun string-head (s)
   (car (split-string pen-str "\n")))
@@ -535,12 +537,14 @@ at point instead."
 (defun recent-git ()
   (interactive)
   ;; (pen-nw "hsqf git")
-  (eshell-run-command (fz (pen-mnm (pen-sn "hsqc git")))))
+  (eshell-run-command (fz (pen-mnm (pen-esn "hsqc git"))
+                          nil nil "Recent git: ")))
 
 (defun recent-hsq ()
   (interactive)
   ;; (pen-nw "hsqf git")
-  (eshell-run-command (fz (pen-mnm (pen-sn "hsqc hsqc")))))
+  (eshell-run-command (fz (pen-mnm (pen-esn "hsqc hsqc"))
+                          nil nil "Recent hsq: ")))
 
 (defun fun (path)
   (interactive (list (read-string "path:")))
@@ -548,7 +552,7 @@ at point instead."
 
   (if (string-empty-p path) (setq path "defaultval"))
 
-  (let ((result (chomp (pen-sn (concat "pen-ci yt-list-playlist-urls " (pen-q path))))))
+  (let ((result (chomp (pen-esn (concat "pen-ci yt-list-playlist-urls " (pen-q path))))))
     (if (called-interactively-p 'any)
         ;; (message result)
         (new-buffer-from-string result)

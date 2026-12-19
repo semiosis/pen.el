@@ -4,4 +4,8 @@
 import sys
 import textwrap
 
+# Rather than preserving line beginnings,
+# this just joins all the lines, and wraps the whole file.
+# So maybe I would want "fold -w" instead.
+
 print(textwrap.fill(sys.stdin.read(), int(sys.argv[1])))
