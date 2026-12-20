@@ -26,7 +26,7 @@
   (if (gui-p)
       (let ((res (apply proc (list prompt))))
         res)
-    (let ((res (snc (cmd "code-out" "tpop-yn" prompt))))
+    (let ((res (esnc (cmd "code-out" "tpop-yn" prompt))))
       (equalp "0" res))))
 (advice-add 'y-or-n-p :around #'y-or-n-p-around-advice)
 ;; (advice-remove 'y-or-n-p #'y-or-n-p-around-advice)

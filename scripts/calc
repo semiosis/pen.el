@@ -20,8 +20,17 @@ export TTY
 
 if test "$#" -eq 0; then
     USE_RLWRAP=y
-    # THis is necessary because rlwrap doesn't like vim opening in the same TTY
+    # This is necessary because rlwrap doesn't like vim opening in the same TTY
     export PAGER=sps-v
+fi
+    env | tv &>/dev/null
+
+if [[ $INSIDE_EMACS == *,comint ]]; then
+    if test "$SOCKET" = DEFAULT; then
+        export PAGER=pinpager
+    elif test "$SOCKET" = pen-emacsd-1; then
+        export PAGER=pin1pager
+    fi
 fi
 
 wr_args=()

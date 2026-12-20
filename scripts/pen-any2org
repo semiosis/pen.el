@@ -53,7 +53,7 @@ if ! test -f "$newfp"; then
 
         pdf) {
             echo "Opening https://pdf2md.morethan.io/" 1>&2
-            chrome "https://pdf2md.morethan.io/"
+            ff "https://pdf2md.morethan.io/"
             zcd .
         }
         ;;

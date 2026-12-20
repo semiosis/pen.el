@@ -1,0 +1,11 @@
+#!/bin/bash
+export TTY
+
+# . $SCRIPTS/lib/hs
+
+unset INSIDE_EMACS
+
+input_fp="$(cat | tfsha)"
+
+# use pen1 pen-e -E-tcp "(e/sps)"
+use pendefault pen-e -E-tcp "(find-file $(aqf "$input_fp"))"

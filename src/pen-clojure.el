@@ -806,7 +806,7 @@ the namespace in the Clojure source buffer"
 
 (comment
  (defun y-or-n-p (prompt)
-   (let ((res (snc (cmd "code-out" "tpop-yn" prompt))))
+   (let ((res (esnc (cmd "code-out" "tpop-yn" prompt))))
      (equalp "0" res))))
 
 (defun cider-project-type (&optional project-dir)

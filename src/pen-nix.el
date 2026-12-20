@@ -381,7 +381,8 @@ at point instead."
 (defalias 'cat-file 's/cat)
 (defalias 'cat-awk1 's/cat-awk1)
 (defalias 'awk1 's/awk1)
-(defalias 'cat 's/cat)
+;; (defalias 'cat 's/cat)
+(defalias 'cat 'e/cat)
 
 (defun /bn (path &optional dir)
   (pen-esn (concat "2dn basename " (pen-q path) " | chomp") nil dir))
