@@ -460,12 +460,15 @@ fi
 
 pen-ensure-deps
 
+(
+export SOCKET=DEFAULT
 if test -n "$DISPLAY" && test "$PEN_USE_GUI" = y; then
     runclient -c -a "" "$@"
 else
     # Start a fake X for the clipboard
     runclient -a "" -t "$@"
 fi
+)
 
 # Now force a display variable and start the fake x server
 test -n "$DISPLAY" || export DISPLAY=:0

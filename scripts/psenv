@@ -1,0 +1,12 @@
+#!/bin/bash
+export TTY
+
+# . $SCRIPTS/lib/hs
+
+pid="$1"
+test -n "$pid" || {
+    pid="$(ps -ef | fz | s field 2)"
+}
+test -n "$pid" || exit 1
+
+tr '\0' '\n' < "/proc/$pid/environ" | pavs

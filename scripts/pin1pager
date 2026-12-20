@@ -8,4 +8,4 @@ unset INSIDE_EMACS
 input_fp="$(cat | tfsha)"
 
 # use pen1 pen-e -E-tcp "(e/sps)"
-use pen1 pen-e -E-tcp "(find-file $(aqf "$input_fp"))"
+use pen1 pen-e -E-tcp "(find-file-read-only $(aqf "$input_fp"))"

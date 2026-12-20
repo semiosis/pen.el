@@ -23,7 +23,6 @@ if test "$#" -eq 0; then
     # This is necessary because rlwrap doesn't like vim opening in the same TTY
     export PAGER=sps-v
 fi
-    env | tv &>/dev/null
 
 if [[ $INSIDE_EMACS == *,comint ]]; then
     if test "$SOCKET" = DEFAULT; then

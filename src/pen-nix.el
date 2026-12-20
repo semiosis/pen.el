@@ -581,4 +581,9 @@ at point instead."
       (if url
           (lg-eww url)))))
 
+(defun psenv (&optional pid)
+  (interactive (list (pen-esnc "s field 2" (fz (pen-esnc "ps -ef | sed 1d")
+                                               nil nil "psenv <pid>: "))))
+  (etv (pen-snc (cmd "psenv" pid))))
+
 (provide 'pen-nix)
