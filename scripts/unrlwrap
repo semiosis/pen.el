@@ -1,0 +1,20 @@
+#!/bin/bash
+export TTY
+
+. $SCRIPTS/lib/hs
+
+# Need a prompt pattern for expect to look for
+
+prompt_re="$1"
+shift
+
+CMD="$(cmd "$@")"
+: ${CMD:="$(cmd "$@")"}
+
+# TODO Make a "named" window tmux session for scripting
+
+# TODO Make a script to return the ID of a tmux window in the named window tmux session from its name and create the window if it doesn't yet exist
+
+# TODO Make a e:tm expect command to wait for the prompt
+
+x -allowtm

@@ -10,6 +10,9 @@ export TTY
 # needed in calculations.
 # First, let’s install calc via apt-get and sudo:
 
+# TODO Extend the calc repl to make a command to show the examples
+# /usr/share/doc/apcalc/examples/
+
 # EXAMPLE:
 # ; x=2
 # ; y=3

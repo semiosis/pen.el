@@ -479,6 +479,8 @@ display values."
                          ("h" #'haskell-interactive-switch "haskell")
                          ;; ("i" #'ielm "ielm")
                          ("c" (df repl-clisp (term "clisp")) "clisp")
+                         ("C" (df apcalc (eshell-run-command "calc")) "apcalc")
+                         ("a" (df apcalc (eshell-run-command "calc")) "apcalc")
                          ("e" #'ielm "ielm")
                          ("b" #'eshell/bash "shell (bash)")
                          ("z" #'eshell/zsh "shell (zsh)")

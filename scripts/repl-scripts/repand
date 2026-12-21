@@ -1,6 +1,9 @@
 #!/bin/bash
 export TTY
 
+# Repand (REPL-AND), really is meant to be combine REPLs together
+# With a command "handling" priority.
+
 # This provides a "super REPL" to control/mange other repls through a single repl.
 # Should each underlying REPL have its own tmux window?
 # Is a full tty needed?
@@ -12,6 +15,8 @@ export TTY
 # Use this:
 # pen-tm pane-repl -t "%302"
 
+# Instead of a "repand" session, make a script that has "named windows"
+# TODO Make a script to return the ID of a tmux window in the named window tmux session from its name and create the window if it doesn't yet exist
 tmsessionname=repand
 if ! pen-tm session-exists "$tmsessionname"; then
     shell="zsh"
