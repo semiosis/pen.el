@@ -38525,7 +38525,7 @@ The victory is in Jesus.
 
 ** Journal <2026-12-24 Thu 21:52>
 
-Self-control evidently is important to have in resisting the devil (*[[https://www.biblegateway.com/passage/?search=Proverbs%2025%3A28&version=ESV][Proverbs 25:28]]*). The fruit of the Spirit is the fruit of believing. And because self-control is a fruit of the Spirit, I think the way to get self-control is by having faith. Having faith in God and in Jesus Christ and His word is an important aspect of submitting to God (*[[https://www.biblegateway.com/passage/?search=James%204%3A7-8&version=ESV][James 4:7-8]]*, *[[https://www.biblegateway.com/passage/?search=Romans%2010%3A12-21&version=ESV][Romans 10:12-21]]*) which is important to be doing when resistind the devil:
+Self-control evidently is important to have in resisting the devil (*[[https://www.biblegateway.com/passage/?search=Proverbs%2025%3A28&version=ESV][Proverbs 25:28]]*). The fruit of the Spirit is the fruit of believing. And because self-control is a fruit of the Spirit, I think the way to get self-control is by having faith. Having faith in God and in Jesus Christ and His word (actually having faith that He is who He claims to be and who God says He is, and trusting also what He has said and done, and trusting in and getting to know God's word generally throughout Scripture and understanding correctly) is an important aspect of submitting to God (*[[https://www.biblegateway.com/passage/?search=James%204%3A7-8&version=ESV][James 4:7-8]]*, *[[https://www.biblegateway.com/passage/?search=Romans%2010%3A12-21&version=ESV][Romans 10:12-21]]*) which is important to be doing when resistind the devil:
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=James%204%3A7-8&version=ESV][James 4:7-8]]* - Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw near to God, and he will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. (ESV)
@@ -38542,3 +38542,18 @@ Self-control evidently is important to have in resisting the devil (*[[https://w
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=Galatians%205%3A18-25&version=ESV][Galatians 5:18-25]]* - But if you are led by the Spirit, you are not under the law. Now the works of the flesh are evident: sexual immorality, impurity, sensuality, idolatry, sorcery, enmity, strife, jealousy, fits of anger, rivalries, dissensions, divisions, envy, drunkenness, orgies, and things like these. I warn you, as I warned you before, that those who do such things will not inherit the kingdom of God. But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control; against such things there is no law. And those who belong to Christ Jesus have crucified the flesh with its passions and desires. If we live by the Spirit, let us also walk by the Spirit. (ESV)
 #+END_QUOTE
+
++ [[https://biblehub.com/interlinear/romans/10-17.htm][Romans 10:17]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek     | Translation | Grammar |
+    |--------------+-----------------+-----------+-------------+---------|
+    | [[strongs:G686][G686]]         | ara             | ἄρα       | So          | [[https://biblehub.com/grammar/conj.htm][Conj]]    |
+    | [[strongs:G3588][G3588]]        | hē              | ἡ         | -           | [[https://biblehub.com/grammar/art-nfs.htm][Art-NFS]] |
+    | [[strongs:G4102][G4102]]        | pistis          | πίστις    | faith [is]  | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]   |
+    | [[strongs:G1537][G1537]]        | ex              | ἐξ        | by          | [[https://biblehub.com/grammar/prep.htm][Prep]]    |
+    | [[strongs:G189][G189]]         | akoēs           | ἀκοῆς ,   | hearing     | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]   |
+    | [[strongs:G3588][G3588]]        | hē              | ἡ         | -           | [[https://biblehub.com/grammar/art-nfs.htm][Art-NFS]] |
+    | [[strongs:G1161][G1161]]        | de              | δὲ        | moreover    | [[https://biblehub.com/grammar/conj.htm][Conj]]    |
+    | [[strongs:G189][G189]]         | akoē            | ἀκοὴ      | hearing     | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]   |
+    | [[strongs:G1223][G1223]]        | dia             | διὰ       | by [the]    | [[https://biblehub.com/grammar/prep.htm][Prep]]    |
+    | [[strongs:G4487][G4487]]        | rhēmatos        | ῥήματος   | word        | [[https://biblehub.com/grammar/n-gns.htm][N-GNS]]   |
+    | [[strongs:G5547][G5547]]        | Christou        | Χριστοῦ . | of Christ   | [[https://biblehub.com/grammar/n-gms.htm][N-GMS]]   |
