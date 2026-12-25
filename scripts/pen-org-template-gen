@@ -176,10 +176,17 @@ case "$interp" in
     }
     ;;
 
-    quote) {
+    QUOTE|quote) {
         echo "#+BEGIN_QUOTE"
         cat "$input_fp" | postprocess
         echo -n "#+END_QUOTE"
+    }
+    ;;
+
+    VERSE|verse) {
+        echo "#+BEGIN_VERSE"
+        cat "$input_fp" | postprocess
+        echo -n "#+END_VERSE"
     }
     ;;
 

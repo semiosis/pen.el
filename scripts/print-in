@@ -3,9 +3,24 @@ export TTY
 
 # . $SCRIPTS/lib/hs
 
+while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
+    "") { shift; }; ;;
+    -e) {
+        eval_escapes=y
+        shift
+    }
+    ;;
+
+    *) break;
+esac; done
+
 text="$1"
 shift
 
 test "$#" -gt 0 || exit 1
 
-printf -- "%s" "$text" | "$@"
+if test "$eval_escapes" = "y"; then
+    echo -en "$text" | "$@"
+else
+    printf -- "%s" "$text" | "$@"
+fi

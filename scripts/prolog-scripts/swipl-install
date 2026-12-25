@@ -1,0 +1,16 @@
+#!/bin/bash
+export TTY
+# shopt -s nullglob # use for 'for' loops but not for 'ls', 'grep'
+
+# . $SCRIPTS/lib/hs
+
+test -d /root/repos/SWI-Prolog/swipl-devel || (
+mkdir -p /root/repos/SWI-Prolog
+cd /root/repos/SWI-Prolog
+git clone --recurse-submodules https://github.com/SWI-Prolog/swipl-devel
+cd swipl-devel
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=$HOME -DCMAKE_BUILD_TYPE=PGO -G Ninja ..
+ninja
+)

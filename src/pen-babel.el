@@ -328,9 +328,10 @@ block."
 (defun org-babel-change-block-type ()
   (interactive)
   (cond ((or (org-in-src-block-p)
-             (org-in-block-p '("src" "example" "verbatim" "clocktable" "quote")))
+             (org-in-block-p '("src" "example" "verbatim" "clocktable" "quote" "verse")))
          (progn
            (call-interactively 'org-babel-raise)
+           ;; Don't use a hydra. Just use regular bindings
            (call-interactively 'hydra-org-template/body)))
         (t
          (self-insert-command 1))))

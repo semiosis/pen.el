@@ -24,7 +24,10 @@ if is_stdout_pipe; then
     envq "$@" | awk 1
 else
     # envq "$@" | awk 1 | hls nearblack 1>&2
-    { echo -n "dio: "; envq -j "$@"; } | awk 1 | sed 's/ \+$//' | vimcat | cat 1>&2
+    output="$(envq -j "$@")"
+    if test -n "$output"; then
+        { echo -n "dio: "; printf -- "%s" "$output"; } | awk 1 | sed 's/ \+$//' | vimcat | cat 1>&2
+    fi
 fi
 
 # 'envq' -f 'DEBUG' 'BORDER' 'FAST' 'NOEMACS' 'NO_CI' | cat

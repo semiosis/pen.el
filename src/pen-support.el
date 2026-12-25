@@ -1226,7 +1226,8 @@ This also exports PEN_PROMPTS_DIR, so lm-complete knows where to find the .promp
     (shell-command-to-string
      (format "nostderr %s %s"
              (if stdin
-                 (cmd "print-in" stdin)
+                 ;; Eval the escapes because cmd produces escapes in stdin
+                 (cmd "print-in" "-e" stdin)
                "")
              command))))
 

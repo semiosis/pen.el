@@ -1,9 +1,9 @@
 #!/usr/bin/env swipl
 
 % initialization(:Goal, +When)
-:- initialization(main, main).
+:- initialization(mainf, main).
 
-main() :-
+mainf() :-
     write('Hello World').
 
 % :- initialization(:Goal)
