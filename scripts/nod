@@ -8,9 +8,49 @@ sn="$(basename -- "$0")"
 # Expand getopts arguments
 eval "set -- $(gop "l1nam:" "$@")"
 
+export ANNOTATED=y
+
 case "$sn" in
-    nodl) {
+    nd) {
+        export NOEMACS=y
+        export DECORATED=y
+    }
+    ;;
+
+    ndr) {
+        export NOEMACS=y
+        export DECORATED=y
+        export NUMBERED=y
+    }
+    ;;
+
+    ndl) {
+        export NOEMACS=y
         export WITH_LINKS=y
+        export DECORATED=y
+    }
+    ;;
+
+    nodr) {
+        export NOEMACS=y
+        export ONELINED=y
+        export DECORATED=y
+        export NUMBERED=y
+    }
+    ;;
+
+    nod) {
+        export NOEMACS=y
+        export ONELINED=y
+        export DECORATED=y
+    }
+    ;;
+
+    nodl) {
+        export NOEMACS=y
+        export WITH_LINKS=y
+        export ONELINED=y
+        export DECORATED=y
     }
     ;;
 
@@ -46,4 +86,5 @@ while [ $# -gt 0 ]; do opt="$1"; case "$opt" in
     *) break;
 esac; done
 
-nem onelined decorated wan "$@"
+# nem onelined decorated wan "$@"
+"$@"

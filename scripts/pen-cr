@@ -1686,13 +1686,17 @@ case "$fnspec" in
     }
     ;;
 
-    *.pl) {
-        langdetect="$(cat "$fp" | emacs-detect-lang)"
-        if test -n "$langdetect"; then
-            echo "$langdetect detected for $fp" | hls orange 1>&2
+    *.pl|*.pro) {
+        if test "$fnspec" = prolog; then
+            langdetect=prolog
         else
-            if pen-yn "prolog?"; then
-                langdetect=prolog
+            langdetect="$(cat "$fp" | emacs-detect-lang)"
+            if test -n "$langdetect"; then
+                echo "$langdetect detected for $fp" | hls orange 1>&2
+            else
+                if pen-yn "prolog?"; then
+                    langdetect=prolog
+                fi
             fi
         fi
 

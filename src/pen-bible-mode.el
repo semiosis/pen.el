@@ -2186,7 +2186,7 @@ produced by `bible-mode-exec-diatheke'. Outputs text to active buffer with prope
 ;; The memoization doesn't seem to work at all.
 (defun nbd-ebible-m (module iref)
   ;; (pen-snc (concat (cmd "ocif" "nbd" "ebible" "-m" module iref) " | cat"))
-  (pen-snc (concat (pen-cmd "ocif" "nbd" "ebible" "-m" module iref) " | cat")))
+  (pen-esnc (concat (pen-cmd "ocif" "nbd" "ebible" "-m" module iref) " | cat")))
 
 (comment
  (nbd-ebible-m "ESV" "Genesis 8:1"))

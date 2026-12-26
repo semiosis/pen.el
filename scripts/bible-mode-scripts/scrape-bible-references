@@ -137,7 +137,9 @@ perlbookre="$(ocif pen-els list-bible-book-titles-lines | pen-sort line-length |
     else
         cat
     fi
-} | uniqnosort | sed '/^..$/d' | pen-sort line-length-desc | {
+# This broke "echo Pp 1:18 | scrape-bible-references" so I disabled it:
+# } | uniqnosort | sed '/^..$/d' | pen-sort line-length-desc | {
+} | uniqnosort | pen-sort line-length-desc | {
     # # Interesting. I can't use spinner-stop here because
     # # pipelines start all chained subshells immediately.
     # # Even using 'soak' won't delay it if it's in a preceedingly chained

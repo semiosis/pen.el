@@ -68,7 +68,7 @@ if test "$INT_SCRIPT_ARG_FORMAT" = ref || { printf -- "%s\n" "$arg_s" | grep -q 
 
     IFS="
     "
-    enumerate-bible-verse-refs "$arg_s" | awk1 | {
+    eval "enumerate-bible-verse-refs $arg_s" | awk1 | {
         while IFS="$IFS" read -r ref; do
             (
             exec 0</dev/null

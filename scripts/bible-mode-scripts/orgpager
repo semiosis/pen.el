@@ -27,4 +27,5 @@ else
 fi
 
 exec <&1
-nvc emacs --color=never -nw -Q --eval "(progn (setq-default mode-line-format nil) (find-file \"$input_fp\") (mapcar 'call-interactively '(org-mode visual-line-mode menu-bar-mode)))"
+# nvc emacs --color=never -nw -Q --eval "(progn (setq-default mode-line-format nil) (find-file \"$input_fp\") (mapcar 'call-interactively '(org-mode visual-line-mode menu-bar-mode)))"
+nvt emacs --color=never -nw -Q --eval "(progn (setq-default mode-line-format nil) (find-file \"$input_fp\") (mapcar 'call-interactively '(org-mode visual-line-mode menu-bar-mode)))"

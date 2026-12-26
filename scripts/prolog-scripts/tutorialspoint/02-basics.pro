@@ -1,5 +1,7 @@
 #!/usr/bin/env swipl
 
+%% https://www.tutorialspoint.com/prolog/prolog_basics.htm
+
 % initialization(:Goal, +When)
 :- initialization(main, main).
 

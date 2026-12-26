@@ -6,4 +6,7 @@ export TTY
 # enumerate-bible-verse-refs Romans 12:9-21
 test "$#" -gt 0 || exit 1
 
+# cmd "$@" | tv &>/dev/null
+eval "set -- $(cmd "$@" | sed "s/'Pp'/'Phil'/g")"
+
 /usr/bin/diatheke -b KJV -k "$@" | mcut -d ': ' -f 1 | sed '$d' | pavs
