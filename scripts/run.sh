@@ -104,6 +104,16 @@ if test -f ~/.pen/pen.yaml; then
     ln -sf ~/.pen/pen.yaml /tmp/pen.yaml
 fi
 
+if test -f $HOME/.emacs.d/host/pen.el/config/swiplrc; then
+    swiplrc_fp=$HOME/.emacs.d/host/pen.el/config/swiplrc
+elif test -f $HOME/.emacs.d/pen.el/config/swiplrc; then
+    swiplrc_fp=$HOME/.emacs.d/pen.el/config/swiplrc
+fi
+
+if test -f "$swiplrc_fp"; then
+    ln -sf "$swiplrc_fp" ~/.swiplrc
+fi
+
 if test -d ~/.pen/documents/notes; then
     rm -rf ~/notes
     ln -sf ~/.pen/documents/notes ~/
