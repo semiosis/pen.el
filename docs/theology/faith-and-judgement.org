@@ -94,15 +94,15 @@ In trusting Jesus and His words, we are led by Him. And it's *very* important th
 #+END_QUOTE
 
 #+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=Luke%2016%3A15&version=ESV][Luke 16:15]]* - And he said to them, You are those who justify yourselves before men, but God knows your hearts. For what is exalted among men is an abomination in the sight of God. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=John%2010%3A25-26&version=ESV][John 10:25-26]]* - Jesus answered them, I told you, and you do not believe. The works that I do in my Father's name bear witness about me, but you do not believe because you are not part of my flock. (ESV)
 #+END_QUOTE
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=John%2016%3A2-3&version=ESV][John 16:2-3]]* - They will put you out of the synagogues. Indeed, the hour is coming when whoever kills you will think he is offering service to God. And they will do these things *because they have not known the Father, nor me.* (ESV)
-#+END_QUOTE
-
-#+BEGIN_QUOTE
-  *[[https://www.biblegateway.com/passage/?search=John%203%3A3&version=ESV][John 3:3]]* - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. (ESV)
 #+END_QUOTE
 
 Father God's commandment for us is to hold faith (actively be trusting) in the name of Jesus Christ His Son and love one another as we've been commanded to (*[[https://www.biblegateway.com/passage/?search=Matthew%2022%3A36-40&version=ESV][Matthew 22:36-40]]*, *[[https://www.biblegateway.com/passage/?search=1%20John%205%3A2&version=ESV][I John 5:2]]*) and this commandment is eternal life (*[[https://www.biblegateway.com/passage/?search=John%2012%3A44-50&version=ESV][John 12:44-50]]*, *[[https://www.biblegateway.com/passage/?search=Luke%2010%3A25-28&version=ESV][Luke 10:25-28]]*), and God helps us to fulfill this (*[[https://www.biblegateway.com/passage/?search=Romans%208%3A3-4&version=ESV][Romans 8:3-4]]*). As we by faith that loves God's word obey Jesus Christ for a sincere love of our family in Christ (*[[https://www.biblegateway.com/passage/?search=1%20Peter%201%3A22&version=ESV][I Peter 1:22]]*), God sanctifies us to love Him with our whole heart (*[[https://www.biblegateway.com/passage/?search=Romans%206%3A22&version=ESV][Romans 6:22]]*, *[[https://www.biblegateway.com/passage/?search=Deuteronomy%2030%3A6&version=ESV][Deuteronomy 30:6]]*):
@@ -414,6 +414,10 @@ What does Jesus mean here by "tasting/seeing death" (*[[https://www.biblegateway
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=1%20Corinthians%2015%3A55-56&version=ESV][I Corinthians 15:55-56]]* - O death, where is your victory? O death, where is your sting? The sting of death is sin, and the power of sin is the law. (ESV)
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+  *[[https://www.biblegateway.com/passage/?search=John%203%3A3&version=ESV][John 3:3]]* - Jesus answered him, Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God. (ESV)
 #+END_QUOTE
 
 A person is saved through faith in Jesus Christ and this means that they have become lovingly, trutingly obedient to Him:
@@ -8198,27 +8202,31 @@ so they are most suredly going to hell)
 no matter where in God's creation a person might find themselves presently. Rather, a person should whereever they find themselves be having faith in Jesus Christ and His resurrection, that Jesus Christ rose from the dead, and be confessing Him with their mouth, that He is Lord.
 That person believing in Jesus Christ in the heart has an assurance that things will work out (that they will be saved/are being saved) if they have that faith in Jesus Christ in their heart, confessing Jesus Christ with their mouth. This is how I'm presently interpretting these verses:
 
-+ [[https://biblehub.com/interlinear/romans/10-6.htm][Romans 10:6]] (Interlinear) ::  - (G3588 hē)
-    but (G1161 de)
-    of (G1537 ek)
-    faith (G4102 pisteōs)
-    righteousness (G1343 dikaiosynē)
-    thus (G3779 houtōs)
-    speaks (G3004 legei)
-    not (G3361 Mē)
-    You should say (G3004 eipēs)
-    in (G1722 en)
-    the (G3588 tē)
-    heart (G2588 kardia)
-    of you (G4771 sou)
-    Who (G5101 Tis)
-    will ascend (G305 anabēsetai)
-    into (G1519 eis) - (G3588 ton)
-    heaven (G3772 ouranon)
-    that (G3778 tout’)
-    is (G1510 estin)
-    Christ (G5547 Christon)
-    to bring down (G2609 katagagein)
++ [[https://biblehub.com/interlinear/romans/10-6.htm][Romans 10:6]] (Interlinear) :: 
+    | Strongs Code | Transliteration | Greek        | Translation    | Grammar  |
+    |--------------+-----------------+--------------+----------------+----------|
+    | [[strongs:G3588][G3588]]        | hē              | ἡ            | -              | [[https://biblehub.com/grammar/art-nfs.htm][Art-NFS]]  |
+    | [[strongs:G1161][G1161]]        | de              | δὲ           | but            | [[https://biblehub.com/grammar/conj.htm][Conj]]     |
+    | [[strongs:G1537][G1537]]        | ek              | ἐκ           | of             | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G4102][G4102]]        | pisteōs         | πίστεως      | faith          | [[https://biblehub.com/grammar/n-gfs.htm][N-GFS]]    |
+    | [[strongs:G1343][G1343]]        | dikaiosynē      | δικαιοσύνη , | righteousness  | [[https://biblehub.com/grammar/n-nfs.htm][N-NFS]]    |
+    | [[strongs:G3779][G3779]]        | houtōs          | οὕτως        | thus           | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G3004][G3004]]        | legei           | λέγει :      | speaks         | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]] |
+    | [[strongs:G3361][G3361]]        | Mē              | Μὴ           | not            | [[https://biblehub.com/grammar/adv.htm][Adv]]      |
+    | [[strongs:G3004][G3004]]        | eipēs           | εἴπῃς        | You should say | [[https://biblehub.com/grammar/v-asa-2s.htm][V-ASA-2S]] |
+    | [[strongs:G1722][G1722]]        | en              | ἐν           | in             | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G3588][G3588]]        | tē              | τῇ           | the            | [[https://biblehub.com/grammar/art-dfs.htm][Art-DFS]]  |
+    | [[strongs:G2588][G2588]]        | kardia          | καρδίᾳ       | heart          | [[https://biblehub.com/grammar/n-dfs.htm][N-DFS]]    |
+    | [[strongs:G4771][G4771]]        | sou             | σου ,        | of you         | [[https://biblehub.com/grammar/ppro-g2s.htm][PPro-G2S]] |
+    | [[strongs:G5101][G5101]]        | Tis             | Τίς          | Who            | [[https://biblehub.com/grammar/ipro-nms.htm][IPro-NMS]] |
+    | [[strongs:G305][G305]]         | anabēsetai      | ἀναβήσεται   | will ascend    | [[https://biblehub.com/grammar/v-fim-3s.htm][V-FIM-3S]] |
+    | [[strongs:G1519][G1519]]        | eis             | εἰς          | into           | [[https://biblehub.com/grammar/prep.htm][Prep]]     |
+    | [[strongs:G3588][G3588]]        | ton             | τὸν          | -              | [[https://biblehub.com/grammar/art-ams.htm][Art-AMS]]  |
+    | [[strongs:G3772][G3772]]        | ouranon         | οὐρανόν ?    | heaven         | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]    |
+    | [[strongs:G3778][G3778]]        | tout’           | τοῦτ’        | that           | [[https://biblehub.com/grammar/dpro-nns.htm][DPro-NNS]] |
+    | [[strongs:G1510][G1510]]        | estin           | ἔστιν ,      | is             | [[https://biblehub.com/grammar/v-pia-3s.htm][V-PIA-3S]] |
+    | [[strongs:G5547][G5547]]        | Christon        | Χριστὸν      | Christ         | [[https://biblehub.com/grammar/n-ams.htm][N-AMS]]    |
+    | [[strongs:G2609][G2609]]        | katagagein      | καταγαγεῖν . | to bring down  | [[https://biblehub.com/grammar/v-ana.htm][V-ANA]]    |
 
 #+BEGIN_QUOTE
   *[[https://www.biblegateway.com/passage/?search=Luke%2016%3A15&version=ESV][Luke 16:15]]* - And he said to them, You are those who justify yourselves before men, but God knows your hearts. For what is exalted among men is an abomination in the sight of God. (ESV)
