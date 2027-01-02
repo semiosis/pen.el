@@ -10,6 +10,9 @@ test -d "$EMACSD/pen.el" && : "${PENELD:="$EMACSD/pen.el"}"
 export PENELD
 export PENEL_DIR
 
+rsync -rtlphx /root/dump/tmp/ ~/.pen/tmp
+rm -rf /root/dump/tmp/ && ln -sf ~/.pen/tmp /root/dump/tmp
+
 export FREETYPE_PROPERTIES="cff:no-stem-darkening=0 autofitter:no-stem-darkening=0"
 
 export SCRIPTS=/root/.emacs.d/pen.el/scripts
