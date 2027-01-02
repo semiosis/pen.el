@@ -104,7 +104,7 @@
   "Fuzzy selects a selects file to be loaded."
   (interactive)
   ;; Can't put the sed into umn or it will break urls
-  (let ((r (pen-sed "s=//=/=g" (pen-umn (fz (pen-sn "pen-ls-emacs-config-files") nil nil "reload config: ")))))
+  (let ((r (pen-sed "s=//=/=g" (pen-umn (fz (pen-esn "pen-ls-emacs-config-files") nil nil "reload config: ")))))
     (if (not (s-blank? r))
         (load r))))
 

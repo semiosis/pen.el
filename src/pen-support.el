@@ -381,19 +381,19 @@ If it does not exist, create it and switch it to `messages-buffer-mode'."
   (pcre-replace-string "\"(.*)\"" "\\1" (pen-q string)))
 
 (defun pen-append-uniq-to-file (stdin file_path)
-  (pen-sn
+  (pen-esn
    (concat "cat " (pen-q file_path) " | uniqnosort | sponge " (pen-q file_path)) stdin))
 
 ;; append-to-file is a builtin. I shouldn't do this
 (defun pen-append-to-file (stdin file_path)
-  (pen-sn
+  (pen-esn
    (concat "cat >> " (pen-q file_path)) stdin))
 
 (defun s/awk1 (s)
-  (pen-sn "awk 1" s))
+  (pen-esn "awk 1" s))
 (defun s/cat-awk1 (path &optional dir)
   (setq path (pen-umn path))
-  (pen-sn (concat "cat " (pen-q path) " | awk 1" " 2>/dev/null") nil dir))
+  (pen-esn (concat "cat " (pen-q path) " | awk 1" " 2>/dev/null") nil dir))
 (defun e/cat (path)
   "Return the contents of FILENAME."
   (if (sor path)
@@ -1219,7 +1219,11 @@ This also exports PEN_PROMPTS_DIR, so lm-complete knows where to find the .promp
   (chomp (pen-sn shell-cmd stdin dir)))
 
 (defun pen-shell-command-to-string (command &optional stdin dir)
-  (message "pen-esn: %s" command)
+  ;; (message "pen-esn: %s" command)
+  (if stdin
+      (message "pen-esn: %s >>> %s" (e/q (pen-trim-max-chars stdin 100 t)) command)
+    (message "pen-esn: %s" command))
+  
   ;; (chomp (shell-command-to-string (concat command " 2>/dev/null")))
 
   (let ((default-directory (or dir default-directory)))
@@ -1237,7 +1241,7 @@ This also exports PEN_PROMPTS_DIR, so lm-complete knows where to find the .promp
 
 ;; j:shell-command-to-string also appears to include stderr
 (defun shell-command-to-string-chomped (command &optional stdin dir)
-  (message "pen-esnc: %s" command)
+  ;; (message "pen-esnc: %s" command)
   ;; (chomp (shell-command-to-string (concat command " 2>/dev/null")))
 
   (chomp (pen-shell-command-to-string command stdin dir)))
@@ -1305,10 +1309,18 @@ This also exports PEN_PROMPTS_DIR, so lm-complete knows where to find the .promp
     (apply 'pen-sn (append (list shell-cmd stdin) args))
     (string-to-number b_exit_code)))
 
+(defun pen-esne (shell-cmd &optional stdin &rest args)
+  (string-to-number
+   (apply 'pen-esn (append (list (concat
+                                  shell-cmd
+                                  "; echo $?"
+                                  ) stdin) args))))
+
 ;; (pen-snq "grep hi" "hi")
 ;; (pen-snq "grep hi" "yo")
 (defun pen-snq (shell-cmd &optional stdin &rest args)
-  (let ((code (apply 'pen-sne (append (list shell-cmd stdin) args))))
+  (let ((code ;; (apply 'pen-sne (append (list shell-cmd stdin) args))
+         (apply 'pen-esne (append (list shell-cmd stdin) args))))
     (equal code 0)))
 
 (defun inside-tmux-p ()
@@ -2046,19 +2058,19 @@ See j:edit-read-string-hist for editing the hist var
         (call-interactively 'lsp)))))
 
 (defun pen-awk1 (s)
-  (pen-sn "awk 1" s))
+  (pen-esn "awk 1" s))
 
 (defun pen-onelineify (s)
-  (pen-snc "pen-str onelineify" s))
+  (pen-esnc "pen-str onelineify" s))
 
 (defun pen-unonelineify (s)
-  (pen-sn "pen-str unonelineify" s))
+  (pen-esn "pen-str unonelineify" s))
 
 (defun pen-onelineify-safe (s)
-  (pen-snc "pen-str onelineify-safe" s))
+  (pen-esnc "pen-str onelineify-safe" s))
 
 (defun pen-unonelineify-safe (s)
-  (pen-sn "pen-str unonelineify-safe" s))
+  (pen-esn "pen-str unonelineify-safe" s))
 
 (defun replace-region (s &optional start end)
   ""

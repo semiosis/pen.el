@@ -839,7 +839,7 @@ Reconstruct the entire yaml-ht for a different language."
                     (string-replace "<pen-dnl>" "\n\n")
                     (string-replace "<pen-newline>" "\n"))))
              decoded))
-  (pen-snc "pen-decode-string" s))
+  (pen-esnc "pen-decode-string" s))
 
 ;; This is necessary because the string-search
 ;; command is not available in emacs27
@@ -873,7 +873,7 @@ Reconstruct the entire yaml-ht for a different language."
 
 (defun pen-boxify (s)
   "This is useful to force spelling in prompts"
-  (pen-snc "sed 's/./\\[\\U&\\]/g'" s))
+  (pen-esnc "sed 's/./\\[\\U&\\]/g'" s))
 
 (defun pen-expand-template (s vals &optional encode pipelines)
   "expand template from list"
@@ -950,7 +950,7 @@ Reconstruct the entire yaml-ht for a different language."
                                         (-zip '("thing hi" "y") '("yo" "n")))))
 
 (defun scrape-all (re input)
-  (pen-str2list (pen-snc (pen-cmd "pen-scrape" re) input)))
+  (pen-str2list (pen-esnc (pen-cmd "pen-scrape" re) input)))
 
 (defun pen-expand-macros (s)
   (let ((scs (-filter-not-empty-string (scrape-all "<m:\\([^)]*\\)>" s))))
@@ -1044,7 +1044,7 @@ Reconstruct the entire yaml-ht for a different language."
     s))
 
 (defun pen-backslashed (val)
-  (pen-sn "sed 's=.=\\\\&=g'" val))
+  (pen-esn "sed 's=.=\\\\&=g'" val))
 
 (defun pen-expand-template-keyvals (s keyvals &optional encode pipelines transform-function)
   "expand template from alist"
@@ -1143,7 +1143,7 @@ Reconstruct the entire yaml-ht for a different language."
 
   ;; These extra envs can slip into the function without affecting the memoisation
   ;; (pen-snc (tv (concat (sh-construct-envs (pen-var-value-maybe 'ignored-envs)) " " cmd)))
-  (pen-snc (concat pen-snc-ignored-envs " " cmd))
+  (pen-esnc (concat pen-snc-ignored-envs " " cmd))
 
   ;; (if docache
   ;;     (pen-ci (pen-snc cmd) t)
@@ -1178,7 +1178,7 @@ Reconstruct the entire yaml-ht for a different language."
   (apply 'concat
    (cl-loop for s in ss
             collect
-            (pen-sn "awk 1" s))))
+            (pen-esn "awk 1" s))))
 
 (defun e/awk1 (&rest ss)
   (apply 'concat
@@ -1192,7 +1192,7 @@ Reconstruct the entire yaml-ht for a different language."
 (defalias 'awk1 'e/awk1)
 
 (defun tee-a (fp input)
-  (pen-sn (pen-cmd "tee" "-a" fp) (awk1 (concat "\n" input))))
+  (pen-esn (pen-cmd "tee" "-a" fp) (awk1 (concat "\n" input))))
 
 (defun pen-log-final-prompt (prompt)
   (if (f-directory-p penconfdir)
@@ -1340,10 +1340,10 @@ Reconstruct the entire yaml-ht for a different language."
 
 (defun pen-find-file-create (path)
   "Create directories and edit file"
-  (pen-snc (pen-cmd "mkdir" "-p" (f-dirname path)))
+  (pen-esnc (pen-cmd "mkdir" "-p" (f-dirname path)))
   (if (re-match-p "/$" path)
       (progn
-        (pen-snc (pen-cmd "mkdir" "-p" path))
+        (pen-esnc (pen-cmd "mkdir" "-p" path))
         (find-file path))
     (progn
       (f-touch path)
@@ -1360,10 +1360,10 @@ Reconstruct the entire yaml-ht for a different language."
 
 (defun pen-touch-file (path)
   "Create directories and edit file"
-  (pen-snc (pen-cmd "mkdir" "-p" (f-dirname path)))
+  (pen-esnc (pen-cmd "mkdir" "-p" (f-dirname path)))
   (if (re-match-p "/$" path)
       (progn
-        (pen-snc (pen-cmd "mkdir" "-p" path)))
+        (pen-esnc (pen-cmd "mkdir" "-p" path)))
     (progn
       (f-touch path))))
 

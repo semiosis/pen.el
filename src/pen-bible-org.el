@@ -19,7 +19,7 @@
   )
 
 (defun bible-verse-url (ref)
-  (snc "cif -E 'canonicalise-bible-ref | biblegatewayify-bible-ref -urlonly'" ref))
+  (esnc "cif -E 'canonicalise-bible-ref | biblegatewayify-bible-ref -urlonly'" ref))
 
 (memoize 'bible-verse-url)
 
@@ -41,7 +41,7 @@
                (format "\\href{%s}{%s}" url title))))))
 
 (defun strongs-code-url (code)
-  (snc "cif -E 'blueletterbibleify-strongs-code | xurls'" code))
+  (esnc "cif -E 'blueletterbibleify-strongs-code | xurls'" code))
 
 (memoize 'strongs-code-url)
 

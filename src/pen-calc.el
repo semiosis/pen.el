@@ -188,4 +188,33 @@ commands given here will actually operate on the *Calculator* stack."
 
 (define-key calc-mode-map (kbd "d k") 'pen-calc-clear-stack)
 
+
+(comment
+ ;; [[info:calc#Lisp Definitions][Emacs Info: calc#Lisp Definitions]]
+ (defmath dayssince (d)
+   (pen-snc (cmd "days-since" "2022-04-02"))
+   ;; (if (> n 0)
+   ;;     (* n (myfact (1- n)))
+   ;;   1)
+   )
+
+ (defun calcFunc-incmonth (date &optional step)
+   (or step (setq step 1))
+   (and (math-messy-integerp step) (setq step (math-trunc step)))
+   (or (math-integerp step) (math-reject-arg step 'integerp))
+   (let* ((dt (math-date-to-dt date))
+          (year (car dt))
+          (month (math-add (1- (nth 1 dt)) step))
+          (extra (calcFunc-idiv month 12))
+          (day (nth 2 dt)))
+     (setq month (1+ (math-sub month (math-mul extra 12)))
+           year (math-add year extra)
+           day (min day (math-days-in-month year month)))
+     (and (math-posp (car dt)) (not (math-posp year))
+          (setq year (math-sub year 1))) ; did we go past the year zero?
+     (and (math-negp (car dt)) (not (math-negp year))
+          (setq year (math-add year 1)))
+     (list 'date (math-dt-to-date
+                  (cons year (cons month (cons day (cdr (cdr (cdr dt)))))))))))
+
 (provide 'pen-calc)

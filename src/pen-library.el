@@ -1348,19 +1348,19 @@ non-nil."
 
 (defun pen-nsfa (cm &optional dir input noresize removeonexit)
   (let ((qdir (pen-q dir)))
-    (pen-sn (concat
-             (if dir (concat " cd " qdir "; "
-                             " CWD=" qdir " ")
-               "")
-             " pen-nsfa "
-             (if noresize
-                 ""
-               " -resize ")
-             (if removeonexit
-                 " -rm "
-               "")
-             " -E " (pen-q cm)) input (or dir
-                                          (cwd t)))))
+    (pen-esn (concat
+              (if dir (concat " cd " qdir "; "
+                              " CWD=" qdir " ")
+                "")
+              " pen-nsfa "
+              (if noresize
+                  ""
+                " -resize ")
+              (if removeonexit
+                  " -rm "
+                "")
+              " -E " (pen-q cm)) input (or dir
+                                           (cwd t)))))
 
 (defun cursor-at-region-start-p ()
   "If the cursor is at the start of the region"

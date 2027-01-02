@@ -39,14 +39,14 @@
             ("PEN_PROMPT" .
              ;; Sort this out later
              ,(pen-encode-string final-prompt)
-             ;; ,(pen-snc "base64" (pen-encode-string final-prompt))
-             ;; ,(pen-snc "base64" final-prompt)
+             ;; ,(pen-esnc "base64" (pen-encode-string final-prompt))
+             ;; ,(pen-esnc "base64" final-prompt)
              )
             ("PEN_PROMPT_FULL" .
              ;; Sort this out later
              ,(pen-encode-string final-prompt-full)
-             ;; ,(pen-snc "base64" (pen-encode-string final-prompt))
-             ;; ,(pen-snc "base64" final-prompt)
+             ;; ,(pen-esnc "base64" (pen-encode-string final-prompt))
+             ;; ,(pen-esnc "base64" final-prompt)
              )
             ("PEN_SUFFIX" .
              ,(pen-encode-string (or final-suffix "")))
@@ -96,7 +96,7 @@
             ;; 'best of' IS 'top k'
             ;; ("PEN_BEST_OF" . ,final-best-of)
             ("PEN_CACHE" . ,(if cache "y" ""))
-            ;; This is also handled by default in pen-sn
+            ;; This is also handled by default in pen-esn
             ("PEN_USER_AGENT" . ,pen-user-agent)
             ("PEN_TRAILING_WHITESPACE" . ,trailing-whitespace)
             ("PEN_N_COMPLETIONS" . ,(str final-n-completions))
@@ -259,7 +259,7 @@
                                 (mapcar (lambda (r) (if (and final-postprocessor (sor final-postprocessor))
                                                         (if (string-match "^pf-" final-postprocessor)
                                                             (eval `(car (pen-one (apply (str2sym ,final-postprocessor) (list ,r)))))
-                                                          (pen-sn (concat
+                                                          (pen-esn (concat
                                                                    (sh-construct-envs (pen-alist-to-list `(("FINAL_PROMPT" . ,final-prompt))))
                                                                    " "
                                                                    final-postprocessor)
@@ -274,7 +274,7 @@
                                                           (sor ,prettifier))
                                                          (and (not no-select-result)
                                                               ,fz-pretty))
-                                                        (pen-sn ,prettifier r)
+                                                        (pen-esn ,prettifier r)
                                                       r)))
 
                                 (mapcar (lambda (r) (if (or (not ,no-trim-start)
@@ -318,7 +318,7 @@
                              ;;     (if (and (not final-engine-whitespace-support)
                              ;;              (sor trailing-whitespace))
                              ;;         (s-remove-starting-specified-whitespace r trailing-whitespace)
-                             ;;       ;; (pen-sn (pen-cmd "pen-str" "remove-starting-specified-whitespace" trailing-whitespace) r)
+                             ;;       ;; (pen-esn (pen-cmd "pen-str" "remove-starting-specified-whitespace" trailing-whitespace) r)
                              ;;       r))
                              ;;   processed-results))
 
@@ -793,13 +793,13 @@
                              "cat"
                            (concat
                             "sed 's/" final-delimiter "/"
-                            (pen-snc "sed 's=.=\\\\\\\\&=g'" final-delimiter)
+                            (pen-esnc "sed 's=.=\\\\\\\\&=g'" final-delimiter)
                             "/'"))))
                     (if (sor pp)
                         (setq pp (concat sedcmd " | " pp))
                       (setq pp sedcmd))))
               (if pp
-                  (pen-sn pp v)
+                  (pen-esn pp v)
                 v))))
 
           (final-prompt (if ,repeater
@@ -1248,7 +1248,7 @@
                                 (or
                                  result
                                  (pen-var-value-maybe 'output)))
-                          (pen-sn ,funcmd result))))))
+                          (pen-esn ,funcmd result))))))
 
           (final-actions
            (cl-loop for pl in ',actions
@@ -1367,7 +1367,7 @@
 
           (final-prompt
            (if ,prompt-filter
-               (sor (pen-snc ,prompt-filter final-prompt)
+               (sor (pen-esnc ,prompt-filter final-prompt)
                     (concat "prompt-filter " ,prompt-filter " failed."))
              final-prompt))
 
@@ -1403,7 +1403,7 @@
                       (completion (fz completions nil nil "select part:")))
 
                  (setq final-prompt
-                       ;; (pen-etv (pen-sn "sed -z 's/<:fz-eol>/hello/'" (cat "/tmp/o8EnBA9BpZ")))
+                       ;; (pen-etv (pen-esn "sed -z 's/<:fz-eol>/hello/'" (cat "/tmp/o8EnBA9BpZ")))
                        (concat
                         (replace-regexp-in-string
                          "\\(<:fz-eol>\\).*"
@@ -1520,13 +1520,13 @@
 
              (if (not (f-directory-p fhd))
                  ;; (f-mkdir fhd)
-                 (pen-sn (pen-cmd-q "mkdir" "-p" fhd)))
+                 (pen-esn (pen-cmd-q "mkdir" "-p" fhd)))
 
              (if (and do-pen-update
                       (f-directory-p fhd)
                       ;; Ensure that without being specific, it doesn't erase the entire directory
                       final-prompt-hist-id)
-                 (pen-sn (pen-cmd-q "rm" "-rf" fhd)))
+                 (pen-esn (pen-cmd-q "rm" "-rf" fhd)))
 
              (if (not (f-directory-p fhd))
                  (f-mkdir fhd))
@@ -1776,7 +1776,7 @@
                             (sor final-postpostprocessor))
                        (mapcar
                         (lambda (r) (if (and final-postpostprocessor (sor final-postpostprocessor))
-                                        (pen-sn (concat
+                                        (pen-esn (concat
                                                  (sh-construct-envs (pen-alist-to-list `(("FINAL_PROMPT" . ,final-prompt))))
                                                  " "
                                                  final-postpostprocessor) r)
@@ -1790,7 +1790,7 @@
           (result
            (if final-analyse
                ;; I need to do more work on this
-               (pen-snc final-results-analyser (pen-list2str (mapcar 'pen-onelineify results)))
+               (pen-esnc final-results-analyser (pen-list2str (mapcar 'pen-onelineify results)))
              (if no-select-result
                  ;; This behaviour isn't the best
                  (length results)
@@ -1806,7 +1806,7 @@
            (if (and final-return-postprocessor (sor final-return-postprocessor))
                (if (string-match "^pf-" final-return-postprocessor)
                    (eval `(car (pen-one (apply (str2sym ,final-return-postprocessor) (list ,result)))))
-                 (pen-sn final-return-postprocessor result))
+                 (pen-esn final-return-postprocessor result))
              result))
 
           (result
@@ -1855,7 +1855,7 @@
      (pen-append-to-file
       (concat
        "\n'"
-       (pen-snc "tr -d '\\n'" (pps pen-last-prompt-data)))
+       (pen-esnc "tr -d '\\n'" (pps pen-last-prompt-data)))
       (f-join penconfdir "prompt-hist.el"))
 
      ;; TODO Recursively call now
@@ -1948,7 +1948,7 @@
            (intern client-fn-name))
           (gen-id (pen-uuid))
           (gen-time (time-to-seconds))
-          (gen-date (pen-snc (concat "date +%d.%m.%y -d @" (str gen-time))))
+          (gen-date (pen-esnc (concat "date +%d.%m.%y -d @" (str gen-time))))
           (gen-dir (f-join (pen-umn "$HOME/.pen/results")
                            (concat "results_"
                                    (str gen-time)
@@ -1990,7 +1990,7 @@
                           ;; I also want to encode newlines into <pen-newline> and <pen-dnl>
                           ;; But only for delim
                           (pen-expand-template-keyvals it (list (cons "delim" (pen-encode-string final-delimiter t))) t final-pipelines)
-                          (pen-expand-template-keyvals it (list (cons "delim-1" (pen-encode-string (pen-snc "sed 's/.$//'" final-delimiter) t))) t final-pipelines)
+                          (pen-expand-template-keyvals it (list (cons "delim-1" (pen-encode-string (pen-esnc "sed 's/.$//'" final-delimiter) t))) t final-pipelines)
                           (pen-expand-template-keyvals it var-keyvals-slugged t final-pipelines)
                           (pen-expand-template-keyvals it var-keyvals t final-pipelines)
                           (pen-expand-template-keyvals it final-defs t final-pipelines)
@@ -2016,7 +2016,7 @@
           (pen-append-to-file
            (concat
             "\n'"
-            (pen-snc "tr -d '\\n'" (pps pen-last-prompt-data)))
+            (pen-esnc "tr -d '\\n'" (pps pen-last-prompt-data)))
            (f-join penconfdir "prompt-hist-preselect.el"))
 
           (if (or (pen-prompt-disabled-p ,func-name)
@@ -2726,7 +2726,7 @@ Function names are prefixed with pf- for easy searching"
                          ;; I also want to encode newlines into <pen-newline> and <pen-dnl>
                          ;; But only for delim
                          (pen-expand-template-keyvals it (list (cons "delim" (pen-encode-string final-delimiter t))) t final-pipelines)
-                         (pen-expand-template-keyvals it (list (cons "delim-1" (pen-encode-string (pen-snc "sed 's/.$//'" final-delimiter) t))) t final-pipelines)
+                         (pen-expand-template-keyvals it (list (cons "delim-1" (pen-encode-string (pen-esnc "sed 's/.$//'" final-delimiter) t))) t final-pipelines)
                          (pen-expand-template-keyvals it var-keyvals-slugged t final-pipelines)
                          (pen-expand-template-keyvals it var-keyvals t final-pipelines)
                          (pen-unonelineify-safe it)))
